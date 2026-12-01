@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: libguestfs 1.61.6\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
-"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
-"POT-Creation-Date: 2026-11-02 14:26+0000\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
+"component=libguestfs&product=Virtualization+Tools\n"
+"POT-Creation-Date: 2026-11-07 10:51+0000\n"
 "PO-Revision-Date: 2026-11-23 19:19+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
@@ -973,7 +973,8 @@ msgstr "atrast visus failus un direktorijas"
 
 #: fish/cmds.c:712
 msgid "find all files and directories, returning NUL-separated list"
-msgstr "atrast visus failus un direktorijas, atgriežot ar NUL atdalītu sarakstu"
+msgstr ""
+"atrast visus failus un direktorijas, atgriežot ar NUL atdalītu sarakstu"
 
 #: fish/cmds.c:713
 msgid "search the entries associated to the given inode"
@@ -2653,8 +2654,8 @@ msgid ""
 "use 'copy-out <remote> [<remote>...] <localdir>' to copy files out of the "
 "image\n"
 msgstr ""
-"lai kopētu failus ārā no attēla, izmantojiet „copy-out <remote> [<remote>"
-"...] <localdir>”\n"
+"lai kopētu failus ārā no attēla, izmantojiet „copy-out <remote> "
+"[<remote>...] <localdir>”\n"
 
 #: fish/display.c:48
 #, c-format
@@ -3033,8 +3034,8 @@ msgid ""
 msgstr ""
 "Pievienojiet pārbaudāmos diska attēlus ar opcijām „-a” vai „-d” vai ar\n"
 "komandu „add”.\n"
-"Vai izveidojiet jaunu diska attēlu ar „-N” vai komandām „alloc” vai „sparse"
-"”.\n"
+"Vai izveidojiet jaunu diska attēlu ar „-N” vai komandām „alloc” vai "
+"„sparse”.\n"
 "Kad tas izdarīts, izmantojiet komandu „run”.\n"
 
 #: fish/help.c:54
@@ -3063,8 +3064,8 @@ msgstr ""
 #, c-format
 msgid "use 'help', 'help <cmd>' or 'help -l|--list' to list all commands\n"
 msgstr ""
-"lai uzskaitītu visas komandas, izmantojiet „help”, „help <cmd>” vai „help -"
-"l|--list”\n"
+"lai uzskaitītu visas komandas, izmantojiet „help”, „help <cmd>” vai „help "
+"-l|--list”\n"
 
 #: fish/hexedit.c:46
 #, c-format
@@ -3514,8 +3515,8 @@ msgstr ""
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
-"  --dir-cache-timeout  Iestatīt readdir kešatmiņas noildzi (noklusējums 5 s)"
-"\n"
+"  --dir-cache-timeout  Iestatīt readdir kešatmiņas noildzi (noklusējums 5 "
+"s)\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
 "  --echo-keys          Neizslēgt paroles frāžu atbalsi\n"
 "  --fd=FD              Rakstīt konveijerā FD, kad montēšanas punkts ir "
@@ -4056,8 +4057,8 @@ msgid ""
 "Note: ‘%s’ is still mounted.  Use ‘guestunmount %s’ to clean up."
 msgstr ""
 "vispirms jāizsauc „guestfs_mount”, lai montētu failu sistēmu uz „/”.\n"
-"Piezīme: „%s” joprojām ir montēts.  Lai sakoptu, izmantojiet „guestunmount %s"
-"”."
+"Piezīme: „%s” joprojām ir montēts.  Lai sakoptu, izmantojiet „guestunmount "
+"%s”."
 
 #: lib/fuse.c:1088
 #, c-format
@@ -4800,8 +4801,8 @@ msgstr ""
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
-"  -e ^x|none           Iestatīt vai atspējot atsoļa taustiņu (noklusējums ^])"
-"\n"
+"  -e ^x|none           Iestatīt vai atspējot atsoļa taustiņu (noklusējums "
+"^])\n"
 "  --format[=raw|..]    Piespiest diska formātu opcijai -a\n"
 "  --help               Rādīt īsu palīdzību\n"
 "  -i|--inspector       Automātiski montēt failu sistēmas\n"
