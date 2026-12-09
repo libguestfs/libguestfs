@@ -193,7 +193,7 @@ get_stringlist (zval *val)
     zval_copy_ctor (&t);
     convert_to_string (&t);
     ret[c] = estrndup (Z_STRVAL(t), Z_STRLEN (t));
-    zval_dtor (&t);
+    zval_ptr_dtor_nogc (&t);
     c++;
   }
   ret[c] = NULL;
