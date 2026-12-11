@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: libguestfs 1.61.6\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
-"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
-"POT-Creation-Date: 2026-11-02 14:26+0000\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
+"component=libguestfs&product=Virtualization+Tools\n"
+"POT-Creation-Date: 2026-11-07 10:51+0000\n"
 "PO-Revision-Date: 2026-11-30 16:39+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
@@ -198,8 +198,8 @@ msgid ""
 "%s: Check mount(8) man page to ensure options ‘%s’\n"
 "%s: are supported by the filesystem that is being mounted.\n"
 msgstr ""
-"%s: Kontrollera manualsidan mount(8) för att säkerställa att alternativen ”%s"
-"”\n"
+"%s: Kontrollera manualsidan mount(8) för att säkerställa att alternativen "
+"”%s”\n"
 "%s: stöds av filsystemet som monteras.\n"
 
 #: common/options/options.c:291
@@ -3043,8 +3043,8 @@ msgstr ""
 "Lägg till diskavbildningar att undersöka med alternativen ”-a” eller ”-d”, "
 "eller kommandot ”add”\n"
 "kommandot.\n"
-"Skapa annars en ny diskavbildning med ”-N” eller kommandona ”alloc” eller ”"
-"sparse”.\n"
+"Skapa annars en ny diskavbildning med ”-N” eller kommandona ”alloc” eller "
+"”sparse”.\n"
 "När du gjort det använder du kommandot ”run”.\n"
 
 #: fish/help.c:54
@@ -3994,7 +3994,8 @@ msgstr ""
 
 #: lib/errors.c:518
 msgid "appliance launch timed out, see earlier error messages"
-msgstr "tidsgränsen för apparatens start överskreds; se tidigare felmeddelanden"
+msgstr ""
+"tidsgränsen för apparatens start överskreds; se tidigare felmeddelanden"
 
 #: lib/errors.c:521
 msgid ""
@@ -4223,8 +4224,8 @@ msgid ""
 msgstr ""
 "kunde inte identifiera formatet automatiskt.\n"
 "Om formatet är känt anger du det till libguestfs, till exempel med\n"
-"alternativet ”--format” eller det valfria argumentet ”format” till ”add-drive"
-"”."
+"alternativet ”--format” eller det valfria argumentet ”format” till ”add-"
+"drive”."
 
 #: lib/launch-libvirt.c:221
 msgid ""
@@ -4235,8 +4236,8 @@ msgstr ""
 "kunde inte identifiera formatet automatiskt vid användning av ett icke-"
 "filprotokoll.\n"
 "Om formatet är känt anger du det till libguestfs, till exempel med\n"
-"alternativet ”--format” eller det valfria argumentet ”format” till ”add-drive"
-"”."
+"alternativet ”--format” eller det valfria argumentet ”format” till ”add-"
+"drive”."
 
 #: lib/launch-libvirt.c:343
 msgid "direct mode flag is not supported yet for libvirt backend"
@@ -4643,9 +4644,9 @@ msgid ""
 msgstr ""
 "%s: kan inte skapa tillfällig katalog. $XDG_RUNTIME_DIR kan peka på en "
 "katalog som vi inte kan skriva till, till exempel om du använde ”su [user]” "
-"för att byta till detta användarkonto (se https://bugzilla.redhat.com/967509)"
-". Du kan rätta till detta genom att justera XDG_RUNTIME_DIR och eventuellt "
-"skapa /run/user/%d med rätt ägare."
+"för att byta till detta användarkonto (se https://bugzilla.redhat.com/"
+"967509). Du kan rätta till detta genom att justera XDG_RUNTIME_DIR och "
+"eventuellt skapa /run/user/%d med rätt ägare."
 
 #: lib/tmpdirs.c:273
 #, c-format
