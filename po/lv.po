@@ -5,10 +5,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: libguestfs 1.61.6\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
-"component=libguestfs&product=Virtualization+Tools\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
+"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-11-07 10:51+0000\n"
-"PO-Revision-Date: 2026-11-23 19:19+0000\n"
+"PO-Revision-Date: 2026-12-11 17:15+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/libguestfs-master/lv/>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: common/options/config.c:72
 #, c-format
 msgid "%s: line %d: error parsing configuration file: %s"
-msgstr "%s: %d. rinda: kļūda, parsējot konfigurācijas failu: %s"
+msgstr "%s: %d. rinda: kļūda, parsējot konfigurācijas datni: %s"
 
 #: common/options/decrypt.c:52
 #, c-format
@@ -76,14 +76,14 @@ msgstr ""
 "\n"
 "Ja izmantojat guestfish opciju „-i”, noņemiet to un tā vietā\n"
 "izmantojiet komandu „run”, pēc tam „list-filesystems”.\n"
-"Tad vajadzīgās failu sistēmas varat montēt manuāli ar\n"
+"Tad vajadzīgās datņu sistēmas varat montēt manuāli ar\n"
 "komandu „mount” vai „mount-ro”.\n"
 "\n"
 "Ja izmantojat guestmount „-i”, noņemiet šo opciju un izvēlieties\n"
-"redzamās failu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
-"Izmantojiet „virt-filesystems”, lai redzētu pieejamās failu sistēmas.\n"
+"redzamās datņu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
+"Izmantojiet „virt-filesystems”, lai redzētu pieejamās datņu sistēmas.\n"
 "\n"
-"Ja izmantojat citus virt rīkus, šis diska attēls ar\n"
+"Ja izmantojat citus virt rīkus, šis diska tēls ar\n"
 "šiem rīkiem nedarbosies.  Izmantojiet atbilstošās guestfish komandas\n"
 "(skatiet virt rīka rokasgrāmatas lapu).\n"
 
@@ -109,12 +109,12 @@ msgstr ""
 "\n"
 "Ja izmantojat guestfish opciju „-i”, noņemiet to un tā vietā\n"
 "izmantojiet komandu „run”, pēc tam „list-filesystems”.\n"
-"Tad vajadzīgās failu sistēmas varat montēt manuāli ar\n"
+"Tad vajadzīgās datņu sistēmas varat montēt manuāli ar\n"
 "komandu „mount” vai „mount-ro”.\n"
 "\n"
 "Ja izmantojat guestmount „-i”, noņemiet šo opciju un izvēlieties\n"
-"redzamās failu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
-"Izmantojiet „virt-filesystems”, lai redzētu pieejamās failu sistēmas.\n"
+"redzamās datņu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
+"Izmantojiet „virt-filesystems”, lai redzētu pieejamās datņu sistēmas.\n"
 "\n"
 "Ja izmantojat citus virt rīkus, vairāku sāknējamu operētājsistēmu "
 "konfigurācijas\n"
@@ -124,7 +124,7 @@ msgstr ""
 #: common/options/inspect.c:161
 #, c-format
 msgid "%s: some filesystems could not be mounted (ignored)\n"
-msgstr "%s: dažas failu sistēmas nevarēja montēt (ignorēts)\n"
+msgstr "%s: dažas datņu sistēmas nevarēja montēt (ignorēts)\n"
 
 #: common/options/inspect.c:178
 #, c-format
@@ -198,12 +198,12 @@ msgid ""
 "%s: are supported by the filesystem that is being mounted.\n"
 msgstr ""
 "%s: Pārbaudiet mount(8) rokasgrāmatas lapā, vai opcijas „%s”\n"
-"%s: atbalsta montējamā failu sistēma.\n"
+"%s: atbalsta montējamā datņu sistēma.\n"
 
 #: common/options/options.c:291
 #, c-format
 msgid "%s: Did you mean to mount one of these filesystems?\n"
-msgstr "%s: Vai vēlējāties montēt kādu no šīm failu sistēmām?\n"
+msgstr "%s: Vai vēlējāties montēt kādu no šīm datņu sistēmām?\n"
 
 #: common/options/options.c:304
 #, c-format
@@ -265,7 +265,7 @@ msgstr "%s beidza darbu ar kļūdas statusu %d"
 #: common/utils/utils.c:114
 #, c-format
 msgid "%s killed by signal %d (%s)"
-msgstr "%s nogalināja signāls %d (%s)"
+msgstr "%s nobeidza signāls %d (%s)"
 
 #: common/utils/utils.c:118
 #, c-format
@@ -300,12 +300,12 @@ msgstr "diskdzinis „%c:” nav atrasts."
 #: fish/alloc.c:42
 #, c-format
 msgid "use 'alloc file size' to create an image\n"
-msgstr "lai izveidotu attēlu, izmantojiet „alloc fails izmērs”\n"
+msgstr "lai izveidotu tēlu, izmantojiet „alloc datne izmērs”\n"
 
 #: fish/alloc.c:56
 #, c-format
 msgid "use 'sparse file size' to create a sparse image\n"
-msgstr "lai izveidotu retinātu attēlu, izmantojiet „sparse fails izmērs”\n"
+msgstr "lai izveidotu retinātu tēlu, izmantojiet „sparse datne izmērs”\n"
 
 #: fish/alloc.c:105
 #, c-format
@@ -322,15 +322,15 @@ msgstr "Apraksts"
 
 #: fish/cmds.c:510
 msgid "delete the default POSIX ACL of a directory"
-msgstr "dzēst direktorijas noklusējuma POSIX ACL"
+msgstr "dzēst mapes noklusējuma POSIX ACL"
 
 #: fish/cmds.c:511
 msgid "get the POSIX ACL attached to a file"
-msgstr "iegūt failam piesaistīto POSIX ACL"
+msgstr "iegūt datnei piesaistīto POSIX ACL"
 
 #: fish/cmds.c:512
 msgid "set the POSIX ACL attached to a file"
-msgstr "iestatīt failam piesaistīto POSIX ACL"
+msgstr "iestatīt datnei piesaistīto POSIX ACL"
 
 #: fish/cmds.c:514 fish/cmds.c:517 fish/cmds.c:528 fish/cmds.c:531
 #: fish/cmds.c:534 fish/cmds.c:554 fish/cmds.c:559 fish/cmds.c:578
@@ -347,7 +347,7 @@ msgstr "„%s” aizstājvārds"
 
 #: fish/cmds.c:519
 msgid "add a CD-ROM disk image to examine"
-msgstr "pievienot pārbaudāmu CD-ROM diska attēlu"
+msgstr "pievienot pārbaudāmu CD-ROM diska tēlu"
 
 #: fish/cmds.c:520
 msgid "add the disk(s) from a named libvirt domain"
@@ -355,7 +355,7 @@ msgstr "pievienot disku(-us) no nosaukta libvirt domēna"
 
 #: fish/cmds.c:521
 msgid "add an image to examine or modify"
-msgstr "pievienot pārbaudāmu vai maināmu attēlu"
+msgstr "pievienot pārbaudāmu vai maināmu tēlu"
 
 #: fish/cmds.c:522
 msgid "add a drive in snapshot mode (read-only)"
@@ -376,7 +376,7 @@ msgstr "pievienot diskdzini, norādot izmantojamo QEMU bloku emulāciju"
 
 #: fish/cmds.c:526
 msgid "allocate and add a disk file"
-msgstr "piešķirt un pievienot diska failu"
+msgstr "piešķirt un pievienot diska datni"
 
 #: fish/cmds.c:536
 msgid "clear Augeas path"
@@ -412,7 +412,7 @@ msgstr "atgriezt etiķeti no Augeas ceļa izteiksmes"
 
 #: fish/cmds.c:544
 msgid "load files into the tree"
-msgstr "ielādēt failus kokā"
+msgstr "ielādēt datnes kokā"
 
 #: fish/cmds.c:545
 msgid "list Augeas nodes under augpath"
@@ -456,11 +456,11 @@ msgstr "atgriezt visu neobligāto grupu sarakstu"
 
 #: fish/cmds.c:561
 msgid "upload base64-encoded data to file"
-msgstr "augšupielādēt failā base64 kodētus datus"
+msgstr "augšupielādēt datnē base64 kodētus datus"
 
 #: fish/cmds.c:562
 msgid "download file and encode as base64"
-msgstr "lejupielādēt failu un kodēt kā base64"
+msgstr "lejupielādēt datni un kodēt kā base64"
 
 #: fish/cmds.c:563
 msgid "discard all blocks on a device"
@@ -536,39 +536,39 @@ msgstr "rādīt notiekošas vai pauzētas līdzsvarošanas statusu"
 
 #: fish/cmds.c:584
 msgid "add devices to a btrfs filesystem"
-msgstr "pievienot ierīces btrfs failu sistēmai"
+msgstr "pievienot ierīces btrfs datņu sistēmai"
 
 #: fish/cmds.c:585
 msgid "remove devices from a btrfs filesystem"
-msgstr "noņemt ierīces no btrfs failu sistēmas"
+msgstr "noņemt ierīces no btrfs datņu sistēmas"
 
 #: fish/cmds.c:586
 msgid "balance a btrfs filesystem"
-msgstr "līdzsvarot btrfs failu sistēmu"
+msgstr "līdzsvarot btrfs datņu sistēmu"
 
 #: fish/cmds.c:587
 msgid "defragment a file or directory"
-msgstr "defragmentēt failu vai direktoriju"
+msgstr "defragmentēt datni vai mapi"
 
 #: fish/cmds.c:588
 msgid "resize a btrfs filesystem"
-msgstr "mainīt btrfs failu sistēmas izmēru"
+msgstr "mainīt btrfs datņu sistēmas izmēru"
 
 #: fish/cmds.c:589
 msgid "list devices for btrfs filesystem"
-msgstr "uzskaitīt btrfs failu sistēmas ierīces"
+msgstr "uzskaitīt btrfs datņu sistēmas ierīces"
 
 #: fish/cmds.c:590
 msgid "sync a btrfs filesystem"
-msgstr "sinhronizēt btrfs failu sistēmu"
+msgstr "sinhronizēt btrfs datņu sistēmu"
 
 #: fish/cmds.c:591
 msgid "check a btrfs filesystem"
-msgstr "pārbaudīt btrfs failu sistēmu"
+msgstr "pārbaudīt btrfs datņu sistēmu"
 
 #: fish/cmds.c:592
 msgid "create an image of a btrfs filesystem"
-msgstr "izveidot btrfs failu sistēmas attēlu"
+msgstr "izveidot btrfs datņu sistēmas tēlu"
 
 #: fish/cmds.c:593
 msgid "add a qgroup to a parent qgroup"
@@ -611,7 +611,7 @@ msgstr "aizstāt btrfs pārvaldītu ierīci ar citu ierīci"
 
 #: fish/cmds.c:602
 msgid "recover the chunk tree of btrfs filesystem"
-msgstr "atkopt btrfs failu sistēmas gabalu koku"
+msgstr "atkopt btrfs datņu sistēmas gabalu koku"
 
 #: fish/cmds.c:603
 msgid "recover bad superblocks from good copies"
@@ -623,7 +623,7 @@ msgstr "atcelt notiekošu attīrīšanu"
 
 #: fish/cmds.c:605
 msgid "run a full scrub on a btrfs filesystem"
-msgstr "palaist pilnu btrfs failu sistēmas attīrīšanu"
+msgstr "palaist pilnu btrfs datņu sistēmas attīrīšanu"
 
 #: fish/cmds.c:606
 msgid "resume a previously canceled or interrupted scrub"
@@ -651,7 +651,7 @@ msgstr "dzēst btrfs apakšsējumu vai momentuzņēmumu"
 
 #: fish/cmds.c:612
 msgid "get the default subvolume or snapshot of a filesystem"
-msgstr "iegūt failu sistēmas noklusējuma apakšsējumu vai momentuzņēmumu"
+msgstr "iegūt datņu sistēmas noklusējuma apakšsējumu vai momentuzņēmumu"
 
 #: fish/cmds.c:613
 msgid "list btrfs snapshots and subvolumes"
@@ -691,23 +691,23 @@ msgstr "atgriezt kanonisko ierīces nosaukumu"
 
 #: fish/cmds.c:625
 msgid "get the Linux capabilities attached to a file"
-msgstr "iegūt failam piesaistītās Linux spējas"
+msgstr "iegūt datnei piesaistītās Linux spējas"
 
 #: fish/cmds.c:626
 msgid "set the Linux capabilities attached to a file"
-msgstr "iestatīt failam piesaistītās Linux spējas"
+msgstr "iestatīt datnei piesaistītās Linux spējas"
 
 #: fish/cmds.c:627
 msgid "return true path on case-insensitive filesystem"
-msgstr "atgriezt patieso ceļu reģistrnejutīgā failu sistēmā"
+msgstr "atgriezt patieso ceļu reģistrnejutīgā datņu sistēmā"
 
 #: fish/cmds.c:628
 msgid "list the contents of a file"
-msgstr "uzskaitīt faila saturu"
+msgstr "uzskaitīt datnes saturu"
 
 #: fish/cmds.c:629
 msgid "compute MD5, SHAx or CRC checksum of file"
-msgstr "aprēķināt faila MD5, SHAx vai CRC kontrolsummu"
+msgstr "aprēķināt datnes MD5, SHAx vai CRC kontrolsummu"
 
 #: fish/cmds.c:630
 msgid "compute MD5, SHAx or CRC checksum of the contents of a device"
@@ -715,15 +715,15 @@ msgstr "aprēķināt ierīces satura MD5, SHAx vai CRC kontrolsummu"
 
 #: fish/cmds.c:631
 msgid "compute MD5, SHAx or CRC checksum of files in a directory"
-msgstr "aprēķināt direktorijas failu MD5, SHAx vai CRC kontrolsummu"
+msgstr "aprēķināt mapes datņu MD5, SHAx vai CRC kontrolsummu"
 
 #: fish/cmds.c:632
 msgid "change file mode"
-msgstr "mainīt faila režīmu"
+msgstr "mainīt datnes režīmu"
 
 #: fish/cmds.c:633 fish/cmds.c:856
 msgid "change file owner and group"
-msgstr "mainīt faila īpašnieku un grupu"
+msgstr "mainīt datnes īpašnieku un grupu"
 
 #: fish/cmds.c:634
 msgid "remove a single per-backend settings string"
@@ -735,7 +735,7 @@ msgstr "atvērt šifrētu LUKS bloku ierīci ar Clevis un Tang"
 
 #: fish/cmds.c:636 fish/cmds.c:638
 msgid "run a command from the guest filesystem"
-msgstr "palaist komandu no viesa failu sistēmas"
+msgstr "palaist komandu no viesa datņu sistēmas"
 
 #: fish/cmds.c:637
 msgid "run a command, returning lines"
@@ -747,7 +747,7 @@ msgstr "izvadīt saspiestu ierīci"
 
 #: fish/cmds.c:640
 msgid "output compressed file"
-msgstr "izvadīt saspiestu failu"
+msgstr "izvadīt saspiestu datni"
 
 #: fish/cmds.c:641
 msgid "add hypervisor parameters"
@@ -755,47 +755,47 @@ msgstr "pievienot hipervizora parametrus"
 
 #: fish/cmds.c:642
 msgid "copy the attributes of a path (file/directory) to another"
-msgstr "kopēt ceļa (faila/direktorijas) atribūtus uz citu"
+msgstr "kopēt ceļa (datnes/mapes) atribūtus uz citu"
 
 #: fish/cmds.c:643
 msgid "copy from source device to destination device"
-msgstr "kopēt no avota ierīces uz mērķa ierīci"
+msgstr "kopēt no avota ierīces uz galamērķa ierīci"
 
 #: fish/cmds.c:644
 msgid "copy from source device to destination file"
-msgstr "kopēt no avota ierīces uz mērķa failu"
+msgstr "kopēt no avota ierīces uz galamērķa datni"
 
 #: fish/cmds.c:645
 msgid "copy from source file to destination device"
-msgstr "kopēt no avota faila uz mērķa ierīci"
+msgstr "kopēt no avota datnes uz galamērķa ierīci"
 
 #: fish/cmds.c:646
 msgid "copy from source file to destination file"
-msgstr "kopēt no avota faila uz mērķa failu"
+msgstr "kopēt no avota datnes uz galamērķa datni"
 
 #: fish/cmds.c:647
 msgid "copy local files or directories into an image"
-msgstr "kopēt lokālus failus vai direktorijas attēlā"
+msgstr "kopēt lokālas datnes vai mapes tēlā"
 
 #: fish/cmds.c:648
 msgid "copy remote files or directories out of an image"
-msgstr "kopēt attālus failus vai direktorijas ārā no attēla"
+msgstr "kopēt attālas datnes vai mapes ārā no tēla"
 
 #: fish/cmds.c:649
 msgid "copy size bytes from source to destination using dd"
-msgstr "kopēt size baitus no avota uz mērķi, izmantojot dd"
+msgstr "kopēt size baitus no avota uz galamērķi, izmantojot dd"
 
 #: fish/cmds.c:650
 msgid "copy a file"
-msgstr "kopēt failu"
+msgstr "kopēt datni"
 
 #: fish/cmds.c:651 fish/cmds.c:652
 msgid "copy a file or directory recursively"
-msgstr "rekursīvi kopēt failu vai direktoriju"
+msgstr "rekursīvi kopēt datni vai mapi"
 
 #: fish/cmds.c:653
 msgid "pack directory into cpio file"
-msgstr "iepakot direktoriju cpio failā"
+msgstr "iepakot mapi cpio datnē"
 
 #: fish/cmds.c:654
 msgid "close an encrypted device"
@@ -807,7 +807,7 @@ msgstr "atvērt šifrētu bloku ierīci"
 
 #: fish/cmds.c:656
 msgid "copy from source to destination using dd"
-msgstr "kopēt no avota uz mērķi, izmantojot dd"
+msgstr "kopēt no avota uz galamērķi, izmantojot dd"
 
 #: fish/cmds.c:657
 msgid "debugging and internals"
@@ -819,7 +819,7 @@ msgstr "atkļūdot diskdziņus (tikai iekšējai lietošanai)"
 
 #: fish/cmds.c:659
 msgid "upload a file to the appliance (internal use only)"
-msgstr "augšupielādēt failu palīgsistēmā (tikai iekšējai lietošanai)"
+msgstr "augšupielādēt datni palīgsistēmā (tikai iekšējai lietošanai)"
 
 #: fish/cmds.c:660
 msgid "delete a previously registered event handler"
@@ -835,23 +835,23 @@ msgstr "pārveidot ierīces indeksu par nosaukumu"
 
 #: fish/cmds.c:663
 msgid "report file system disk space usage"
-msgstr "ziņot failu sistēmas diska vietas lietojumu"
+msgstr "ziņot datņu sistēmas diska vietas lietojumu"
 
 #: fish/cmds.c:664
 msgid "report file system disk space usage (human readable)"
-msgstr "ziņot failu sistēmas diska vietas lietojumu (cilvēkam lasāmi)"
+msgstr "ziņot datņu sistēmas diska vietas lietojumu (cilvēkam lasāmi)"
 
 #: fish/cmds.c:668
 msgid "create a blank disk image"
-msgstr "izveidot tukšu diska attēlu"
+msgstr "izveidot tukšu diska tēlu"
 
 #: fish/cmds.c:669
 msgid "detect the disk format of a disk image"
-msgstr "noteikt diska attēla diska formātu"
+msgstr "noteikt diska tēla diska formātu"
 
 #: fish/cmds.c:670
 msgid "return whether disk has a backing file"
-msgstr "atgriezt, vai diskam ir atbalsta fails"
+msgstr "atgriezt, vai diskam ir atbalsta datne"
 
 #: fish/cmds.c:671
 msgid "return virtual size of a disk"
@@ -867,7 +867,7 @@ msgstr "atgriezt kodola ziņojumus"
 
 #: fish/cmds.c:677
 msgid "download a file to the local machine"
-msgstr "lejupielādēt failu uz lokālo datoru"
+msgstr "lejupielādēt datni uz lokālo datoru"
 
 #: fish/cmds.c:678
 msgid "download the given data units from the disk"
@@ -875,11 +875,11 @@ msgstr "lejupielādēt norādītās datu vienības no diska"
 
 #: fish/cmds.c:679 fish/cmds.c:979
 msgid "download a file to the local machine given its inode"
-msgstr "lejupielādēt failu uz lokālo datoru pēc tā inode"
+msgstr "lejupielādēt datni uz lokālo datoru pēc tās inode"
 
 #: fish/cmds.c:680
 msgid "download a file to the local machine with offset and size"
-msgstr "lejupielādēt failu uz lokālo datoru ar nobīdi un izmēru"
+msgstr "lejupielādēt datni uz lokālo datoru ar nobīdi un izmēru"
 
 #: fish/cmds.c:681
 msgid "drop kernel page cache, dentries and inodes"
@@ -887,11 +887,11 @@ msgstr "atmest kodola lappušu kešatmiņu, dentries un inodes"
 
 #: fish/cmds.c:682
 msgid "estimate file space usage"
-msgstr "novērtēt failu vietas lietojumu"
+msgstr "novērtēt datņu vietas lietojumu"
 
 #: fish/cmds.c:683 fish/cmds.c:684
 msgid "check an ext2/ext3 filesystem"
-msgstr "pārbaudīt ext2/ext3 failu sistēmu"
+msgstr "pārbaudīt ext2/ext3 datņu sistēmu"
 
 #: fish/cmds.c:685
 msgid "display a line of text"
@@ -903,7 +903,7 @@ msgstr "atbalsot argumentus atpakaļ klientam"
 
 #: fish/cmds.c:687
 msgid "edit a file"
-msgstr "rediģēt failu"
+msgstr "rediģēt datni"
 
 #: fish/cmds.c:688 fish/cmds.c:689 fish/cmds.c:701 fish/cmds.c:702
 #: fish/cmds.c:761 fish/cmds.c:762 fish/cmds.c:1222 fish/cmds.c:1223
@@ -913,7 +913,7 @@ msgstr "atgriezt rindas, kas atbilst šablonam"
 
 #: fish/cmds.c:693
 msgid "test if two files have equal contents"
-msgstr "pārbaudīt, vai diviem failiem ir vienāds saturs"
+msgstr "pārbaudīt, vai divām datnēm ir vienāds saturs"
 
 #: fish/cmds.c:694
 msgid "register a handler for an event or events"
@@ -921,60 +921,59 @@ msgstr "reģistrēt apdarinātāju notikumam vai notikumiem"
 
 #: fish/cmds.c:695
 msgid "test if file or directory exists"
-msgstr "pārbaudīt, vai fails vai direktorija eksistē"
+msgstr "pārbaudīt, vai datne vai mape eksistē"
 
 #: fish/cmds.c:696
 msgid "install the SYSLINUX bootloader on an ext2/3/4 or btrfs filesystem"
-msgstr "instalēt SYSLINUX sāknētāju ext2/3/4 vai btrfs failu sistēmā"
+msgstr "instalēt SYSLINUX sāknētāju ext2/3/4 vai btrfs datņu sistēmā"
 
 #: fish/cmds.c:697
 msgid "expand a f2fs filesystem"
-msgstr "paplašināt f2fs failu sistēmu"
+msgstr "paplašināt f2fs datņu sistēmu"
 
 #: fish/cmds.c:698 fish/cmds.c:699
 msgid "preallocate a file in the guest filesystem"
-msgstr "iepriekš piešķirt failu viesa failu sistēmā"
+msgstr "iepriekš piešķirt datni viesa datņu sistēmā"
 
 #: fish/cmds.c:703
 msgid "determine file type"
-msgstr "noteikt faila tipu"
+msgstr "noteikt datnes tipu"
 
 #: fish/cmds.c:704
 msgid "detect the architecture of a binary file"
-msgstr "noteikt binārā faila arhitektūru"
+msgstr "noteikt binārās datnes arhitektūru"
 
 #: fish/cmds.c:705
 msgid "return the size of the file in bytes"
-msgstr "atgriezt faila izmēru baitos"
+msgstr "atgriezt datnes izmēru baitos"
 
 #: fish/cmds.c:706
 msgid "check if filesystem is available"
-msgstr "pārbaudīt, vai failu sistēma ir pieejama"
+msgstr "pārbaudīt, vai datņu sistēma ir pieejama"
 
 #: fish/cmds.c:707
 msgid "walk through the filesystem content"
-msgstr "pārstaigāt failu sistēmas saturu"
+msgstr "pārstaigāt datņu sistēmas saturu"
 
 #: fish/cmds.c:708
 msgid "fill a file with octets"
-msgstr "aizpildīt failu ar oktetiem"
+msgstr "aizpildīt datni ar oktetiem"
 
 #: fish/cmds.c:709
 msgid "fill a directory with empty files"
-msgstr "aizpildīt direktoriju ar tukšiem failiem"
+msgstr "aizpildīt mapi ar tukšām datnēm"
 
 #: fish/cmds.c:710
 msgid "fill a file with a repeating pattern of bytes"
-msgstr "aizpildīt failu ar atkārtotu baitu šablonu"
+msgstr "aizpildīt datni ar atkārtotu baitu šablonu"
 
 #: fish/cmds.c:711
 msgid "find all files and directories"
-msgstr "atrast visus failus un direktorijas"
+msgstr "atrast visas datnes un mapes"
 
 #: fish/cmds.c:712
 msgid "find all files and directories, returning NUL-separated list"
-msgstr ""
-"atrast visus failus un direktorijas, atgriežot ar NUL atdalītu sarakstu"
+msgstr "atrast visas datnes un mapes, atgriežot ar NUL atdalītu sarakstu"
 
 #: fish/cmds.c:713
 msgid "search the entries associated to the given inode"
@@ -982,7 +981,7 @@ msgstr "meklēt ar norādīto inode saistītos ierakstus"
 
 #: fish/cmds.c:714
 msgid "find a filesystem by label"
-msgstr "atrast failu sistēmu pēc etiķetes"
+msgstr "atrast datņu sistēmu pēc etiķetes"
 
 #: fish/cmds.c:715
 msgid "find a partition by label"
@@ -994,15 +993,15 @@ msgstr "atrast nodalījumu pēc UUID"
 
 #: fish/cmds.c:717
 msgid "find a filesystem by UUID"
-msgstr "atrast failu sistēmu pēc UUID"
+msgstr "atrast datņu sistēmu pēc UUID"
 
 #: fish/cmds.c:718
 msgid "run the filesystem checker"
-msgstr "palaist failu sistēmas pārbaudītāju"
+msgstr "palaist datņu sistēmas pārbaudītāju"
 
 #: fish/cmds.c:719
 msgid "trim free space in a filesystem"
-msgstr "apgriezt brīvo vietu failu sistēmā"
+msgstr "apgriezt brīvo vietu datņu sistēmā"
 
 #: fish/cmds.c:723
 msgid "get the additional kernel options"
@@ -1026,7 +1025,7 @@ msgstr "iegūt aizmugursistēmas iestatījumus"
 
 #: fish/cmds.c:729
 msgid "get the appliance cache directory"
-msgstr "iegūt palīgsistēmas kešatmiņas direktoriju"
+msgstr "iegūt palīgsistēmas kešatmiņas mapi"
 
 #: fish/cmds.c:730
 msgid "get direct appliance mode flag"
@@ -1034,23 +1033,23 @@ msgstr "iegūt tiešā palīgsistēmas režīma karogu"
 
 #: fish/cmds.c:731
 msgid "get ext2 file attributes of a file"
-msgstr "iegūt faila ext2 atribūtus"
+msgstr "iegūt datnes ext2 atribūtus"
 
 #: fish/cmds.c:732
 msgid "get ext2 file generation of a file"
-msgstr "iegūt faila ext2 paaudzi"
+msgstr "iegūt datnes ext2 paaudzi"
 
 #: fish/cmds.c:733
 msgid "get the ext2/3/4 filesystem label"
-msgstr "iegūt ext2/3/4 failu sistēmas etiķeti"
+msgstr "iegūt ext2/3/4 datņu sistēmas etiķeti"
 
 #: fish/cmds.c:734
 msgid "get the ext2/3/4 filesystem UUID"
-msgstr "iegūt ext2/3/4 failu sistēmas UUID"
+msgstr "iegūt ext2/3/4 datņu sistēmas UUID"
 
 #: fish/cmds.c:735
 msgid "get the hypervisor binary"
-msgstr "iegūt hipervizora bināro failu"
+msgstr "iegūt hipervizora bināro datni"
 
 #: fish/cmds.c:736
 msgid "get the handle identifier"
@@ -1098,7 +1097,7 @@ msgstr "iegūt programmas nosaukumu"
 
 #: fish/cmds.c:747
 msgid "get the hypervisor binary (usually qemu)"
-msgstr "iegūt hipervizora bināro failu (parasti qemu)"
+msgstr "iegūt hipervizora bināro datni (parasti qemu)"
 
 #: fish/cmds.c:748
 msgid "get recovery process enabled flag"
@@ -1114,11 +1113,11 @@ msgstr "iegūt virtuālo CPU skaitu palīgsistēmā"
 
 #: fish/cmds.c:751
 msgid "get the temporary directory for sockets and PID files"
-msgstr "iegūt pagaidu direktoriju ligzdām un PID failiem"
+msgstr "iegūt pagaidu mapi ligzdām un PID datnēm"
 
 #: fish/cmds.c:752
 msgid "get the temporary directory"
-msgstr "iegūt pagaidu direktoriju"
+msgstr "iegūt pagaidu mapi"
 
 #: fish/cmds.c:753
 msgid "get command trace enabled flag"
@@ -1142,7 +1141,7 @@ msgstr "iegūt vienu paplašināto atribūtu"
 
 #: fish/cmds.c:758 fish/cmds.c:871
 msgid "list extended attributes of a file or directory"
-msgstr "uzskaitīt faila vai direktorijas paplašinātos atribūtus"
+msgstr "uzskaitīt datnes vai mapes paplašinātos atribūtus"
 
 #: fish/cmds.c:759
 msgid "expand wildcards in command"
@@ -1158,15 +1157,15 @@ msgstr "instalēt GRUB 1"
 
 #: fish/cmds.c:764
 msgid "return first 10 lines of a file"
-msgstr "atgriezt faila pirmās 10 rindas"
+msgstr "atgriezt datnes pirmās 10 rindas"
 
 #: fish/cmds.c:765
 msgid "return first N lines of a file"
-msgstr "atgriezt faila pirmās N rindas"
+msgstr "atgriezt datnes pirmās N rindas"
 
 #: fish/cmds.c:766
 msgid "dump a file in hexadecimal"
-msgstr "izmest failu heksadecimāli"
+msgstr "izmest datni heksadecimāli"
 
 #: fish/cmds.c:767
 msgid "edit with a hex editor"
@@ -1218,7 +1217,7 @@ msgstr "atgriezt mezglam piesaistīto vērtību sarakstu"
 
 #: fish/cmds.c:779
 msgid "open a Windows Registry hive file"
-msgstr "atvērt Windows reģistra stropa failu"
+msgstr "atvērt Windows reģistra stropa datni"
 
 #: fish/cmds.c:780
 msgid "return the root node of the hive"
@@ -1242,11 +1241,11 @@ msgstr "atgriezt datu lauku no korteža (atslēga, datu tips, dati)"
 
 #: fish/cmds.c:792
 msgid "list the contents of a single file in an initrd"
-msgstr "uzskaitīt viena initrd faila saturu"
+msgstr "uzskaitīt viena initrd datnes saturu"
 
 #: fish/cmds.c:793
 msgid "list files in an initrd"
-msgstr "uzskaitīt initrd failus"
+msgstr "uzskaitīt initrd datnes"
 
 #: fish/cmds.c:794
 msgid "add an inotify watch"
@@ -1258,7 +1257,7 @@ msgstr "aizvērt inotify rokturi"
 
 #: fish/cmds.c:796
 msgid "return list of watched files that had events"
-msgstr "atgriezt uzraudzīto failu sarakstu, kuriem bija notikumi"
+msgstr "atgriezt uzraudzīto datņu sarakstu, kuriem bija notikumi"
 
 #: fish/cmds.c:797
 msgid "create an inotify handle"
@@ -1290,7 +1289,7 @@ msgstr "iegūt diskdziņu burtu kartējumus"
 
 #: fish/cmds.c:804
 msgid "get filesystems associated with inspected operating system"
-msgstr "iegūt ar pārbaudīto operētājsistēmu saistītās failu sistēmas"
+msgstr "iegūt ar pārbaudīto operētājsistēmu saistītās datņu sistēmas"
 
 #: fish/cmds.c:805
 msgid "get format of inspected operating system"
@@ -1402,7 +1401,7 @@ msgstr "vai ir konfigurēšanas stāvoklī"
 
 #: fish/cmds.c:833
 msgid "test if a directory"
-msgstr "pārbaudīt, vai ir direktorija"
+msgstr "pārbaudīt, vai ir mape"
 
 #: fish/cmds.c:834
 msgid "test if FIFO (named pipe)"
@@ -1410,7 +1409,7 @@ msgstr "pārbaudīt, vai ir FIFO (nosaukts konveijers)"
 
 #: fish/cmds.c:835
 msgid "test if a regular file"
-msgstr "pārbaudīt, vai ir parasts fails"
+msgstr "pārbaudīt, vai ir parasta datne"
 
 #: fish/cmds.c:836
 msgid "test if mountable is a logical volume"
@@ -1430,7 +1429,7 @@ msgstr "pārbaudīt, vai ierīce ir vesela ierīce"
 
 #: fish/cmds.c:840
 msgid "test if a file contains all zero bytes"
-msgstr "pārbaudīt, vai fails satur tikai nulles baitus"
+msgstr "pārbaudīt, vai datne satur tikai nulles baitus"
 
 #: fish/cmds.c:841
 msgid "test if a device contains all zero bytes"
@@ -1438,7 +1437,7 @@ msgstr "pārbaudīt, vai ierīce satur tikai nulles baitus"
 
 #: fish/cmds.c:842
 msgid "get ISO information from primary volume descriptor of ISO file"
-msgstr "iegūt ISO informāciju no ISO faila primārā sējuma deskriptora"
+msgstr "iegūt ISO informāciju no ISO datnes primārā sējuma deskriptora"
 
 #: fish/cmds.c:843
 msgid "get ISO information from primary volume descriptor of device"
@@ -1478,7 +1477,7 @@ msgstr "izlaist žurnālā uz priekšu vai atpakaļ"
 
 #: fish/cmds.c:852
 msgid "kill processes using the mounted filesystems"
-msgstr "nogalināt procesus, kas izmanto montētās failu sistēmas"
+msgstr "nogalināt procesus, kas izmanto montētās datņu sistēmas"
 
 #: fish/cmds.c:853
 msgid "kill the hypervisor"
@@ -1490,7 +1489,7 @@ msgstr "palaist aizmugursistēmu"
 
 #: fish/cmds.c:855
 msgid "change working directory"
-msgstr "mainīt darba direktoriju"
+msgstr "mainīt darba mapi"
 
 #: fish/cmds.c:857
 msgid "scan and create Windows dynamic disk volumes"
@@ -1530,7 +1529,7 @@ msgstr "atgriezt Windows dinamisko disku sējuma tipu"
 
 #: fish/cmds.c:872
 msgid "list 9p filesystems"
-msgstr "uzskaitīt 9p failu sistēmas"
+msgstr "uzskaitīt 9p datņu sistēmas"
 
 #: fish/cmds.c:873
 msgid "list the block devices"
@@ -1550,7 +1549,7 @@ msgstr "uzskaitīt notikumu apdarinātājus"
 
 #: fish/cmds.c:877
 msgid "list filesystems"
-msgstr "uzskaitīt failu sistēmas"
+msgstr "uzskaitīt datņu sistēmas"
 
 #: fish/cmds.c:878
 msgid "list all Windows dynamic disk partitions"
@@ -1570,11 +1569,11 @@ msgstr "uzskaitīt nodalījumus"
 
 #: fish/cmds.c:882
 msgid "list the files in a directory (long format)"
-msgstr "uzskaitīt direktorijas failus (garajā formātā)"
+msgstr "uzskaitīt mapes datnes (garajā formātā)"
 
 #: fish/cmds.c:883
 msgid "list the files in a directory (long format with SELinux contexts)"
-msgstr "uzskaitīt direktorijas failus (garajā formātā ar SELinux kontekstiem)"
+msgstr "uzskaitīt mapes datnes (garajā formātā ar SELinux kontekstiem)"
 
 #: fish/cmds.c:884 fish/cmds.c:885
 msgid "create a hard link"
@@ -1586,27 +1585,27 @@ msgstr "izveidot simbolisko saiti"
 
 #: fish/cmds.c:888 fish/cmds.c:1053
 msgid "remove extended attribute of a file or directory"
-msgstr "noņemt faila vai direktorijas paplašināto atribūtu"
+msgstr "noņemt datnes vai mapes paplašināto atribūtu"
 
 #: fish/cmds.c:889
 msgid "list the files in a directory"
-msgstr "uzskaitīt direktorijas failus"
+msgstr "uzskaitīt mapes datnes"
 
 #: fish/cmds.c:890
 msgid "get list of files in a directory"
-msgstr "iegūt direktorijas failu sarakstu"
+msgstr "iegūt mapes datņu sarakstu"
 
 #: fish/cmds.c:891 fish/cmds.c:1114
 msgid "set extended attribute of a file or directory"
-msgstr "iestatīt faila vai direktorijas paplašināto atribūtu"
+msgstr "iestatīt datnes vai mapes paplašināto atribūtu"
 
 #: fish/cmds.c:892 fish/cmds.c:894
 msgid "get file information for a symbolic link"
-msgstr "iegūt simboliskās saites faila informāciju"
+msgstr "iegūt simboliskās saites datnes informāciju"
 
 #: fish/cmds.c:893 fish/cmds.c:895
 msgid "lstat on multiple files"
-msgstr "lstat vairākiem failiem"
+msgstr "lstat vairākām datnēm"
 
 #: fish/cmds.c:896
 msgid "add a key on a LUKS encrypted device"
@@ -1690,7 +1689,7 @@ msgstr "iegūt loģiskā sējuma UUID"
 
 #: fish/cmds.c:918
 msgid "lgetxattr on multiple files"
-msgstr "lgetxattr vairākiem failiem"
+msgstr "lgetxattr vairākām datnēm"
 
 #: fish/cmds.c:919
 msgid "open the manual"
@@ -1718,27 +1717,27 @@ msgstr "apturēt Linux md (RAID) ierīci"
 
 #: fish/cmds.c:931
 msgid "create a directory"
-msgstr "izveidot direktoriju"
+msgstr "izveidot mapi"
 
 #: fish/cmds.c:932
 msgid "create a directory with a particular mode"
-msgstr "izveidot direktoriju ar noteiktu režīmu"
+msgstr "izveidot mapi ar noteiktu režīmu"
 
 #: fish/cmds.c:933
 msgid "create a directory and parents"
-msgstr "izveidot direktoriju un vecākdirektorijas"
+msgstr "izveidot mapi un vecākmapes"
 
 #: fish/cmds.c:934
 msgid "create a temporary directory"
-msgstr "izveidot pagaidu direktoriju"
+msgstr "izveidot pagaidu mapi"
 
 #: fish/cmds.c:935
 msgid "create an ext2/ext3/ext4 filesystem on device"
-msgstr "izveidot ierīcē ext2/ext3/ext4 failu sistēmu"
+msgstr "izveidot ierīcē ext2/ext3/ext4 datņu sistēmu"
 
 #: fish/cmds.c:936 fish/cmds.c:937 fish/cmds.c:938
 msgid "make ext2/3/4 filesystem with external journal"
-msgstr "izveidot ext2/3/4 failu sistēmu ar ārēju žurnālu"
+msgstr "izveidot ext2/3/4 datņu sistēmu ar ārēju žurnālu"
 
 #: fish/cmds.c:939
 msgid "make ext2/3/4 external journal"
@@ -1758,19 +1757,19 @@ msgstr "izveidot FIFO (nosauktu konveijeru)"
 
 #: fish/cmds.c:943
 msgid "make a filesystem"
-msgstr "izveidot failu sistēmu"
+msgstr "izveidot datņu sistēmu"
 
 #: fish/cmds.c:944
 msgid "make a filesystem with block size"
-msgstr "izveidot failu sistēmu ar bloka izmēru"
+msgstr "izveidot datņu sistēmu ar bloka izmēru"
 
 #: fish/cmds.c:945
 msgid "create a btrfs filesystem"
-msgstr "izveidot btrfs failu sistēmu"
+msgstr "izveidot btrfs datņu sistēmu"
 
 #: fish/cmds.c:946
 msgid "make lost+found directory on an ext2/3/4 filesystem"
-msgstr "izveidot direktoriju lost+found ext2/3/4 failu sistēmā"
+msgstr "izveidot mapi lost+found ext2/3/4 datņu sistēmā"
 
 #: fish/cmds.c:947
 msgid "create a mountpoint"
@@ -1790,7 +1789,7 @@ msgstr "izveidot rakstzīmju ierīces mezglu"
 
 #: fish/cmds.c:951
 msgid "create a squashfs filesystem"
-msgstr "izveidot squashfs failu sistēmu"
+msgstr "izveidot squashfs datņu sistēmu"
 
 #: fish/cmds.c:952
 msgid "create a swap partition"
@@ -1806,11 +1805,11 @@ msgstr "izveidot maiņatmiņas nodalījumu ar norādītu UUID"
 
 #: fish/cmds.c:955
 msgid "create a swap file"
-msgstr "izveidot maiņatmiņas failu"
+msgstr "izveidot maiņatmiņas datni"
 
 #: fish/cmds.c:956
 msgid "create a temporary file"
-msgstr "izveidot pagaidu failu"
+msgstr "izveidot pagaidu datni"
 
 #: fish/cmds.c:957
 msgid "load a kernel module"
@@ -1818,27 +1817,27 @@ msgstr "ielādēt kodola moduli"
 
 #: fish/cmds.c:958
 msgid "view a file"
-msgstr "skatīt failu"
+msgstr "skatīt datni"
 
 #: fish/cmds.c:959
 msgid "mount a guest disk at a position in the filesystem"
-msgstr "montēt viesa disku noteiktā failu sistēmas vietā"
+msgstr "montēt viesa disku noteiktā datņu sistēmas vietā"
 
 #: fish/cmds.c:960
 msgid "mount 9p filesystem"
-msgstr "montēt 9p failu sistēmu"
+msgstr "montēt 9p datņu sistēmu"
 
 #: fish/cmds.c:961
 msgid "mount on the local filesystem"
-msgstr "montēt lokālajā failu sistēmā"
+msgstr "montēt lokālajā datņu sistēmā"
 
 #: fish/cmds.c:962
 msgid "run main loop of mount on the local filesystem"
-msgstr "palaist montēšanas lokālajā failu sistēmā galveno ciklu"
+msgstr "palaist montēšanas lokālajā datņu sistēmā galveno ciklu"
 
 #: fish/cmds.c:963
 msgid "mount a file using the loop device"
-msgstr "montēt failu, izmantojot cilpas ierīci"
+msgstr "montēt datni, izmantojot cilpas ierīci"
 
 #: fish/cmds.c:964
 msgid "mount a guest disk with mount options"
@@ -1866,11 +1865,11 @@ msgstr "rādīt montēšanas punktus"
 
 #: fish/cmds.c:970
 msgid "show mounted filesystems"
-msgstr "rādīt montētās failu sistēmas"
+msgstr "rādīt montētās datņu sistēmas"
 
 #: fish/cmds.c:971
 msgid "move a file"
-msgstr "pārvietot failu"
+msgstr "pārvietot datni"
 
 #: fish/cmds.c:975
 msgid "negate a command"
@@ -1886,15 +1885,15 @@ msgstr "zondēt NTFS sējumu"
 
 #: fish/cmds.c:978
 msgid "change file permissions on NTFS filesystem"
-msgstr "mainīt failu atļaujas NTFS failu sistēmā"
+msgstr "mainīt datņu atļaujas NTFS datņu sistēmā"
 
 #: fish/cmds.c:980
 msgid "restore NTFS from backup file"
-msgstr "atjaunot NTFS no dublējuma faila"
+msgstr "atjaunot NTFS no dublējuma datnes"
 
 #: fish/cmds.c:981
 msgid "save NTFS to backup file"
-msgstr "saglabāt NTFS dublējuma failā"
+msgstr "saglabāt NTFS dublējuma datnē"
 
 #: fish/cmds.c:982
 msgid "fix common errors and force Windows to check NTFS"
@@ -1902,11 +1901,11 @@ msgstr "izlabot biežākās kļūdas un likt Windows pārbaudīt NTFS"
 
 #: fish/cmds.c:983
 msgid "resize an NTFS filesystem"
-msgstr "mainīt NTFS failu sistēmas izmēru"
+msgstr "mainīt NTFS datņu sistēmas izmēru"
 
 #: fish/cmds.c:984
 msgid "resize an NTFS filesystem (with size)"
-msgstr "mainīt NTFS failu sistēmas izmēru (ar izmēru)"
+msgstr "mainīt NTFS datņu sistēmas izmēru (ar izmēru)"
 
 #: fish/cmds.c:985 fish/cmds.c:986
 msgid "parse the environment and set handle flags accordingly"
@@ -2022,7 +2021,7 @@ msgstr "pingēt viesa dēmonu"
 
 #: fish/cmds.c:1023
 msgid "read part of a file"
-msgstr "nolasīt faila daļu"
+msgstr "nolasīt datnes daļu"
 
 #: fish/cmds.c:1024
 msgid "read part of a device"
@@ -2062,7 +2061,7 @@ msgstr "iegūt fiziskā sējuma UUID"
 
 #: fish/cmds.c:1037
 msgid "write to part of a file"
-msgstr "rakstīt faila daļā"
+msgstr "rakstīt datnes daļā"
 
 #: fish/cmds.c:1038
 msgid "write to part of a device"
@@ -2070,15 +2069,15 @@ msgstr "rakstīt ierīces daļā"
 
 #: fish/cmds.c:1042
 msgid "read a file"
-msgstr "nolasīt failu"
+msgstr "nolasīt datni"
 
 #: fish/cmds.c:1043
 msgid "read file as lines"
-msgstr "nolasīt failu kā rindas"
+msgstr "nolasīt datni kā rindas"
 
 #: fish/cmds.c:1044
 msgid "read directories entries"
-msgstr "nolasīt direktoriju ierakstus"
+msgstr "nolasīt mapju ierakstus"
 
 #: fish/cmds.c:1045
 msgid "read the target of a symbolic link"
@@ -2086,7 +2085,7 @@ msgstr "nolasīt simboliskās saites mērķi"
 
 #: fish/cmds.c:1046
 msgid "readlink on multiple files"
-msgstr "readlink vairākiem failiem"
+msgstr "readlink vairākām datnēm"
 
 #: fish/cmds.c:1047
 msgid "canonicalized absolute pathname"
@@ -2094,15 +2093,15 @@ msgstr "kanonizēts absolūtais ceļa nosaukums"
 
 #: fish/cmds.c:1051
 msgid "remount a filesystem with different options"
-msgstr "atkārtoti montēt failu sistēmu ar citām opcijām"
+msgstr "atkārtoti montēt datņu sistēmu ar citām opcijām"
 
 #: fish/cmds.c:1052
 msgid "remove a disk image"
-msgstr "noņemt diska attēlu"
+msgstr "noņemt diska tēlu"
 
 #: fish/cmds.c:1054
 msgid "rename a file on the same filesystem"
-msgstr "pārdēvēt failu tajā pašā failu sistēmā"
+msgstr "pārdēvēt datni tajā pašā datņu sistēmā"
 
 #: fish/cmds.c:1055
 msgid "close and reopen libguestfs handle"
@@ -2110,31 +2109,31 @@ msgstr "aizvērt un atkārtoti atvērt libguestfs rokturi"
 
 #: fish/cmds.c:1056
 msgid "resize an ext2, ext3 or ext4 filesystem"
-msgstr "mainīt ext2, ext3 vai ext4 failu sistēmas izmēru"
+msgstr "mainīt ext2, ext3 vai ext4 datņu sistēmas izmēru"
 
 #: fish/cmds.c:1057
 msgid "resize an ext2, ext3 or ext4 filesystem to the minimum size"
-msgstr "mainīt ext2, ext3 vai ext4 failu sistēmas izmēru uz minimālo"
+msgstr "mainīt ext2, ext3 vai ext4 datņu sistēmas izmēru uz minimālo"
 
 #: fish/cmds.c:1058
 msgid "resize an ext2, ext3 or ext4 filesystem (with size)"
-msgstr "mainīt ext2, ext3 vai ext4 failu sistēmas izmēru (ar izmēru)"
+msgstr "mainīt ext2, ext3 vai ext4 datņu sistēmas izmēru (ar izmēru)"
 
 #: fish/cmds.c:1059
 msgid "remove a file"
-msgstr "noņemt failu"
+msgstr "noņemt datni"
 
 #: fish/cmds.c:1060
 msgid "remove a file ignoring errors"
-msgstr "noņemt failu, ignorējot kļūdas"
+msgstr "noņemt datni, ignorējot kļūdas"
 
 #: fish/cmds.c:1061
 msgid "remove a file or directory recursively"
-msgstr "rekursīvi noņemt failu vai direktoriju"
+msgstr "rekursīvi noņemt datni vai mapi"
 
 #: fish/cmds.c:1062
 msgid "remove a directory"
-msgstr "noņemt direktoriju"
+msgstr "noņemt mapi"
 
 #: fish/cmds.c:1063
 msgid "remove a mountpoint"
@@ -2142,15 +2141,15 @@ msgstr "noņemt montēšanas punktu"
 
 #: fish/cmds.c:1064
 msgid "synchronize the contents of two directories"
-msgstr "sinhronizēt divu direktoriju saturu"
+msgstr "sinhronizēt divu mapju saturu"
 
 #: fish/cmds.c:1065
 msgid "synchronize host or remote filesystem with filesystem"
-msgstr "sinhronizēt resursdatora vai attālo failu sistēmu ar failu sistēmu"
+msgstr "sinhronizēt resursdatora vai attālo datņu sistēmu ar datņu sistēmu"
 
 #: fish/cmds.c:1066
 msgid "synchronize filesystem with host or remote filesystem"
-msgstr "sinhronizēt failu sistēmu ar resursdatora vai attālo failu sistēmu"
+msgstr "sinhronizēt datņu sistēmu ar resursdatora vai attālo datņu sistēmu"
 
 #: fish/cmds.c:1073
 msgid "scrub (securely wipe) a device"
@@ -2158,7 +2157,7 @@ msgstr "attīrīt (droši notīrīt) ierīci"
 
 #: fish/cmds.c:1074
 msgid "scrub (securely wipe) a file"
-msgstr "attīrīt (droši notīrīt) failu"
+msgstr "attīrīt (droši notīrīt) datni"
 
 #: fish/cmds.c:1075
 msgid "scrub (securely wipe) free space"
@@ -2166,7 +2165,7 @@ msgstr "attīrīt (droši notīrīt) brīvo vietu"
 
 #: fish/cmds.c:1079
 msgid "relabel parts of the filesystem"
-msgstr "pārmarķēt failu sistēmas daļas"
+msgstr "pārmarķēt datņu sistēmas daļas"
 
 #: fish/cmds.c:1080
 msgid "add options to kernel command line"
@@ -2190,7 +2189,7 @@ msgstr "aizstāt aizmugursistēmas iestatījumu virknes"
 
 #: fish/cmds.c:1086
 msgid "set the appliance cache directory"
-msgstr "iestatīt palīgsistēmas kešatmiņas direktoriju"
+msgstr "iestatīt palīgsistēmas kešatmiņas mapi"
 
 #: fish/cmds.c:1087
 msgid "enable or disable direct appliance mode"
@@ -2198,23 +2197,23 @@ msgstr "iespējot vai atspējot tiešo palīgsistēmas režīmu"
 
 #: fish/cmds.c:1088
 msgid "set ext2 file attributes of a file"
-msgstr "iestatīt faila ext2 atribūtus"
+msgstr "iestatīt datnes ext2 atribūtus"
 
 #: fish/cmds.c:1089
 msgid "set ext2 file generation of a file"
-msgstr "iestatīt faila ext2 paaudzi"
+msgstr "iestatīt datnes ext2 paaudzi"
 
 #: fish/cmds.c:1090
 msgid "set the ext2/3/4 filesystem label"
-msgstr "iestatīt ext2/3/4 failu sistēmas etiķeti"
+msgstr "iestatīt ext2/3/4 datņu sistēmas etiķeti"
 
 #: fish/cmds.c:1091
 msgid "set the ext2/3/4 filesystem UUID"
-msgstr "iestatīt ext2/3/4 failu sistēmas UUID"
+msgstr "iestatīt ext2/3/4 datņu sistēmas UUID"
 
 #: fish/cmds.c:1092
 msgid "set the hypervisor binary"
-msgstr "iestatīt hipervizora bināro failu"
+msgstr "iestatīt hipervizora bināro datni"
 
 #: fish/cmds.c:1093
 msgid "set the handle identifier"
@@ -2222,7 +2221,7 @@ msgstr "iestatīt roktura identifikatoru"
 
 #: fish/cmds.c:1094
 msgid "set filesystem label"
-msgstr "iestatīt failu sistēmas etiķeti"
+msgstr "iestatīt datņu sistēmas etiķeti"
 
 #: fish/cmds.c:1095
 msgid "pass requested credential back to libvirt"
@@ -2254,7 +2253,7 @@ msgstr "iestatīt programmas nosaukumu"
 
 #: fish/cmds.c:1102
 msgid "set the hypervisor binary (usually qemu)"
-msgstr "iestatīt hipervizora bināro failu (parasti qemu)"
+msgstr "iestatīt hipervizora bināro datni (parasti qemu)"
 
 #: fish/cmds.c:1103
 msgid "enable or disable the recovery process"
@@ -2270,7 +2269,7 @@ msgstr "iestatīt virtuālo CPU skaitu palīgsistēmā"
 
 #: fish/cmds.c:1106
 msgid "set the temporary directory"
-msgstr "iestatīt pagaidu direktoriju"
+msgstr "iestatīt pagaidu mapi"
 
 #: fish/cmds.c:1107
 msgid "enable or disable command traces"
@@ -2278,11 +2277,11 @@ msgstr "iespējot vai atspējot komandu izsekošanu"
 
 #: fish/cmds.c:1108
 msgid "set the filesystem UUID"
-msgstr "iestatīt failu sistēmas UUID"
+msgstr "iestatīt datņu sistēmas UUID"
 
 #: fish/cmds.c:1109
 msgid "set a random UUID for the filesystem"
-msgstr "iestatīt failu sistēmai nejaušu UUID"
+msgstr "iestatīt datņu sistēmai nejaušu UUID"
 
 #: fish/cmds.c:1110
 msgid "set verbose mode"
@@ -2298,7 +2297,7 @@ msgstr "iestatīt vides mainīgo"
 
 #: fish/cmds.c:1113
 msgid "low level relabel parts of the filesystem"
-msgstr "zema līmeņa failu sistēmas daļu pārmarķēšana"
+msgstr "zema līmeņa datņu sistēmas daļu pārmarķēšana"
 
 #: fish/cmds.c:1115 fish/cmds.c:1116
 msgid "create partitions on a block device"
@@ -2338,19 +2337,19 @@ msgstr "gulēt dažas sekundes"
 
 #: fish/cmds.c:1129
 msgid "create a sparse disk image and add"
-msgstr "izveidot retinātu diska attēlu un pievienot"
+msgstr "izveidot retinātu diska tēlu un pievienot"
 
 #: fish/cmds.c:1130 fish/cmds.c:1131
 msgid "get file information"
-msgstr "iegūt faila informāciju"
+msgstr "iegūt datnes informāciju"
 
 #: fish/cmds.c:1132
 msgid "get file system statistics"
-msgstr "iegūt failu sistēmas statistiku"
+msgstr "iegūt datņu sistēmas statistiku"
 
 #: fish/cmds.c:1133 fish/cmds.c:1134
 msgid "print the printable strings in a file"
-msgstr "izvadīt drukājamās virknes failā"
+msgstr "izvadīt drukājamās virknes datnē"
 
 #: fish/cmds.c:1135
 msgid "list supported groups of commands"
@@ -2362,7 +2361,7 @@ msgstr "atspējot maiņatmiņu ierīcē"
 
 #: fish/cmds.c:1137
 msgid "disable swap on file"
-msgstr "atspējot maiņatmiņu failā"
+msgstr "atspējot maiņatmiņu datnē"
 
 #: fish/cmds.c:1138
 msgid "disable swap on labeled swap partition"
@@ -2378,7 +2377,7 @@ msgstr "iespējot maiņatmiņu ierīcē"
 
 #: fish/cmds.c:1141
 msgid "enable swap on file"
-msgstr "iespējot maiņatmiņu failā"
+msgstr "iespējot maiņatmiņu datnē"
 
 #: fish/cmds.c:1142
 msgid "enable swap on labeled swap partition"
@@ -2390,7 +2389,7 @@ msgstr "iespējot maiņatmiņu nodalījumā pēc UUID"
 
 #: fish/cmds.c:1144
 msgid "sync disks, writes are flushed through to the disk image"
-msgstr "sinhronizēt diskus, ieraksti tiek izskaloti līdz diska attēlam"
+msgstr "sinhronizēt diskus, ieraksti tiek izskaloti līdz diska tēlam"
 
 #: fish/cmds.c:1145
 msgid "install the SYSLINUX bootloader"
@@ -2398,27 +2397,27 @@ msgstr "instalēt SYSLINUX sāknētāju"
 
 #: fish/cmds.c:1146
 msgid "return last 10 lines of a file"
-msgstr "atgriezt faila pēdējās 10 rindas"
+msgstr "atgriezt datnes pēdējās 10 rindas"
 
 #: fish/cmds.c:1147
 msgid "return last N lines of a file"
-msgstr "atgriezt faila pēdējās N rindas"
+msgstr "atgriezt datnes pēdējās N rindas"
 
 #: fish/cmds.c:1148
 msgid "unpack tarfile to directory"
-msgstr "izpakot tar failu direktorijā"
+msgstr "izpakot tar datni mapē"
 
 #: fish/cmds.c:1149
 msgid "pack directory into tarfile"
-msgstr "iepakot direktoriju tar failā"
+msgstr "iepakot mapi tar datnē"
 
 #: fish/cmds.c:1150 fish/cmds.c:1164
 msgid "unpack compressed tarball to directory"
-msgstr "izpakot saspiestu tar arhīvu direktorijā"
+msgstr "izpakot saspiestu tar arhīvu mapē"
 
 #: fish/cmds.c:1151 fish/cmds.c:1165
 msgid "pack directory into compressed tarball"
-msgstr "iepakot direktoriju saspiestā tar arhīvā"
+msgstr "iepakot mapi saspiestā tar arhīvā"
 
 #: fish/cmds.c:1152
 msgid "print elapsed time taken to run a command"
@@ -2426,19 +2425,19 @@ msgstr "izvadīt komandas izpildes laiku"
 
 #: fish/cmds.c:1156
 msgid "update file timestamps or create a new file"
-msgstr "atjaunināt failu laikspiedolus vai izveidot jaunu failu"
+msgstr "atjaunināt datņu laikspiedolus vai izveidot jaunu datni"
 
 #: fish/cmds.c:1160
 msgid "truncate a file to zero size"
-msgstr "saīsināt failu līdz nulles izmēram"
+msgstr "saīsināt datni līdz nulles izmēram"
 
 #: fish/cmds.c:1161
 msgid "truncate a file to a particular size"
-msgstr "saīsināt failu līdz noteiktam izmēram"
+msgstr "saīsināt datni līdz noteiktam izmēram"
 
 #: fish/cmds.c:1162
 msgid "adjust ext2/ext3/ext4 filesystem parameters"
-msgstr "pielāgot ext2/ext3/ext4 failu sistēmas parametrus"
+msgstr "pielāgot ext2/ext3/ext4 datņu sistēmas parametrus"
 
 #: fish/cmds.c:1163
 msgid "get ext2/ext3/ext4 superblock details"
@@ -2446,19 +2445,19 @@ msgstr "iegūt ext2/ext3/ext4 superbloka informāciju"
 
 #: fish/cmds.c:1166
 msgid "set file mode creation mask (umask)"
-msgstr "iestatīt failu režīma izveides masku (umask)"
+msgstr "iestatīt datņu režīma izveides masku (umask)"
 
 #: fish/cmds.c:1167
 msgid "unmount a filesystem"
-msgstr "atmontēt failu sistēmu"
+msgstr "atmontēt datņu sistēmu"
 
 #: fish/cmds.c:1168
 msgid "unmount all filesystems"
-msgstr "atmontēt visas failu sistēmas"
+msgstr "atmontēt visas datņu sistēmas"
 
 #: fish/cmds.c:1169
 msgid "unmount a locally mounted filesystem"
-msgstr "atmontēt lokāli montētu failu sistēmu"
+msgstr "atmontēt lokāli montētu datņu sistēmu"
 
 #: fish/cmds.c:1176
 msgid "unset an environment variable"
@@ -2466,11 +2465,11 @@ msgstr "noņemt vides mainīgo"
 
 #: fish/cmds.c:1177
 msgid "upload a file from the local machine"
-msgstr "augšupielādēt failu no lokālā datora"
+msgstr "augšupielādēt datni no lokālā datora"
 
 #: fish/cmds.c:1178
 msgid "upload a file from the local machine with offset"
-msgstr "augšupielādēt failu no lokālā datora ar nobīdi"
+msgstr "augšupielādēt datni no lokālā datora ar nobīdi"
 
 #: fish/cmds.c:1179
 msgid "cancel the current upload or download operation"
@@ -2478,7 +2477,7 @@ msgstr "atcelt pašreizējo augšupielādes vai lejupielādes darbību"
 
 #: fish/cmds.c:1180
 msgid "set timestamp of a file with nanosecond precision"
-msgstr "iestatīt faila laikspiedolu ar nanosekunžu precizitāti"
+msgstr "iestatīt datnes laikspiedolu ar nanosekunžu precizitāti"
 
 #: fish/cmds.c:1181
 msgid "appliance kernel version"
@@ -2490,11 +2489,11 @@ msgstr "iegūt bibliotēkas versijas numuru"
 
 #: fish/cmds.c:1186
 msgid "get the filesystem label"
-msgstr "iegūt failu sistēmas etiķeti"
+msgstr "iegūt datņu sistēmas etiķeti"
 
 #: fish/cmds.c:1187
 msgid "get minimum filesystem size"
-msgstr "iegūt minimālo failu sistēmas izmēru"
+msgstr "iegūt minimālo datņu sistēmas izmēru"
 
 #: fish/cmds.c:1188
 msgid "get the Linux VFS type corresponding to a mounted device"
@@ -2502,7 +2501,7 @@ msgstr "iegūt montētai ierīcei atbilstošo Linux VFS tipu"
 
 #: fish/cmds.c:1189
 msgid "get the filesystem UUID"
-msgstr "iegūt failu sistēmas UUID"
+msgstr "iegūt datņu sistēmas UUID"
 
 #: fish/cmds.c:1190
 msgid "activate or deactivate some volume groups"
@@ -2559,47 +2558,47 @@ msgstr "iegūt sējumu grupas UUID"
 
 #: fish/cmds.c:1207
 msgid "count characters in a file"
-msgstr "saskaitīt rakstzīmes failā"
+msgstr "saskaitīt rakstzīmes datnē"
 
 #: fish/cmds.c:1208
 msgid "count lines in a file"
-msgstr "saskaitīt rindas failā"
+msgstr "saskaitīt rindas datnē"
 
 #: fish/cmds.c:1209
 msgid "count words in a file"
-msgstr "saskaitīt vārdus failā"
+msgstr "saskaitīt vārdus datnē"
 
 #: fish/cmds.c:1210
 msgid "wipe a filesystem signature from a device"
-msgstr "notīrīt failu sistēmas parakstu no ierīces"
+msgstr "notīrīt datņu sistēmas parakstu no ierīces"
 
 #: fish/cmds.c:1211
 msgid "create a new file"
-msgstr "izveidot jaunu failu"
+msgstr "izveidot jaunu datni"
 
 #: fish/cmds.c:1212
 msgid "append content to end of file"
-msgstr "pievienot saturu faila beigās"
+msgstr "pievienot saturu datnes beigās"
 
 #: fish/cmds.c:1213
 msgid "create a file"
-msgstr "izveidot failu"
+msgstr "izveidot datni"
 
 #: fish/cmds.c:1214
 msgid "change parameters of an XFS filesystem"
-msgstr "mainīt XFS failu sistēmas parametrus"
+msgstr "mainīt XFS datņu sistēmas parametrus"
 
 #: fish/cmds.c:1215
 msgid "expand an existing XFS filesystem"
-msgstr "paplašināt esošu XFS failu sistēmu"
+msgstr "paplašināt esošu XFS datņu sistēmu"
 
 #: fish/cmds.c:1216 fish/cmds.c:1217
 msgid "get information about the XFS filesystem"
-msgstr "iegūt informāciju par XFS failu sistēmu"
+msgstr "iegūt informāciju par XFS datņu sistēmu"
 
 #: fish/cmds.c:1218
 msgid "repair an XFS filesystem"
-msgstr "salabot XFS failu sistēmu"
+msgstr "salabot XFS datņu sistēmu"
 
 #: fish/cmds.c:1219
 msgid "destroy previously loaded yara rules"
@@ -2611,7 +2610,7 @@ msgstr "ielādēt yara kārtulas libguestfs"
 
 #: fish/cmds.c:1221
 msgid "scan a file with the loaded yara rules"
-msgstr "skenēt failu ar ielādētajām yara kārtulām"
+msgstr "skenēt datni ar ielādētajām yara kārtulām"
 
 #: fish/cmds.c:1224
 msgid "write zeroes to the device"
@@ -2623,16 +2622,16 @@ msgstr "ierakstīt nulles visā ierīcē"
 
 #: fish/cmds.c:1226
 msgid "zero free space in a filesystem"
-msgstr "aizpildīt failu sistēmas brīvo vietu ar nullēm"
+msgstr "aizpildīt datņu sistēmas brīvo vietu ar nullēm"
 
 #: fish/cmds.c:1227
 msgid "zero unused inodes and disk blocks on ext2/3 filesystem"
 msgstr ""
-"aizpildīt neizmantotos inode un diska blokus ext2/3 failu sistēmā ar nullēm"
+"aizpildīt neizmantotos inode un diska blokus ext2/3 datņu sistēmā ar nullēm"
 
 #: fish/cmds.c:1230
 msgid "determine file type inside a compressed file"
-msgstr "noteikt faila tipu saspiesta faila iekšienē"
+msgstr "noteikt datnes tipu saspiestas datnes iekšienē"
 
 #: fish/cmds.c:1233
 msgid "Use -h <cmd> / help <cmd> to show detailed help for a command."
@@ -2645,8 +2644,8 @@ msgstr ""
 msgid ""
 "use 'copy-in <local> [<local>...] <remotedir>' to copy files into the image\n"
 msgstr ""
-"lai kopētu failus attēlā, izmantojiet „copy-in <local> [<local>...] "
-"<remotedir>”\n"
+"lai kopētu datnes tēlā, izmantojiet „copy-in <local> [<local>...] <remotedir>"
+"”\n"
 
 #: fish/copy.c:70
 #, c-format
@@ -2654,8 +2653,8 @@ msgid ""
 "use 'copy-out <remote> [<remote>...] <localdir>' to copy files out of the "
 "image\n"
 msgstr ""
-"lai kopētu failus ārā no attēla, izmantojiet „copy-out <remote> "
-"[<remote>...] <localdir>”\n"
+"lai kopētu datnes ārā no tēla, izmantojiet „copy-out <remote> [<remote>...] "
+"<localdir>”\n"
 
 #: fish/display.c:48
 #, c-format
@@ -2665,7 +2664,7 @@ msgstr "display faila_nosaukums\n"
 #: fish/edit.c:43
 #, c-format
 msgid "use '%s filename' to edit a file\n"
-msgstr "lai rediģētu failu, izmantojiet „%s faila_nosaukums”\n"
+msgstr "lai rediģētu datni, izmantojiet „%s datnes_nosaukums”\n"
 
 #: fish/event-names.c:69
 #, c-format
@@ -2755,25 +2754,25 @@ msgid ""
 "\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: viesa failu sistēmas čaula\n"
-"%s ļauj rediģēt virtuālo mašīnu failu sistēmas\n"
+"%s: viesa datņu sistēmas čaula\n"
+"%s ļauj rediģēt virtuālo mašīnu datņu sistēmas\n"
 "Autortiesības (C) 2009-2025 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] komanda [: komanda : komanda ...]\n"
 "Opcijas:\n"
 "  -h|--cmd-help        Uzskaitīt pieejamās komandas\n"
 "  -h|--cmd-help cmd    Rādīt detalizētu palīdzību par „cmd”\n"
-"  -a|--add image       Pievienot attēlu\n"
+"  -a|--add image       Pievienot tēlu\n"
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
 "  --csh                Padarīt --listen saderīgu ar csh\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
 "  --echo-keys          Neizslēgt paroles frāžu atbalsi\n"
-"  -f|--file file       Nolasīt komandas no faila\n"
+"  -f|--file file       Nolasīt komandas no datnes\n"
 "  --format[=raw|..]    Piespiest diska formātu opcijai -a\n"
 "  --help               Rādīt īsu palīdzību\n"
-"  -i|--inspector       Automātiski montēt failu sistēmas\n"
+"  -i|--inspector       Automātiski montēt datņu sistēmas\n"
 "  --key selector       Norādīt LUKS atslēgu\n"
 "  --keys-from-stdin    Nolasīt paroles frāzes no stdin\n"
 "  --listen             Klausīties attālās komandas\n"
@@ -2795,12 +2794,12 @@ msgstr ""
 "  -w|--rw              Montēt lasīšanai/rakstīšanai\n"
 "  -x                   Atbalsot katru komandu pirms izpildes\n"
 "\n"
-"Lai pārbaudītu diska attēlu, ISO, cieto disku, failu sistēmu u. c.:\n"
+"Lai pārbaudītu diska tēlu, ISO, cieto disku, datņu sistēmu u. c.:\n"
 "  %s [--ro|--rw] -i -a /ceļš/uz/disk.img\n"
 "vai\n"
 "  %s [--ro|--rw] -i -d libvirt-domēna-nosaukums\n"
 "\n"
-"Ieteicams „--ro”, lai izvairītos no jebkādas rakstīšanas diska attēlā.\n"
+"Ieteicams „--ro”, lai izvairītos no jebkādas rakstīšanas diska tēlā.\n"
 "\n"
 "Ja opcija „-i” neizdodas, palaidiet vēlreiz bez „-i” un izmantojiet komandas "
 "„run” +\n"
@@ -2870,8 +2869,8 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Laipni lūdzam guestfish — viesa failu sistēmas čaulā virtuālo mašīnu\n"
-"failu sistēmu un diska attēlu rediģēšanai.\n"
+"Laipni lūdzam guestfish — viesa datņu sistēmas čaulā virtuālo mašīnu\n"
+"datņu sistēmu un diska tēlu rediģēšanai.\n"
 "\n"
 "Ievadiet: „help” — palīdzībai par komandām\n"
 "          „man” — lai lasītu rokasgrāmatu\n"
@@ -2965,7 +2964,7 @@ msgid ""
 "For a list of commands:             guestfish -h\n"
 "For complete documentation:         man guestfish\n"
 msgstr ""
-"Vai vēlējāties atvērt diska attēlu?  guestfish -a disk.img\n"
+"Vai vēlējāties atvērt diska tēlu?  guestfish -a disk.img\n"
 "Komandu sarakstam:                  guestfish -h\n"
 "Pilnai dokumentācijai:              man guestfish\n"
 
@@ -3032,10 +3031,9 @@ msgid ""
 "Or create a new disk image using ‘-N’, or the ‘alloc’ or ‘sparse’ commands.\n"
 "Once you have done this, use the ‘run’ command.\n"
 msgstr ""
-"Pievienojiet pārbaudāmos diska attēlus ar opcijām „-a” vai „-d” vai ar\n"
+"Pievienojiet pārbaudāmos diska tēlus ar opcijām „-a” vai „-d” vai ar\n"
 "komandu „add”.\n"
-"Vai izveidojiet jaunu diska attēlu ar „-N” vai komandām „alloc” vai "
-"„sparse”.\n"
+"Vai izveidojiet jaunu diska tēlu ar „-N” vai komandām „alloc” vai „sparse”.\n"
 "Kad tas izdarīts, izmantojiet komandu „run”.\n"
 
 #: fish/help.c:54
@@ -3045,7 +3043,7 @@ msgid ""
 "mount them to examine or modify the contents using ‘mount-ro’ or\n"
 "‘mount’.\n"
 msgstr ""
-"Noskaidrojiet pieejamās failu sistēmas ar „list-filesystems” un pēc tam\n"
+"Noskaidrojiet pieejamās datņu sistēmas ar „list-filesystems” un pēc tam\n"
 "montējiet tās ar „mount-ro” vai „mount”, lai pārbaudītu vai mainītu\n"
 "saturu.\n"
 
@@ -3075,7 +3073,7 @@ msgstr "hexedit (ierīce|faila_nosaukums) [max | start max]\n"
 #: fish/hexedit.c:57
 #, c-format
 msgid "hexedit: %s is a zero length file or device\n"
-msgstr "hexedit: %s ir nulles garuma fails vai ierīce\n"
+msgstr "hexedit: %s ir nulles garuma datne vai ierīce\n"
 
 #: fish/hexedit.c:68
 #, c-format
@@ -3096,7 +3094,7 @@ msgstr "hexedit: nederīgs diapazons\n"
 #: fish/lcd.c:36
 #, c-format
 msgid "use 'lcd directory' to change local directory\n"
-msgstr "lai mainītu lokālo direktoriju, izmantojiet „lcd direktorija”\n"
+msgstr "lai mainītu lokālo mapi, izmantojiet „lcd mape”\n"
 
 #: fish/man.c:37
 #, c-format
@@ -3106,7 +3104,7 @@ msgstr "lai atvērtu rokasgrāmatu, izmantojiet „man” bez parametriem\n"
 #: fish/more.c:46
 #, c-format
 msgid "use '%s filename' to page a file\n"
-msgstr "lai lapotu failu, izmantojiet „%s faila_nosaukums”\n"
+msgstr "lai lapotu datni, izmantojiet „%s datnes_nosaukums”\n"
 
 #: fish/not.c:41
 #, c-format
@@ -3146,12 +3144,12 @@ msgstr "neizdevās pievienot saknes nodalījumu: %s"
 #: fish/prep-boot.c:69 fish/prep-boot.c:124
 #, c-format
 msgid "failed to create boot filesystem: %s"
-msgstr "neizdevās izveidot sāknēšanas failu sistēmu: %s"
+msgstr "neizdevās izveidot sāknēšanas datņu sistēmu: %s"
 
 #: fish/prep-boot.c:76 fish/prep-boot.c:145
 #, c-format
 msgid "failed to create root filesystem: %s"
-msgstr "neizdevās izveidot saknes failu sistēmu: %s"
+msgstr "neizdevās izveidot saknes datņu sistēmu: %s"
 
 #: fish/prep-boot.c:84 fish/prep-boot.c:118 fish/prep-lv.c:65 fish/prep-lv.c:81
 #: fish/prep-lv.c:106 fish/prep-lv.c:122
@@ -3176,7 +3174,7 @@ msgstr "neizdevās izveidot LV: /dev/%s/%s: %s"
 #: fish/prep-fs.c:52 fish/prep-lv.c:144
 #, c-format
 msgid "failed to create filesystem (%s): %s"
-msgstr "neizdevās izveidot failu sistēmu (%s): %s"
+msgstr "neizdevās izveidot datņu sistēmu (%s): %s"
 
 #: fish/prep.c:45
 #, c-format
@@ -3184,7 +3182,7 @@ msgid ""
 "List of available prepared disk images:\n"
 "\n"
 msgstr ""
-"Pieejamo sagatavoto diska attēlu saraksts:\n"
+"Pieejamo sagatavoto diska tēlu saraksts:\n"
 "\n"
 
 #: fish/prep.c:48
@@ -3219,9 +3217,9 @@ msgid ""
 "\n"
 "For more information see the guestfish(1) manual.\n"
 msgstr ""
-"Sagatavotie diska attēli tiek ierakstīti failā \"test1.img\" lokālajā\n"
-"direktorijā.  (\"test2.img\" utt., ja opcija -N norādīta vairākas reizes).\n"
-"Nosaukumu var aizstāt, pirms tipa norādot faila nosaukumu, piem.:\n"
+"Sagatavotie diska tēli tiek ierakstīti datnē \"test1.img\" lokālajā\n"
+"mapē.  (\"test2.img\" utt., ja opcija -N norādīta vairākas reizes).\n"
+"Nosaukumu var aizstāt, pirms tipa norādot datnes nosaukumu, piem.:\n"
 "\n"
 "  guestfish -N blank.img=fs\n"
 "\n"
@@ -3233,19 +3231,19 @@ msgid ""
 "-N parameter ‘%s’: no such prepared disk image known.\n"
 "Use 'guestfish -N help' to list possible values for the -N parameter."
 msgstr ""
-"-N parametrs „%s”: šāds sagatavotais diska attēls nav zināms.\n"
+"-N parametrs „%s”: šāds sagatavotais diska tēls nav zināms.\n"
 "Lai uzskaitītu iespējamās parametra -N vērtības, izmantojiet „guestfish -N "
 "help”."
 
 #: fish/prep.c:162
 #, c-format
 msgid "guestfish: error creating prepared disk image ‘%s’ on ‘%s’: "
-msgstr "guestfish: kļūda, veidojot sagatavoto diska attēlu „%s” uz „%s”: "
+msgstr "guestfish: kļūda, veidojot sagatavoto diska tēlu „%s” uz „%s”: "
 
 #: fish/rc.c:71
 #, c-format
 msgid "‘%s’ is not a directory or has insecure owner or permissions"
-msgstr "„%s” nav direktorija vai tai ir nedrošs īpašnieks vai atļaujas"
+msgstr "„%s” nav mape vai tai ir nedrošs īpašnieks vai atļaujas"
 
 #: fish/rc.c:288
 #, c-format
@@ -3506,24 +3504,24 @@ msgid ""
 "  -x|--trace           Trace guestfs API calls\n"
 msgstr ""
 "%s: libguestfs FUSE modulis\n"
-"%s ļauj montēt virtuālās mašīnas failu sistēmu\n"
+"%s ļauj montēt virtuālās mašīnas datņu sistēmu\n"
 "Autortiesības (C) 2009-2025 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] montēšanas_punkts\n"
 "Opcijas:\n"
-"  -a|--add image       Pievienot attēlu\n"
+"  -a|--add image       Pievienot tēlu\n"
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
-"  --dir-cache-timeout  Iestatīt readdir kešatmiņas noildzi (noklusējums 5 "
-"s)\n"
+"  --dir-cache-timeout  Iestatīt readdir kešatmiņas noildzi (noklusējums 5 s)"
+"\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
 "  --echo-keys          Neizslēgt paroles frāžu atbalsi\n"
 "  --fd=FD              Rakstīt konveijerā FD, kad montēšanas punkts ir "
 "gatavs\n"
 "  --format[=raw|..]    Piespiest diska formātu opcijai -a\n"
 "  --fuse-help          Rādīt papildu FUSE opcijas\n"
-"  -i|--inspector       Automātiski montēt failu sistēmas\n"
+"  -i|--inspector       Automātiski montēt datņu sistēmas\n"
 "  --help               Parādīt palīdzības ziņojumu un iziet\n"
 "  --key selector       Norādīt LUKS atslēgu\n"
 "  --keys-from-stdin    Nolasīt paroles frāzes no stdin\n"
@@ -3531,7 +3529,7 @@ msgstr ""
 "  --no-fork            Nedarboties kā dēmonam\n"
 "  -n|--no-sync         Nesinhronizēt automātiski\n"
 "  -o|--option opt      Nodot FUSE papildu opciju\n"
-"  --pid-file filename  Ierakstīt PID failā filename\n"
+"  --pid-file filename  Ierakstīt PID datnē filename\n"
 "  -r|--ro              Montēt tikai lasīšanai\n"
 "  --selinux            Tikai atpakaļsaderībai, neko nedara\n"
 "  -v|--verbose         Detalizēti ziņojumi\n"
@@ -3557,7 +3555,7 @@ msgstr "%s: kļūda: jānorāda vai nu -i, vai vismaz viena opcija -m.\n"
 #: fuse/guestmount.c:339
 #, c-format
 msgid "you must specify a mountpoint in the host filesystem"
-msgstr "jānorāda montēšanas punkts resursdatora failu sistēmā"
+msgstr "jānorāda montēšanas punkts resursdatora datņu sistēmā"
 
 #: fuse/guestunmount.c:61
 #, c-format
@@ -3575,12 +3573,12 @@ msgid ""
 "  -v|--verbose         Verbose messages\n"
 "  -V|--version         Display version and exit\n"
 msgstr ""
-"%s: sakopt montētu failu sistēmu\n"
+"%s: sakopt montētu datņu sistēmu\n"
 "Autortiesības (C) 2013 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--fd=FD] montēšanas_punkts\n"
 "Opcijas:\n"
-"  --fd=FD              Uzraudzāmais konveijera faila deskriptors\n"
+"  --fd=FD              Uzraudzāmais konveijera datnes deskriptors\n"
 "  --help               Parādīt palīdzības ziņojumu un iziet\n"
 "  -q|--quiet           Neizvadīt fusermount kļūdas\n"
 "  --no-retry           Neatkārtot fusermount\n"
@@ -3601,7 +3599,7 @@ msgstr "nevar parsēt retries opciju vai vērtība ir pārāk liela „%s”"
 #: fuse/guestunmount.c:158
 #, c-format
 msgid "you must specify a mountpoint in the host filesystem\n"
-msgstr "jānorāda montēšanas punkts resursdatora failu sistēmā\n"
+msgstr "jānorāda montēšanas punkts resursdatora datņu sistēmā\n"
 
 #: fuse/guestunmount.c:205
 #, c-format
@@ -3630,7 +3628,7 @@ msgstr "%s: nevar nolasīt extfs maģisko vērtību superblokā"
 #: lib/appliance-kcmdline.c:90
 #, c-format
 msgid "%s: appliance is not an extfs filesystem"
-msgstr "%s: palīgsistēma nav extfs failu sistēma"
+msgstr "%s: palīgsistēma nav extfs datņu sistēma"
 
 #: lib/appliance-kcmdline.c:96
 #, c-format
@@ -3688,12 +3686,12 @@ msgstr "avots „%s” neeksistē (vai to nevar nolasīt)"
 #: lib/copy-in-out.c:60 lib/copy-in-out.c:142
 #, c-format
 msgid "target ‘%s’ is not a directory"
-msgstr "mērķis „%s” nav direktorija"
+msgstr "mērķis „%s” nav mape"
 
 #: lib/copy-in-out.c:179
 #, c-format
 msgid "‘%s’ is not a file or directory"
-msgstr "„%s” nav fails vai direktorija"
+msgstr "„%s” nav datne vai mape"
 
 #: lib/copy-in-out.c:245
 msgid "error: argument is zero length or longer than maximum permitted"
@@ -3701,7 +3699,7 @@ msgstr "kļūda: arguments ir nulles garuma vai garāks par maksimāli atļauto"
 
 #: lib/create.c:66
 msgid "if using a backing file, size must be passed as -1"
-msgstr "izmantojot atbalsta failu, izmēram jābūt nodotam kā -1"
+msgstr "izmantojot atbalsta datni, izmēram jābūt nodotam kā -1"
 
 #: lib/create.c:74
 #, c-format
@@ -3752,7 +3750,7 @@ msgstr "atsakās pārrakstīt rakstzīmju ierīci „%s”"
 #: lib/create.c:182
 #, c-format
 msgid "cannot create raw file: %s"
-msgstr "nevar izveidot neapstrādātu failu: %s"
+msgstr "nevar izveidot neapstrādātu datni: %s"
 
 #: lib/create.c:188
 #, c-format
@@ -3826,11 +3824,11 @@ msgstr "rbd: jānorāda porta numurs"
 
 #: lib/drives.c:252
 msgid "rbd: image name parameter should not be an empty string"
-msgstr "rbd: attēla nosaukuma parametrs nedrīkst būt tukša virkne"
+msgstr "rbd: tēla nosaukuma parametrs nedrīkst būt tukša virkne"
 
 #: lib/drives.c:257
 msgid "rbd: image name must not begin with a '/'"
-msgstr "rbd: attēla nosaukums nedrīkst sākties ar „/”"
+msgstr "rbd: tēla nosaukums nedrīkst sākties ar „/”"
 
 #: lib/drives.c:269
 msgid "ssh: you must specify exactly one server"
@@ -3919,15 +3917,15 @@ msgstr "parametrs %s nav derīgs"
 
 #: lib/drives.c:745
 msgid "you cannot specify a server with file-backed disks"
-msgstr "ar failos balstītiem diskiem nevar norādīt serveri"
+msgstr "ar datnēs balstītiem diskiem nevar norādīt serveri"
 
 #: lib/drives.c:750
 msgid "you cannot specify a username with file-backed disks"
-msgstr "ar failos balstītiem diskiem nevar norādīt lietotājvārdu"
+msgstr "ar datnēs balstītiem diskiem nevar norādīt lietotājvārdu"
 
 #: lib/drives.c:754
 msgid "you cannot specify a secret with file-backed disks"
-msgstr "ar failos balstītiem diskiem nevar norādīt noslēpumu"
+msgstr "ar datnēs balstītiem diskiem nevar norādīt noslēpumu"
 
 #: lib/drives.c:805
 #, c-format
@@ -4029,7 +4027,7 @@ msgstr ""
 
 #: lib/fuse.c:978
 msgid "filesystem is already mounted in another thread"
-msgstr "failu sistēma jau ir montēta citā pavedienā"
+msgstr "datņu sistēma jau ir montēta citā pavedienā"
 
 #: lib/fuse.c:1002
 #, c-format
@@ -4056,9 +4054,9 @@ msgid ""
 "you must call ‘guestfs_mount’ first to mount a filesystem on '/'.\n"
 "Note: ‘%s’ is still mounted.  Use ‘guestunmount %s’ to clean up."
 msgstr ""
-"vispirms jāizsauc „guestfs_mount”, lai montētu failu sistēmu uz „/”.\n"
-"Piezīme: „%s” joprojām ir montēts.  Lai sakoptu, izmantojiet „guestunmount "
-"%s”."
+"vispirms jāizsauc „guestfs_mount”, lai montētu datņu sistēmu uz „/”.\n"
+"Piezīme: „%s” joprojām ir montēts.  Lai sakoptu, izmantojiet „guestunmount %s"
+"”."
 
 #: lib/fuse.c:1088
 #, c-format
@@ -4067,11 +4065,11 @@ msgstr "fuse_loop: %s"
 
 #: lib/fuse.c:1139
 msgid "no filesystem is mounted"
-msgstr "neviena failu sistēma nav montēta"
+msgstr "neviena datņu sistēma nav montēta"
 
 #: lib/fuse.c:1258
 msgid "could not initialize dir cache hashtables"
-msgstr "neizdevās inicializēt direktoriju kešatmiņas jaucējtabulas"
+msgstr "neizdevās inicializēt mapju kešatmiņas jaucējtabulas"
 
 #: lib/fuse.c:1517
 msgid ""
@@ -4180,7 +4178,7 @@ msgstr ""
 #: lib/launch-direct.c:391
 #, c-format
 msgid "passt was killed with signal %d"
-msgstr "passt tika nogalināts ar signālu %d"
+msgstr "passt tika nobeigts ar signālu %d"
 
 #: lib/launch-direct.c:396
 #, c-format
@@ -4226,7 +4224,7 @@ msgid ""
 "If the format is known, pass the format to libguestfs, eg. using the\n"
 "‘--format’ option, or via the optional ‘format’ argument to ‘add-drive’."
 msgstr ""
-"izmantojot ne-failu protokolu, neizdevās automātiski noteikt formātu.\n"
+"izmantojot ne-datņu protokolu, neizdevās automātiski noteikt formātu.\n"
 "Ja formāts ir zināms, nododiet to libguestfs, piem., ar opciju\n"
 "„--format” vai ar „add-drive” neobligāto argumentu „format”."
 
@@ -4502,7 +4500,7 @@ msgstr "nevar iegūt libvirt sējuma „%s” informāciju: %s"
 #: lib/libvirt-domain.c:862
 #, c-format
 msgid "cannot get the filename of the libvirt volume ‘%s’: %s"
-msgstr "nevar iegūt libvirt sējuma „%s” faila nosaukumu: %s"
+msgstr "nevar iegūt libvirt sējuma „%s” datnes nosaukumu: %s"
 
 #: lib/libvirt-domain.c:931
 msgid ""
@@ -4554,15 +4552,15 @@ msgstr "rakstīšana dēmona ligzdā"
 
 #: lib/proto.c:880
 msgid "receive_file_data: unexpected flag received when reading file chunks"
-msgstr "receive_file_data: lasot faila gabalus, saņemts negaidīts karogs"
+msgstr "receive_file_data: lasot datnes gabalus, saņemts negaidīts karogs"
 
 #: lib/proto.c:888
 msgid "failed to parse file chunk"
-msgstr "neizdevās parsēt faila gabalu"
+msgstr "neizdevās parsēt datnes gabalu"
 
 #: lib/proto.c:897
 msgid "file receive cancelled by daemon"
-msgstr "dēmons atcēla faila saņemšanu"
+msgstr "dēmons atcēla datnes saņemšanu"
 
 #: lib/qemu.c:434
 msgid ""
@@ -4574,7 +4572,7 @@ msgstr ""
 msgid ""
 "discard cannot be enabled on this drive: you have to specify the format of "
 "the file"
-msgstr "šim diskdzinim discard nevar iespējot: jānorāda faila formāts"
+msgstr "šim diskdzinim discard nevar iespējot: jānorāda datnes formāts"
 
 #: lib/qemu.c:451
 #, c-format
@@ -4583,7 +4581,7 @@ msgid ""
 "‘%s’ format files"
 msgstr ""
 "šim diskdzinim discard nevar iespējot: qemu neatbalsta discard „%s” formāta "
-"failiem"
+"datnēm"
 
 #: lib/qemu.c:471
 #, c-format
@@ -4609,17 +4607,17 @@ msgstr "pārveido ceļu par absolūto ceļu: %s: %s: realpath"
 #: lib/tmpdirs.c:73 lib/tmpdirs.c:80
 #, c-format
 msgid "setting temporary directory"
-msgstr "iestata pagaidu direktoriju"
+msgstr "iestata pagaidu mapi"
 
 #: lib/tmpdirs.c:79
 #, c-format
 msgid "%s: %s: ‘%s’ is not a directory"
-msgstr "%s: %s: „%s” nav direktorija"
+msgstr "%s: %s: „%s” nav mape"
 
 #: lib/tmpdirs.c:197
 #, c-format
 msgid "%s: cannot create temporary directory"
-msgstr "%s: nevar izveidot pagaidu direktoriju"
+msgstr "%s: nevar izveidot pagaidu mapi"
 
 #: lib/tmpdirs.c:199
 #, c-format
@@ -4630,11 +4628,11 @@ msgid ""
 "967509).  You can correct this by adjusting XDG_RUNTIME_DIR and possibly "
 "creating /run/user/%d with the right ownership."
 msgstr ""
-"%s: nevar izveidot pagaidu direktoriju.  Iespējams, $XDG_RUNTIME_DIR norāda "
-"uz direktoriju, kurā nevaram rakstīt, piemēram, ja izmantojāt „su [user]”, "
-"lai pārslēgtos uz šo lietotāja kontu (skatiet https://bugzilla.redhat.com/"
-"967509).  To var labot, pielāgojot XDG_RUNTIME_DIR un, iespējams, "
-"izveidojot /run/user/%d ar pareizām īpašumtiesībām."
+"%s: nevar izveidot pagaidu mapi.  Iespējams, $XDG_RUNTIME_DIR norāda uz "
+"mapi, kurā nevaram rakstīt, piemēram, ja izmantojāt „su [user]”, lai "
+"pārslēgtos uz šo lietotāja kontu (skatiet https://bugzilla.redhat.com/967509)"
+".  To var labot, pielāgojot XDG_RUNTIME_DIR un, iespējams, izveidojot /run/"
+"user/%d ar pareizām īpašumtiesībām."
 
 #: lib/tmpdirs.c:273
 #, c-format
@@ -4659,7 +4657,7 @@ msgstr "drošība: kešotās palīgsistēmas %s īpašnieks nav UID %ju"
 #: lib/tmpdirs.c:336
 #, c-format
 msgid "security: cached appliance %s is not a directory (mode %o)"
-msgstr "drošība: kešotā palīgsistēma %s nav direktorija (režīms %o)"
+msgstr "drošība: kešotā palīgsistēma %s nav mape (režīms %o)"
 
 #: lib/tmpdirs.c:342
 #, c-format
@@ -4675,17 +4673,17 @@ msgstr "neizdevās parsēt veselu skaitli versijas numurā: %s"
 #: lib/whole-file.c:84
 #, c-format
 msgid "read: %s: unexpected end of file"
-msgstr "read: %s: negaidītas faila beigas"
+msgstr "read: %s: negaidītas datnes beigas"
 
 #: rescue/escape.c:141
 #, c-format
 msgid "attempting to sync filesystems ..."
-msgstr "mēģina sinhronizēt failu sistēmas ..."
+msgstr "mēģina sinhronizēt datņu sistēmas ..."
 
 #: rescue/escape.c:148
 #, c-format
 msgid "unmounting filesystems ..."
-msgstr "atmontē failu sistēmas ..."
+msgstr "atmontē datņu sistēmas ..."
 
 #: rescue/escape.c:186
 #, c-format
@@ -4715,12 +4713,12 @@ msgstr " q — iziet no virt-rescue"
 #: rescue/escape.c:213
 #, c-format
 msgid " s - sync the filesystems"
-msgstr " s — sinhronizēt failu sistēmas"
+msgstr " s — sinhronizēt datņu sistēmas"
 
 #: rescue/escape.c:218
 #, c-format
 msgid " u - unmount filesystems"
-msgstr " u — atmontēt failu sistēmas"
+msgstr " u — atmontēt datņu sistēmas"
 
 #: rescue/escape.c:223
 #, c-format
@@ -4795,17 +4793,17 @@ msgstr ""
 "  %s [--opcijas] -d domēna_nosaukums\n"
 "  %s [--opcijas] -a disk.img [-a disk.img ...]\n"
 "Opcijas:\n"
-"  -a|--add image       Pievienot attēlu\n"
+"  -a|--add image       Pievienot tēlu\n"
 "  --append kernelopts  Pievienot kodola opcijas\n"
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
-"  -e ^x|none           Iestatīt vai atspējot atsoļa taustiņu (noklusējums "
-"^])\n"
+"  -e ^x|none           Iestatīt vai atspējot atsoļa taustiņu (noklusējums ^])"
+"\n"
 "  --format[=raw|..]    Piespiest diska formātu opcijai -a\n"
 "  --help               Rādīt īsu palīdzību\n"
-"  -i|--inspector       Automātiski montēt failu sistēmas\n"
+"  -i|--inspector       Automātiski montēt datņu sistēmas\n"
 "  -m|--mount dev[:mnt[:opts[:fstype]] Montēt dev uz mnt (ja izlaists, /)\n"
 "  --memsize MB         Iestatīt atmiņas izmēru megabaitos\n"
 "  --network            Iespējot tīklu\n"
@@ -4866,7 +4864,7 @@ msgid ""
 "Inspecting the virtual machine or disk image ...\n"
 "\n"
 msgstr ""
-"Pārbauda virtuālo mašīnu vai diska attēlu ...\n"
+"Pārbauda virtuālo mašīnu vai diska tēlu ...\n"
 "\n"
 
 #: rescue/suggest.c:81
@@ -4876,7 +4874,7 @@ msgid ""
 "commands in virt-rescue (at the ><rescue> prompt) to mount the filesystems.\n"
 "\n"
 msgstr ""
-"Šajā diskā ir viena vai vairākas operētājsistēmas.  Lai montētu failu "
+"Šajā diskā ir viena vai vairākas operētājsistēmas.  Lai montētu datņu "
 "sistēmas,\n"
 "virt-rescue (uzvednē ><rescue>) varat izmantot šīs montēšanas komandas.\n"
 "\n"
@@ -4903,12 +4901,12 @@ msgid ""
 "filesystems that are not recognized by libguestfs, or to create partitions,\n"
 "logical volumes and filesystems on a blank disk.\n"
 msgstr ""
-"Šajā diskā nav nevienas mums atpazīstamas montējamas failu sistēmas.\n"
+"Šajā diskā nav nevienas mums atpazīstamas montējamas datņu sistēmas.\n"
 "\n"
-"Tomēr virt-rescue joprojām varat izmantot diska attēlā, lai mēģinātu montēt\n"
-"failu sistēmas, ko libguestfs neatpazīst, vai lai tukšā diskā izveidotu "
+"Tomēr virt-rescue joprojām varat izmantot diska tēlā, lai mēģinātu montēt\n"
+"datņu sistēmas, ko libguestfs neatpazīst, vai lai tukšā diskā izveidotu "
 "nodalījumus,\n"
-"loģiskos sējumus un failu sistēmas.\n"
+"loģiskos sējumus un datņu sistēmas.\n"
 
 #: rescue/suggest.c:162
 #, c-format
@@ -4918,9 +4916,9 @@ msgid ""
 "><rescue> prompt) to mount these filesystems.\n"
 "\n"
 msgstr ""
-"Šajā diskā ir viena vai vairākas failu sistēmas, bet mēs neatpazīstam "
+"Šajā diskā ir viena vai vairākas datņu sistēmas, bet mēs neatpazīstam "
 "nevienu\n"
-"operētājsistēmu.  Lai montētu šīs failu sistēmas, virt-rescue (uzvednē\n"
+"operētājsistēmu.  Lai montētu šīs datņu sistēmas, virt-rescue (uzvednē\n"
 "><rescue>) varat izmantot šīs montēšanas komandas.\n"
 "\n"
 
@@ -4951,8 +4949,8 @@ msgstr ""
 "  libguestfs-test-tool [--opcijas]\n"
 "Opcijas:\n"
 "  --help         Rādīt lietošanu\n"
-"  --qemudir dir  Norādīt QEMU pirmkoda direktoriju\n"
-"  --qemu qemu    Norādīt QEMU bināro failu\n"
+"  --qemudir dir  Norādīt QEMU pirmkoda mapi\n"
+"  --qemu qemu    Norādīt QEMU bināro datni\n"
 "  --timeout n\n"
 "  -t n           Iestatīt palaišanas noildzi (noklusējums: %d sekundes)\n"
 "  --version\n"
@@ -4994,9 +4992,9 @@ msgstr ""
 #: test-tool/test-tool.c:325
 #, c-format
 msgid "binary ‘%s’ does not exist or is not executable"
-msgstr "binārais fails „%s” neeksistē vai nav izpildāms"
+msgstr "binārā datne „%s” neeksistē vai nav izpildāma"
 
 #: test-tool/test-tool.c:337
 #, c-format
 msgid "path does not look like a qemu source directory: %s"
-msgstr "ceļš neizskatās pēc qemu pirmkoda direktorijas: %s"
+msgstr "ceļš neizskatās pēc qemu pirmkoda mapes: %s"
