@@ -1,0 +1,5015 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Red Hat Inc.
+# This file is distributed under the same license as the libguestfs package.
+# Daniel Nylander <po@danielnylander.se>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: libguestfs 1.61.6\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
+"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
+"POT-Creation-Date: 2026-11-02 14:26+0000\n"
+"PO-Revision-Date: 2026-11-30 16:39+0000\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
+"libguestfs/libguestfs-master/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#: common/options/config.c:72
+#, c-format
+msgid "%s: line %d: error parsing configuration file: %s"
+msgstr "%s: rad %d: fel vid tolkning av konfigurationsfilen: %s"
+
+#: common/options/decrypt.c:52
+#, c-format
+msgid "string size overflow"
+msgstr "strängstorleken överskred gränsen"
+
+#: common/options/decrypt.c:170
+#, c-format
+msgid ""
+"'clevis_luks_unlock', needed for decrypting %s, is unavailable in this "
+"libguestfs version"
+msgstr ""
+"'clevis_luks_unlock', som behövs för att dekryptera %s, är inte tillgänglig "
+"i den här versionen av libguestfs"
+
+#: common/options/decrypt.c:184
+#, c-format
+msgid ""
+"could not find key to open LUKS encrypted %s.\n"
+"\n"
+"Try using --key on the command line.\n"
+"\n"
+"Original error: %s (%d)"
+msgstr ""
+"det gick inte att hitta en nyckel för att öppna LUKS-krypterade %s.\n"
+"\n"
+"Prova att använda --key på kommandoraden.\n"
+"\n"
+"Ursprungligt fel: %s (%d)"
+
+#: common/options/inspect.c:78
+#, c-format
+msgid ""
+"%s: no operating system was found on this disk\n"
+"\n"
+"If using guestfish ‘-i’ option, remove this option and instead\n"
+"use the commands ‘run’ followed by ‘list-filesystems’.\n"
+"You can then mount filesystems you want by hand using the\n"
+"‘mount’ or ‘mount-ro’ command.\n"
+"\n"
+"If using guestmount ‘-i’, remove this option and choose the\n"
+"filesystem(s) you want to see by manually adding ‘-m’ option(s).\n"
+"Use ‘virt-filesystems’ to see what filesystems are available.\n"
+"\n"
+"If using other virt tools, this disk image won’t work\n"
+"with these tools.  Use the guestfish equivalent commands\n"
+"(see the virt tool manual page).\n"
+msgstr ""
+"%s: inget operativsystem hittades på den här disken\n"
+"\n"
+"Om du använder alternativet ”-i” i guestfish tar du bort det och använder i "
+"stället\n"
+"kommandona ”run” följt av ”list-filesystems”.\n"
+"Därefter kan du montera önskade filsystem manuellt med kommandot\n"
+"”mount” eller ”mount-ro”.\n"
+"\n"
+"Om du använder ”-i” i guestmount tar du bort alternativet och väljer\n"
+"vilka filsystem du vill visa genom att lägga till ”-m”-alternativ manuellt.\n"
+"Använd ”virt-filesystems” för att visa tillgängliga filsystem.\n"
+"\n"
+"Om du använder andra virt-verktyg fungerar den här diskavbildningen inte\n"
+"med dem. Använd motsvarande guestfish-kommandon\n"
+"(se manualsidan för virt-verktyget).\n"
+
+#: common/options/inspect.c:99
+#, c-format
+msgid ""
+"%s: multi-boot operating systems are not supported\n"
+"\n"
+"If using guestfish ‘-i’ option, remove this option and instead\n"
+"use the commands ‘run’ followed by ‘list-filesystems’.\n"
+"You can then mount filesystems you want by hand using the\n"
+"‘mount’ or ‘mount-ro’ command.\n"
+"\n"
+"If using guestmount ‘-i’, remove this option and choose the\n"
+"filesystem(s) you want to see by manually adding ‘-m’ option(s).\n"
+"Use ‘virt-filesystems’ to see what filesystems are available.\n"
+"\n"
+"If using other virt tools, multi-boot operating systems won’t work\n"
+"with these tools.  Use the guestfish equivalent commands\n"
+"(see the virt tool manual page).\n"
+msgstr ""
+"%s: operativsystem med multiboot stöds inte\n"
+"\n"
+"Om du använder alternativet ”-i” i guestfish tar du bort det och använder i "
+"stället\n"
+"kommandona ”run” följt av ”list-filesystems”.\n"
+"Därefter kan du montera önskade filsystem manuellt med kommandot\n"
+"”mount” eller ”mount-ro”.\n"
+"\n"
+"Om du använder ”-i” i guestmount tar du bort alternativet och väljer\n"
+"vilka filsystem du vill visa genom att lägga till ”-m”-alternativ manuellt.\n"
+"Använd ”virt-filesystems” för att visa tillgängliga filsystem.\n"
+"\n"
+"Om du använder andra virt-verktyg fungerar inte operativsystem med "
+"multiboot\n"
+"med dem. Använd motsvarande guestfish-kommandon\n"
+"(se manualsidan för virt-verktyget).\n"
+
+#: common/options/inspect.c:161
+#, c-format
+msgid "%s: some filesystems could not be mounted (ignored)\n"
+msgstr "%s: vissa filsystem kunde inte monteras (ignoreras)\n"
+
+#: common/options/inspect.c:178
+#, c-format
+msgid "Operating system: %s\n"
+msgstr "Operativsystem: %s\n"
+
+#: common/options/inspect.c:196
+#, c-format
+msgid "%s mounted on %s\n"
+msgstr "%s monterat på %s\n"
+
+#: common/options/keys.c:69
+#, c-format
+msgid "Enter key or passphrase (\"%s\"): "
+msgstr "Ange nyckel eller lösenfras (”%s”): "
+
+#: common/options/keys.c:189
+#, c-format
+msgid "size_t overflow"
+msgstr "överskridning av size_t"
+
+#: common/options/keys.c:228
+#, c-format
+msgid "encrypted device %s matched --key ...:error"
+msgstr "den krypterade enheten %s matchade --key ...:error"
+
+#: common/options/keys.c:239
+#, c-format
+msgid "could not read key from user"
+msgstr "kunde inte läsa nyckeln från användaren"
+
+#: common/options/keys.c:278
+#, c-format
+msgid "selector '%s': missing ID"
+msgstr "väljaren '%s': ID saknas"
+
+#: common/options/keys.c:285
+#, c-format
+msgid "selector '%s': missing TYPE"
+msgstr "väljaren '%s': TYPE saknas"
+
+#: common/options/keys.c:291
+#, c-format
+msgid "selector '%s': missing KEY_STRING, or too many fields"
+msgstr "väljaren '%s': KEY_STRING saknas eller för många fält"
+
+#: common/options/keys.c:300
+#, c-format
+msgid "selector '%s': missing FILENAME, or too many fields"
+msgstr "väljaren '%s': FILENAME saknas eller för många fält"
+
+#: common/options/keys.c:308
+#, c-format
+msgid "selector '%s': too many fields"
+msgstr "väljaren '%s': för många fält"
+
+#: common/options/keys.c:310
+#, c-format
+msgid "selector '%s': invalid TYPE"
+msgstr "väljaren '%s': ogiltig TYPE"
+
+#: common/options/options.c:283
+#, c-format
+msgid "%s: ‘%s’ could not be mounted.\n"
+msgstr "%s: ”%s” kunde inte monteras.\n"
+
+#: common/options/options.c:287
+#, c-format
+msgid ""
+"%s: Check mount(8) man page to ensure options ‘%s’\n"
+"%s: are supported by the filesystem that is being mounted.\n"
+msgstr ""
+"%s: Kontrollera manualsidan mount(8) för att säkerställa att alternativen ”%s"
+"”\n"
+"%s: stöds av filsystemet som monteras.\n"
+
+#: common/options/options.c:291
+#, c-format
+msgid "%s: Did you mean to mount one of these filesystems?\n"
+msgstr "%s: Menade du att montera något av dessa filsystem?\n"
+
+#: common/options/options.c:304
+#, c-format
+msgid "cannot determine the subvolume for %s: %s (%d)"
+msgstr "kan inte fastställa under volymen för %s: %s (%d)"
+
+#: common/options/uri.c:119
+#, c-format
+msgid "%s: --add: could not parse URI ‘%s’\n"
+msgstr "%s: --add: kunde inte tolka URI ”%s”\n"
+
+#: common/options/uri.c:130
+#, c-format
+msgid "%s: %s: scheme of URI is NULL or empty\n"
+msgstr "%s: %s: URI-schemat är NULL eller tomt\n"
+
+#: common/options/uri.c:138
+#, c-format
+msgid "%s: %s: cannot have both a server name and a socket query parameter\n"
+msgstr ""
+"%s: %s: det går inte att ange både ett servernamn och en socket-"
+"frågeparameter\n"
+
+#: common/parallel/domains.c:106 lib/libvirt-domain.c:106
+#, c-format
+msgid "could not connect to libvirt (code %d, domain %d): %s"
+msgstr "kunde inte ansluta till libvirt (kod %d, domän %d): %s"
+
+#: common/parallel/domains.c:114
+#, c-format
+msgid "could not get number of running domains (code %d, domain %d): %s"
+msgstr "kunde inte hämta antalet aktiva domäner (kod %d, domän %d): %s"
+
+#: common/parallel/domains.c:125
+#, c-format
+msgid "could not list running domains (code %d, domain %d): %s"
+msgstr "kunde inte lista aktiva domäner (kod %d, domän %d): %s"
+
+#: common/parallel/domains.c:135
+#, c-format
+msgid "could not get number of inactive domains (code %d, domain %d): %s"
+msgstr "kunde inte hämta antalet inaktiva domäner (kod %d, domän %d): %s"
+
+#: common/parallel/domains.c:146
+#, c-format
+msgid "could not list inactive domains (code %d, domain %d): %s"
+msgstr "kunde inte lista inaktiva domäner (kod %d, domän %d): %s"
+
+#: common/utils/utils.c:107
+#, c-format
+msgid "%s exited successfully"
+msgstr "%s avslutades utan fel"
+
+#: common/utils/utils.c:110
+#, c-format
+msgid "%s exited with error status %d"
+msgstr "%s avslutades med felstatus %d"
+
+#: common/utils/utils.c:114
+#, c-format
+msgid "%s killed by signal %d (%s)"
+msgstr "%s dödades av signal %d (%s)"
+
+#: common/utils/utils.c:118
+#, c-format
+msgid "%s stopped by signal %d (%s)"
+msgstr "%s stoppades av signal %d (%s)"
+
+#: common/utils/utils.c:122
+#, c-format
+msgid "%s exited for an unknown reason (status %d)"
+msgstr "%s avslutades av okänd anledning (status %d)"
+
+#: common/visit/visit.c:133
+#, c-format
+msgid "%s: error getting extended attrs for %s %s\n"
+msgstr "%s: fel vid hämtning av utökade attribut för %s %s\n"
+
+#: common/visit/visit.c:147
+#, c-format
+msgid "%s: error: cannot parse xattr count for %s %s\n"
+msgstr "%s: fel: kan inte tolka antalet xattr för %s %s\n"
+
+#: common/windows/windows.c:139
+#, c-format
+msgid "to use Windows drive letters, this must be a Windows guest"
+msgstr ""
+"detta måste vara en Windows-gäst för att kunna använda Windows-"
+"enhetsbokstäver"
+
+#: common/windows/windows.c:150
+#, c-format
+msgid "drive '%c:' not found."
+msgstr "enheten '%c:' hittades inte."
+
+#: fish/alloc.c:42
+#, c-format
+msgid "use 'alloc file size' to create an image\n"
+msgstr "använd 'alloc file size' för att skapa en avbildning\n"
+
+#: fish/alloc.c:56
+#, c-format
+msgid "use 'sparse file size' to create a sparse image\n"
+msgstr "använd 'sparse file size' för att skapa en gles avbildning\n"
+
+#: fish/alloc.c:105
+#, c-format
+msgid "%s: invalid integer parameter (%s returned %u)\n"
+msgstr "%s: ogiltig heltalsparameter (%s returnerade %u)\n"
+
+#: fish/cmds.c:508
+msgid "Command"
+msgstr "Kommando"
+
+#: fish/cmds.c:508
+msgid "Description"
+msgstr "Beskrivning"
+
+#: fish/cmds.c:510
+msgid "delete the default POSIX ACL of a directory"
+msgstr "ta bort katalogens standardmässiga POSIX-ACL"
+
+#: fish/cmds.c:511
+msgid "get the POSIX ACL attached to a file"
+msgstr "hämta POSIX-ACL:en som är kopplad till en fil"
+
+#: fish/cmds.c:512
+msgid "set the POSIX ACL attached to a file"
+msgstr "ange POSIX-ACL:en som är kopplad till en fil"
+
+#: fish/cmds.c:514 fish/cmds.c:517 fish/cmds.c:528 fish/cmds.c:531
+#: fish/cmds.c:534 fish/cmds.c:554 fish/cmds.c:559 fish/cmds.c:578
+#: fish/cmds.c:622 fish/cmds.c:666 fish/cmds.c:675 fish/cmds.c:691
+#: fish/cmds.c:721 fish/cmds.c:787 fish/cmds.c:790 fish/cmds.c:868
+#: fish/cmds.c:921 fish/cmds.c:929 fish/cmds.c:973 fish/cmds.c:1014
+#: fish/cmds.c:1017 fish/cmds.c:1020 fish/cmds.c:1026 fish/cmds.c:1040
+#: fish/cmds.c:1049 fish/cmds.c:1068 fish/cmds.c:1071 fish/cmds.c:1077
+#: fish/cmds.c:1127 fish/cmds.c:1154 fish/cmds.c:1158 fish/cmds.c:1171
+#: fish/cmds.c:1174 fish/cmds.c:1183 fish/cmds.c:1205
+#, c-format
+msgid "alias for '%s'"
+msgstr "alias för '%s'"
+
+#: fish/cmds.c:519
+msgid "add a CD-ROM disk image to examine"
+msgstr "lägg till en CD-ROM-diskavbildning för undersökning"
+
+#: fish/cmds.c:520
+msgid "add the disk(s) from a named libvirt domain"
+msgstr "lägg till diskarna från en namngiven libvirt-domän"
+
+#: fish/cmds.c:521
+msgid "add an image to examine or modify"
+msgstr "lägg till en avbildning för undersökning eller ändring"
+
+#: fish/cmds.c:522
+msgid "add a drive in snapshot mode (read-only)"
+msgstr "lägg till en enhet i ögonblicksbildsläge (skrivskyddad)"
+
+#: fish/cmds.c:523
+msgid "add a drive read-only specifying the QEMU block emulation to use"
+msgstr ""
+"lägg till en skrivskyddad enhet och ange QEMU-blockemuleringen som ska "
+"användas"
+
+#: fish/cmds.c:524
+msgid "add a temporary scratch drive"
+msgstr "lägg till en tillfällig arbetsenhet"
+
+#: fish/cmds.c:525
+msgid "add a drive specifying the QEMU block emulation to use"
+msgstr "lägg till en enhet och ange QEMU-blockemuleringen som ska användas"
+
+#: fish/cmds.c:526
+msgid "allocate and add a disk file"
+msgstr "allokera och lägg till en diskfil"
+
+#: fish/cmds.c:536
+msgid "clear Augeas path"
+msgstr "rensa Augeas-sökvägen"
+
+#: fish/cmds.c:537
+msgid "close the current Augeas handle"
+msgstr "stäng det aktuella Augeas-handtaget"
+
+#: fish/cmds.c:538
+msgid "define an Augeas node"
+msgstr "definiera en Augeas-nod"
+
+#: fish/cmds.c:539
+msgid "define an Augeas variable"
+msgstr "definiera en Augeas-variabel"
+
+#: fish/cmds.c:540
+msgid "look up the value of an Augeas path"
+msgstr "slå upp värdet för en Augeas-sökväg"
+
+#: fish/cmds.c:541
+msgid "create a new Augeas handle"
+msgstr "skapa ett nytt Augeas-handtag"
+
+#: fish/cmds.c:542
+msgid "insert a sibling Augeas node"
+msgstr "infoga en Augeas-syskonnod"
+
+#: fish/cmds.c:543
+msgid "return the label from an Augeas path expression"
+msgstr "returnera etiketten från ett Augeas-sökvägsuttryck"
+
+#: fish/cmds.c:544
+msgid "load files into the tree"
+msgstr "läs in filer i trädet"
+
+#: fish/cmds.c:545
+msgid "list Augeas nodes under augpath"
+msgstr "lista Augeas-noder under augpath"
+
+#: fish/cmds.c:546
+msgid "return Augeas nodes which match augpath"
+msgstr "returnera Augeas-noder som matchar augpath"
+
+#: fish/cmds.c:547
+msgid "move Augeas node"
+msgstr "flytta Augeas-nod"
+
+#: fish/cmds.c:548
+msgid "remove an Augeas path"
+msgstr "ta bort en Augeas-sökväg"
+
+#: fish/cmds.c:549
+msgid "write all pending Augeas changes to disk"
+msgstr "skriv alla väntande Augeas-ändringar till disk"
+
+#: fish/cmds.c:550
+msgid "set Augeas path to value"
+msgstr "ange värdet för en Augeas-sökväg"
+
+#: fish/cmds.c:551
+msgid "set multiple Augeas nodes"
+msgstr "ange flera Augeas-noder"
+
+#: fish/cmds.c:552
+msgid "add/remove an Augeas lens transformation"
+msgstr "lägg till eller ta bort en Augeas-linstransformering"
+
+#: fish/cmds.c:556 fish/cmds.c:700
+msgid "test availability of some parts of the API"
+msgstr "testa tillgängligheten för vissa delar av API:t"
+
+#: fish/cmds.c:557
+msgid "return a list of all optional groups"
+msgstr "returnera en lista över alla valfria grupper"
+
+#: fish/cmds.c:561
+msgid "upload base64-encoded data to file"
+msgstr "ladda upp Base64-kodade data till en fil"
+
+#: fish/cmds.c:562
+msgid "download file and encode as base64"
+msgstr "hämta en fil och koda den som Base64"
+
+#: fish/cmds.c:563
+msgid "discard all blocks on a device"
+msgstr "kassera alla block på en enhet"
+
+#: fish/cmds.c:564
+msgid "return true if discarded blocks are read as zeroes"
+msgstr "returnera sant om kasserade block läses som nollor"
+
+#: fish/cmds.c:565
+msgid "print block device attributes"
+msgstr "skriv ut blockenhetens attribut"
+
+#: fish/cmds.c:566
+msgid "flush device buffers"
+msgstr "töm enhetens buffertar"
+
+#: fish/cmds.c:567
+msgid "get blocksize of block device"
+msgstr "hämta blockenhetens blockstorlek"
+
+#: fish/cmds.c:568
+msgid "is block device set to read-only"
+msgstr "kontrollera om blockenheten är skrivskyddad"
+
+#: fish/cmds.c:569
+msgid "get total size of device in bytes"
+msgstr "hämta enhetens totala storlek i byte"
+
+#: fish/cmds.c:570
+msgid "get sectorsize of block device"
+msgstr "hämta blockenhetens sektorstorlek"
+
+#: fish/cmds.c:571
+msgid "get total size of device in 512-byte sectors"
+msgstr "hämta enhetens totala storlek i 512-byte-sektorer"
+
+#: fish/cmds.c:572
+msgid "reread partition table"
+msgstr "läs om partitionstabellen"
+
+#: fish/cmds.c:573
+msgid "set blocksize of block device"
+msgstr "ange blockenhetens blockstorlek"
+
+#: fish/cmds.c:574
+msgid "set readahead"
+msgstr "ange förinläsning"
+
+#: fish/cmds.c:575
+msgid "set block device to read-only"
+msgstr "gör blockenheten skrivskyddad"
+
+#: fish/cmds.c:576
+msgid "set block device to read-write"
+msgstr "gör blockenheten skrivbar"
+
+#: fish/cmds.c:580
+msgid "cancel a running or paused balance"
+msgstr "avbryt en pågående eller pausad balansering"
+
+#: fish/cmds.c:581
+msgid "pause a running balance"
+msgstr "pausa en pågående balansering"
+
+#: fish/cmds.c:582
+msgid "resume a paused balance"
+msgstr "återuppta en pausad balansering"
+
+#: fish/cmds.c:583
+msgid "show the status of a running or paused balance"
+msgstr "visa status för en pågående eller pausad balansering"
+
+#: fish/cmds.c:584
+msgid "add devices to a btrfs filesystem"
+msgstr "lägg till enheter i ett btrfs-filsystem"
+
+#: fish/cmds.c:585
+msgid "remove devices from a btrfs filesystem"
+msgstr "ta bort enheter från ett btrfs-filsystem"
+
+#: fish/cmds.c:586
+msgid "balance a btrfs filesystem"
+msgstr "balansera ett btrfs-filsystem"
+
+#: fish/cmds.c:587
+msgid "defragment a file or directory"
+msgstr "defragmentera en fil eller katalog"
+
+#: fish/cmds.c:588
+msgid "resize a btrfs filesystem"
+msgstr "ändra storlek på ett btrfs-filsystem"
+
+#: fish/cmds.c:589
+msgid "list devices for btrfs filesystem"
+msgstr "lista enheter för ett btrfs-filsystem"
+
+#: fish/cmds.c:590
+msgid "sync a btrfs filesystem"
+msgstr "synkronisera ett btrfs-filsystem"
+
+#: fish/cmds.c:591
+msgid "check a btrfs filesystem"
+msgstr "kontrollera ett btrfs-filsystem"
+
+#: fish/cmds.c:592
+msgid "create an image of a btrfs filesystem"
+msgstr "skapa en avbildning av ett btrfs-filsystem"
+
+#: fish/cmds.c:593
+msgid "add a qgroup to a parent qgroup"
+msgstr "lägg till en qgroup i en överordnad qgroup"
+
+#: fish/cmds.c:594
+msgid "create a subvolume quota group"
+msgstr "skapa en kvotgrupp för en undervolym"
+
+#: fish/cmds.c:595
+msgid "destroy a subvolume quota group"
+msgstr "ta bort en kvotgrupp för en undervolym"
+
+#: fish/cmds.c:596
+msgid "limit the size of a subvolume"
+msgstr "begränsa storleken på en undervolym"
+
+#: fish/cmds.c:597
+msgid "remove a qgroup from its parent qgroup"
+msgstr "ta bort en qgroup från dess överordnade qgroup"
+
+#: fish/cmds.c:598
+msgid "show subvolume quota groups"
+msgstr "visa kvotgrupper för undervolymer"
+
+#: fish/cmds.c:599
+msgid "enable or disable subvolume quota support"
+msgstr "aktivera eller inaktivera kvotstöd för undervolymer"
+
+#: fish/cmds.c:600
+msgid ""
+"trash all qgroup numbers and scan the metadata again with the current config"
+msgstr ""
+"kasta alla qgroup-nummer och genomsök metadata igen med den aktuella "
+"konfigurationen"
+
+#: fish/cmds.c:601
+msgid "replace a btrfs managed device with another device"
+msgstr "ersätt en btrfs-hanterad enhet med en annan enhet"
+
+#: fish/cmds.c:602
+msgid "recover the chunk tree of btrfs filesystem"
+msgstr "återställ chunk-trädet för ett btrfs-filsystem"
+
+#: fish/cmds.c:603
+msgid "recover bad superblocks from good copies"
+msgstr "återställ skadade superblock från fungerande kopior"
+
+#: fish/cmds.c:604
+msgid "cancel a running scrub"
+msgstr "avbryt en pågående skrubbning"
+
+#: fish/cmds.c:605
+msgid "run a full scrub on a btrfs filesystem"
+msgstr "kör en fullständig skrubbning av ett btrfs-filsystem"
+
+#: fish/cmds.c:606
+msgid "resume a previously canceled or interrupted scrub"
+msgstr "återuppta en tidigare avbruten eller avbruten skrubbning"
+
+#: fish/cmds.c:607
+msgid "read all data from all disks and verify checksums"
+msgstr "läs alla data från alla diskar och verifiera kontrollsummorna"
+
+#: fish/cmds.c:608
+msgid "show status of running or finished scrub"
+msgstr "visa status för pågående eller avslutad skrubbning"
+
+#: fish/cmds.c:609
+msgid "enable or disable the seeding feature of device"
+msgstr "aktivera eller inaktivera enhetens seed-funktion"
+
+#: fish/cmds.c:610
+msgid "create a btrfs subvolume"
+msgstr "skapa en btrfs-undervolym"
+
+#: fish/cmds.c:611
+msgid "delete a btrfs subvolume or snapshot"
+msgstr "ta bort en btrfs-undervolym eller ögonblicksbild"
+
+#: fish/cmds.c:612
+msgid "get the default subvolume or snapshot of a filesystem"
+msgstr "hämta filsystemets standardundervolym eller standardögonblicksbild"
+
+#: fish/cmds.c:613
+msgid "list btrfs snapshots and subvolumes"
+msgstr "lista btrfs-ögonblicksbilder och undervolymer"
+
+#: fish/cmds.c:614
+msgid "set default btrfs subvolume"
+msgstr "ange standardundervolym för btrfs"
+
+#: fish/cmds.c:615
+msgid "return detailed information of the subvolume"
+msgstr "returnera detaljerad information om undervolymen"
+
+#: fish/cmds.c:616
+msgid "create a btrfs snapshot"
+msgstr "skapa en btrfs-ögonblicksbild"
+
+#: fish/cmds.c:617
+msgid "enable extended inode refs"
+msgstr "aktivera utökade inode-referenser"
+
+#: fish/cmds.c:618
+msgid "enable skinny metadata extent refs"
+msgstr "aktivera kompakta extent-referenser för metadata"
+
+#: fish/cmds.c:619
+msgid "enable or disable seeding of a btrfs device"
+msgstr "aktivera eller inaktivera seedning av en btrfs-enhet"
+
+#: fish/cmds.c:620
+msgid "return the C pointer to the guestfs_h handle"
+msgstr "returnera C-pekaren till guestfs_h-handtaget"
+
+#: fish/cmds.c:624
+msgid "return canonical device name"
+msgstr "returnera det kanoniska enhetsnamnet"
+
+#: fish/cmds.c:625
+msgid "get the Linux capabilities attached to a file"
+msgstr "hämta Linux-funktionerna som är kopplade till en fil"
+
+#: fish/cmds.c:626
+msgid "set the Linux capabilities attached to a file"
+msgstr "ange Linux-funktionerna som är kopplade till en fil"
+
+#: fish/cmds.c:627
+msgid "return true path on case-insensitive filesystem"
+msgstr "returnera den faktiska sökvägen i ett skiftlägesokänsligt filsystem"
+
+#: fish/cmds.c:628
+msgid "list the contents of a file"
+msgstr "lista innehållet i en fil"
+
+#: fish/cmds.c:629
+msgid "compute MD5, SHAx or CRC checksum of file"
+msgstr "beräkna MD5-, SHAx- eller CRC-kontrollsumma för en fil"
+
+#: fish/cmds.c:630
+msgid "compute MD5, SHAx or CRC checksum of the contents of a device"
+msgstr "beräkna MD5-, SHAx- eller CRC-kontrollsumma för innehållet på en enhet"
+
+#: fish/cmds.c:631
+msgid "compute MD5, SHAx or CRC checksum of files in a directory"
+msgstr "beräkna MD5-, SHAx- eller CRC-kontrollsummor för filer i en katalog"
+
+#: fish/cmds.c:632
+msgid "change file mode"
+msgstr "ändra filens läge"
+
+#: fish/cmds.c:633 fish/cmds.c:856
+msgid "change file owner and group"
+msgstr "ändra filens ägare och grupp"
+
+#: fish/cmds.c:634
+msgid "remove a single per-backend settings string"
+msgstr "ta bort en enskild inställningssträng per bakände"
+
+#: fish/cmds.c:635
+msgid "open an encrypted LUKS block device with Clevis and Tang"
+msgstr "öppna en krypterad LUKS-blockenhet med Clevis och Tang"
+
+#: fish/cmds.c:636 fish/cmds.c:638
+msgid "run a command from the guest filesystem"
+msgstr "kör ett kommando från gästens filsystem"
+
+#: fish/cmds.c:637
+msgid "run a command, returning lines"
+msgstr "kör ett kommando och returnera rader"
+
+#: fish/cmds.c:639
+msgid "output compressed device"
+msgstr "mata ut en komprimerad enhet"
+
+#: fish/cmds.c:640
+msgid "output compressed file"
+msgstr "mata ut en komprimerad fil"
+
+#: fish/cmds.c:641
+msgid "add hypervisor parameters"
+msgstr "lägg till hypervisorparametrar"
+
+#: fish/cmds.c:642
+msgid "copy the attributes of a path (file/directory) to another"
+msgstr "kopiera attributen från en sökväg (fil/katalog) till en annan"
+
+#: fish/cmds.c:643
+msgid "copy from source device to destination device"
+msgstr "kopiera från källenhet till målenhet"
+
+#: fish/cmds.c:644
+msgid "copy from source device to destination file"
+msgstr "kopiera från källenhet till målfil"
+
+#: fish/cmds.c:645
+msgid "copy from source file to destination device"
+msgstr "kopiera från källfil till målenhet"
+
+#: fish/cmds.c:646
+msgid "copy from source file to destination file"
+msgstr "kopiera från källfil till målfil"
+
+#: fish/cmds.c:647
+msgid "copy local files or directories into an image"
+msgstr "kopiera lokala filer eller kataloger till en avbildning"
+
+#: fish/cmds.c:648
+msgid "copy remote files or directories out of an image"
+msgstr "kopiera fjärrfiler eller kataloger från en avbildning"
+
+#: fish/cmds.c:649
+msgid "copy size bytes from source to destination using dd"
+msgstr "kopiera size byte från källa till mål med dd"
+
+#: fish/cmds.c:650
+msgid "copy a file"
+msgstr "kopiera en fil"
+
+#: fish/cmds.c:651 fish/cmds.c:652
+msgid "copy a file or directory recursively"
+msgstr "kopiera en fil eller katalog rekursivt"
+
+#: fish/cmds.c:653
+msgid "pack directory into cpio file"
+msgstr "packa en katalog i en cpio-fil"
+
+#: fish/cmds.c:654
+msgid "close an encrypted device"
+msgstr "stäng en krypterad enhet"
+
+#: fish/cmds.c:655
+msgid "open an encrypted block device"
+msgstr "öppna en krypterad blockenhet"
+
+#: fish/cmds.c:656
+msgid "copy from source to destination using dd"
+msgstr "kopiera från källa till mål med dd"
+
+#: fish/cmds.c:657
+msgid "debugging and internals"
+msgstr "felsökning och interna funktioner"
+
+#: fish/cmds.c:658
+msgid "debug the drives (internal use only)"
+msgstr "felsök enheterna (endast intern användning)"
+
+#: fish/cmds.c:659
+msgid "upload a file to the appliance (internal use only)"
+msgstr "ladda upp en fil till apparaten (endast intern användning)"
+
+#: fish/cmds.c:660
+msgid "delete a previously registered event handler"
+msgstr "ta bort en tidigare registrerad händelsehanterare"
+
+#: fish/cmds.c:661
+msgid "convert device to index"
+msgstr "omvandla enhet till index"
+
+#: fish/cmds.c:662
+msgid "convert device index to name"
+msgstr "omvandla enhetsindex till namn"
+
+#: fish/cmds.c:663
+msgid "report file system disk space usage"
+msgstr "rapportera filsystemets diskutrymmesanvändning"
+
+#: fish/cmds.c:664
+msgid "report file system disk space usage (human readable)"
+msgstr "rapportera filsystemets diskutrymmesanvändning (läsbart för människor)"
+
+#: fish/cmds.c:668
+msgid "create a blank disk image"
+msgstr "skapa en tom diskavbildning"
+
+#: fish/cmds.c:669
+msgid "detect the disk format of a disk image"
+msgstr "identifiera diskavbildningens format"
+
+#: fish/cmds.c:670
+msgid "return whether disk has a backing file"
+msgstr "ange om disken har en bakomliggande fil"
+
+#: fish/cmds.c:671
+msgid "return virtual size of a disk"
+msgstr "returnera diskens virtuella storlek"
+
+#: fish/cmds.c:672
+msgid "display an image"
+msgstr "visa en avbildning"
+
+#: fish/cmds.c:673
+msgid "return kernel messages"
+msgstr "returnera kärnmeddelanden"
+
+#: fish/cmds.c:677
+msgid "download a file to the local machine"
+msgstr "hämta en fil till den lokala datorn"
+
+#: fish/cmds.c:678
+msgid "download the given data units from the disk"
+msgstr "hämta angivna dataenheter från disken"
+
+#: fish/cmds.c:679 fish/cmds.c:979
+msgid "download a file to the local machine given its inode"
+msgstr "hämta en fil till den lokala datorn utifrån dess inode"
+
+#: fish/cmds.c:680
+msgid "download a file to the local machine with offset and size"
+msgstr "hämta en fil till den lokala datorn med angiven position och storlek"
+
+#: fish/cmds.c:681
+msgid "drop kernel page cache, dentries and inodes"
+msgstr "töm kärnans sidcache, dentries och inoder"
+
+#: fish/cmds.c:682
+msgid "estimate file space usage"
+msgstr "uppskatta filens utrymmesanvändning"
+
+#: fish/cmds.c:683 fish/cmds.c:684
+msgid "check an ext2/ext3 filesystem"
+msgstr "kontrollera ett ext2/ext3-filsystem"
+
+#: fish/cmds.c:685
+msgid "display a line of text"
+msgstr "visa en textrad"
+
+#: fish/cmds.c:686
+msgid "echo arguments back to the client"
+msgstr "skicka tillbaka argumenten till klienten"
+
+#: fish/cmds.c:687
+msgid "edit a file"
+msgstr "redigera en fil"
+
+#: fish/cmds.c:688 fish/cmds.c:689 fish/cmds.c:701 fish/cmds.c:702
+#: fish/cmds.c:761 fish/cmds.c:762 fish/cmds.c:1222 fish/cmds.c:1223
+#: fish/cmds.c:1228 fish/cmds.c:1229 fish/cmds.c:1231 fish/cmds.c:1232
+msgid "return lines matching a pattern"
+msgstr "returnera rader som matchar ett mönster"
+
+#: fish/cmds.c:693
+msgid "test if two files have equal contents"
+msgstr "testa om två filer har samma innehåll"
+
+#: fish/cmds.c:694
+msgid "register a handler for an event or events"
+msgstr "registrera en hanterare för en eller flera händelser"
+
+#: fish/cmds.c:695
+msgid "test if file or directory exists"
+msgstr "kontrollera om en fil eller katalog finns"
+
+#: fish/cmds.c:696
+msgid "install the SYSLINUX bootloader on an ext2/3/4 or btrfs filesystem"
+msgstr ""
+"installera starthanteraren SYSLINUX på ett ext2/3/4- eller btrfs-filsystem"
+
+#: fish/cmds.c:697
+msgid "expand a f2fs filesystem"
+msgstr "utöka ett f2fs-filsystem"
+
+#: fish/cmds.c:698 fish/cmds.c:699
+msgid "preallocate a file in the guest filesystem"
+msgstr "förallokera en fil i gästens filsystem"
+
+#: fish/cmds.c:703
+msgid "determine file type"
+msgstr "fastställ filtypen"
+
+#: fish/cmds.c:704
+msgid "detect the architecture of a binary file"
+msgstr "identifiera arkitekturen för en binärfil"
+
+#: fish/cmds.c:705
+msgid "return the size of the file in bytes"
+msgstr "returnera filens storlek i byte"
+
+#: fish/cmds.c:706
+msgid "check if filesystem is available"
+msgstr "kontrollera om filsystemet är tillgängligt"
+
+#: fish/cmds.c:707
+msgid "walk through the filesystem content"
+msgstr "gå igenom filsystemets innehåll"
+
+#: fish/cmds.c:708
+msgid "fill a file with octets"
+msgstr "fyll en fil med oktetter"
+
+#: fish/cmds.c:709
+msgid "fill a directory with empty files"
+msgstr "fyll en katalog med tomma filer"
+
+#: fish/cmds.c:710
+msgid "fill a file with a repeating pattern of bytes"
+msgstr "fyll en fil med ett upprepat byte-mönster"
+
+#: fish/cmds.c:711
+msgid "find all files and directories"
+msgstr "hitta alla filer och kataloger"
+
+#: fish/cmds.c:712
+msgid "find all files and directories, returning NUL-separated list"
+msgstr "hitta alla filer och kataloger och returnera en NUL-separerad lista"
+
+#: fish/cmds.c:713
+msgid "search the entries associated to the given inode"
+msgstr "sök efter poster som hör till den angivna inoden"
+
+#: fish/cmds.c:714
+msgid "find a filesystem by label"
+msgstr "hitta ett filsystem utifrån etikett"
+
+#: fish/cmds.c:715
+msgid "find a partition by label"
+msgstr "hitta en partition utifrån etikett"
+
+#: fish/cmds.c:716
+msgid "find a partition by UUID"
+msgstr "hitta en partition utifrån UUID"
+
+#: fish/cmds.c:717
+msgid "find a filesystem by UUID"
+msgstr "hitta ett filsystem utifrån UUID"
+
+#: fish/cmds.c:718
+msgid "run the filesystem checker"
+msgstr "kör filsystemskontrollen"
+
+#: fish/cmds.c:719
+msgid "trim free space in a filesystem"
+msgstr "trimma ledigt utrymme i ett filsystem"
+
+#: fish/cmds.c:723
+msgid "get the additional kernel options"
+msgstr "hämta de extra kärnalternativen"
+
+#: fish/cmds.c:724 fish/cmds.c:726
+msgid "get the backend"
+msgstr "hämta bakänden"
+
+#: fish/cmds.c:725
+msgid "get autosync mode"
+msgstr "hämta autosynkroniseringsläget"
+
+#: fish/cmds.c:727
+msgid "get a single per-backend settings string"
+msgstr "hämta en enskild inställningssträng per bakände"
+
+#: fish/cmds.c:728
+msgid "get per-backend settings"
+msgstr "hämta inställningar per bakände"
+
+#: fish/cmds.c:729
+msgid "get the appliance cache directory"
+msgstr "hämta apparatens cachekatalog"
+
+#: fish/cmds.c:730
+msgid "get direct appliance mode flag"
+msgstr "hämta flaggan för direkt apparatläge"
+
+#: fish/cmds.c:731
+msgid "get ext2 file attributes of a file"
+msgstr "hämta en fils ext2-filattribut"
+
+#: fish/cmds.c:732
+msgid "get ext2 file generation of a file"
+msgstr "hämta en fils ext2-generation"
+
+#: fish/cmds.c:733
+msgid "get the ext2/3/4 filesystem label"
+msgstr "hämta ext2/3/4-filsystemets etikett"
+
+#: fish/cmds.c:734
+msgid "get the ext2/3/4 filesystem UUID"
+msgstr "hämta ext2/3/4-filsystemets UUID"
+
+#: fish/cmds.c:735
+msgid "get the hypervisor binary"
+msgstr "hämta hypervisorns binärfil"
+
+#: fish/cmds.c:736
+msgid "get the handle identifier"
+msgstr "hämta handtagets identifierare"
+
+#: fish/cmds.c:737
+msgid "challenge of i'th requested credential"
+msgstr "utmaningen för den i:te begärda autentiseringsuppgiften"
+
+#: fish/cmds.c:738
+msgid "default result of i'th requested credential"
+msgstr "standardresultatet för den i:te begärda autentiseringsuppgiften"
+
+#: fish/cmds.c:739
+msgid "prompt of i'th requested credential"
+msgstr "frågetexten för den i:te begärda autentiseringsuppgiften"
+
+#: fish/cmds.c:740
+msgid "get list of credentials requested by libvirt"
+msgstr "hämta listan över autentiseringsuppgifter som libvirt begär"
+
+#: fish/cmds.c:741
+msgid "get memory allocated to the hypervisor"
+msgstr "hämta minnet som tilldelats hypervisorn"
+
+#: fish/cmds.c:742
+msgid "get enable network flag"
+msgstr "hämta flaggan för aktiverat nätverk"
+
+#: fish/cmds.c:743
+msgid "get the search path"
+msgstr "hämta sökvägen"
+
+#: fish/cmds.c:744
+msgid "get process group flag"
+msgstr "hämta processgruppsflaggan"
+
+#: fish/cmds.c:745
+msgid "get PID of hypervisor"
+msgstr "hämta hypervisorns PID"
+
+#: fish/cmds.c:746
+msgid "get the program name"
+msgstr "hämta programnamnet"
+
+#: fish/cmds.c:747
+msgid "get the hypervisor binary (usually qemu)"
+msgstr "hämta hypervisorns binärfil (vanligtvis qemu)"
+
+#: fish/cmds.c:748
+msgid "get recovery process enabled flag"
+msgstr "hämta flaggan för aktiverad återställningsprocess"
+
+#: fish/cmds.c:749
+msgid "get SELinux enabled flag"
+msgstr "hämta flaggan för aktiverat SELinux"
+
+#: fish/cmds.c:750
+msgid "get number of virtual CPUs in appliance"
+msgstr "hämta antalet virtuella processorer i apparaten"
+
+#: fish/cmds.c:751
+msgid "get the temporary directory for sockets and PID files"
+msgstr "hämta den tillfälliga katalogen för uttag och PID-filer"
+
+#: fish/cmds.c:752
+msgid "get the temporary directory"
+msgstr "hämta den tillfälliga katalogen"
+
+#: fish/cmds.c:753
+msgid "get command trace enabled flag"
+msgstr "hämta flaggan för aktiverad kommandospårning"
+
+#: fish/cmds.c:754
+msgid "get the current umask"
+msgstr "hämta den aktuella umask-masken"
+
+#: fish/cmds.c:755
+msgid "get verbose mode"
+msgstr "hämta utförligt läge"
+
+#: fish/cmds.c:756
+msgid "get SELinux security context"
+msgstr "hämta SELinux-säkerhetskontexten"
+
+#: fish/cmds.c:757 fish/cmds.c:870
+msgid "get a single extended attribute"
+msgstr "hämta ett enskilt utökat attribut"
+
+#: fish/cmds.c:758 fish/cmds.c:871
+msgid "list extended attributes of a file or directory"
+msgstr "lista utökade attribut för en fil eller katalog"
+
+#: fish/cmds.c:759
+msgid "expand wildcards in command"
+msgstr "expandera jokertecken i ett kommando"
+
+#: fish/cmds.c:760
+msgid "expand a wildcard path"
+msgstr "expandera en sökväg med jokertecken"
+
+#: fish/cmds.c:763
+msgid "install GRUB 1"
+msgstr "installera GRUB 1"
+
+#: fish/cmds.c:764
+msgid "return first 10 lines of a file"
+msgstr "returnera de första 10 raderna i en fil"
+
+#: fish/cmds.c:765
+msgid "return first N lines of a file"
+msgstr "returnera de första N raderna i en fil"
+
+#: fish/cmds.c:766
+msgid "dump a file in hexadecimal"
+msgstr "dumpa en fil i hexadecimal form"
+
+#: fish/cmds.c:767
+msgid "edit with a hex editor"
+msgstr "redigera med en hexredigerare"
+
+#: fish/cmds.c:768
+msgid "close the current hivex handle"
+msgstr "stäng det aktuella hivex-handtaget"
+
+#: fish/cmds.c:769
+msgid "commit (write) changes back to the hive"
+msgstr "verkställ (skriv) ändringarna tillbaka till registerfilen"
+
+#: fish/cmds.c:770
+msgid "add a child node"
+msgstr "lägg till en undernod"
+
+#: fish/cmds.c:771
+msgid "return list of nodes which are subkeys of node"
+msgstr "returnera en lista över noder som är undernycklar till noden"
+
+#: fish/cmds.c:772
+msgid "delete a node (recursively)"
+msgstr "ta bort en nod (rekursivt)"
+
+#: fish/cmds.c:773
+msgid "return the named child of node"
+msgstr "returnera den namngivna undernoden till noden"
+
+#: fish/cmds.c:774
+msgid "return the named value"
+msgstr "returnera det namngivna värdet"
+
+#: fish/cmds.c:775
+msgid "return the name of the node"
+msgstr "returnera nodens namn"
+
+#: fish/cmds.c:776
+msgid "return the parent of node"
+msgstr "returnera nodens överordnade nod"
+
+#: fish/cmds.c:777
+msgid "set or replace a single value in a node"
+msgstr "ange eller ersätt ett enskilt värde i en nod"
+
+#: fish/cmds.c:778
+msgid "return list of values attached to node"
+msgstr "returnera en lista över värden kopplade till noden"
+
+#: fish/cmds.c:779
+msgid "open a Windows Registry hive file"
+msgstr "öppna en registerfil för Windows"
+
+#: fish/cmds.c:780
+msgid "return the root node of the hive"
+msgstr "returnera registerfilens rotnod"
+
+#: fish/cmds.c:781
+msgid "return the key field from the (key, datatype, data) tuple"
+msgstr "returnera nyckelfältet från tuppeln (key, datatype, data)"
+
+#: fish/cmds.c:782 fish/cmds.c:784
+msgid "return the data field as a UTF-8 string"
+msgstr "returnera datafältet som en UTF-8-sträng"
+
+#: fish/cmds.c:783
+msgid "return the data type from the (key, datatype, data) tuple"
+msgstr "returnera datatypen från tuppeln (key, datatype, data)"
+
+#: fish/cmds.c:785
+msgid "return the data field from the (key, datatype, data) tuple"
+msgstr "returnera datafältet från tuppeln (key, datatype, data)"
+
+#: fish/cmds.c:792
+msgid "list the contents of a single file in an initrd"
+msgstr "lista innehållet i en enskild fil i en initrd"
+
+#: fish/cmds.c:793
+msgid "list files in an initrd"
+msgstr "lista filer i en initrd"
+
+#: fish/cmds.c:794
+msgid "add an inotify watch"
+msgstr "lägg till en inotify-bevakning"
+
+#: fish/cmds.c:795
+msgid "close the inotify handle"
+msgstr "stäng inotify-handtaget"
+
+#: fish/cmds.c:796
+msgid "return list of watched files that had events"
+msgstr "returnera en lista över bevakade filer där händelser inträffade"
+
+#: fish/cmds.c:797
+msgid "create an inotify handle"
+msgstr "skapa ett inotify-handtag"
+
+#: fish/cmds.c:798
+msgid "return list of inotify events"
+msgstr "returnera en lista över inotify-händelser"
+
+#: fish/cmds.c:799
+msgid "remove an inotify watch"
+msgstr "ta bort en inotify-bevakning"
+
+#: fish/cmds.c:800
+msgid "get architecture of inspected operating system"
+msgstr "hämta arkitekturen för det inspekterade operativsystemet"
+
+#: fish/cmds.c:801
+msgid "get the system build ID"
+msgstr "hämta systemets bygg-ID"
+
+#: fish/cmds.c:802
+msgid "get distro of inspected operating system"
+msgstr "hämta distributionen för det inspekterade operativsystemet"
+
+#: fish/cmds.c:803
+msgid "get drive letter mappings"
+msgstr "hämta mappningarna av enhetsbokstäver"
+
+#: fish/cmds.c:804
+msgid "get filesystems associated with inspected operating system"
+msgstr "hämta filsystemen som hör till det inspekterade operativsystemet"
+
+#: fish/cmds.c:805
+msgid "get format of inspected operating system"
+msgstr "hämta formatet för det inspekterade operativsystemet"
+
+#: fish/cmds.c:806
+msgid "get hostname of the operating system"
+msgstr "hämta operativsystemets värdnamn"
+
+#: fish/cmds.c:807
+msgid "get the icon corresponding to this operating system"
+msgstr "hämta ikonen som motsvarar detta operativsystem"
+
+#: fish/cmds.c:808
+msgid "get major version of inspected operating system"
+msgstr "hämta huvudversionen för det inspekterade operativsystemet"
+
+#: fish/cmds.c:809
+msgid "get minor version of inspected operating system"
+msgstr "hämta delversionen för det inspekterade operativsystemet"
+
+#: fish/cmds.c:810
+msgid "get mountpoints of inspected operating system"
+msgstr "hämta monteringspunkterna för det inspekterade operativsystemet"
+
+#: fish/cmds.c:811
+msgid "get a possible osinfo short ID corresponding to this operating system"
+msgstr "hämta ett möjligt kort osinfo-ID som motsvarar detta operativsystem"
+
+#: fish/cmds.c:812
+msgid "get package format used by the operating system"
+msgstr "hämta paketformatet som används av operativsystemet"
+
+#: fish/cmds.c:813
+msgid "get package management tool used by the operating system"
+msgstr "hämta pakethanteringsverktyget som används av operativsystemet"
+
+#: fish/cmds.c:814
+msgid "get product name of inspected operating system"
+msgstr "hämta produktnamnet för det inspekterade operativsystemet"
+
+#: fish/cmds.c:815
+msgid "get product variant of inspected operating system"
+msgstr "hämta produktvarianten för det inspekterade operativsystemet"
+
+#: fish/cmds.c:816
+msgid "return list of operating systems found by last inspection"
+msgstr ""
+"returnera en lista över operativsystem som hittades vid den senaste "
+"inspektionen"
+
+#: fish/cmds.c:817
+msgid "get type of inspected operating system"
+msgstr "hämta typen av det inspekterade operativsystemet"
+
+#: fish/cmds.c:818
+msgid "get Windows CurrentControlSet of inspected operating system"
+msgstr "hämta Windows CurrentControlSet för det inspekterade operativsystemet"
+
+#: fish/cmds.c:819
+msgid "return if Windows guest has group policy"
+msgstr "returnera om Windows-gästen har grupprinciper"
+
+#: fish/cmds.c:820
+msgid "get the path of the Windows software hive"
+msgstr "hämta sökvägen till Windows-programvaruregistret"
+
+#: fish/cmds.c:821
+msgid "get the path of the Windows system hive"
+msgstr "hämta sökvägen till Windows-systemregistret"
+
+#: fish/cmds.c:822
+msgid "get Windows systemroot of inspected operating system"
+msgstr "hämta Windows systemroot för det inspekterade operativsystemet"
+
+#: fish/cmds.c:823
+msgid "get live flag for install disk"
+msgstr "hämta live-flaggan för installationsdisken"
+
+#: fish/cmds.c:824
+msgid "get multipart flag for install disk"
+msgstr "hämta flerdelsflaggan för installationsdisken"
+
+#: fish/cmds.c:825
+msgid "get netinst (network installer) flag for install disk"
+msgstr "hämta netinst-flaggan (nätverksinstallation) för installationsdisken"
+
+#: fish/cmds.c:826 fish/cmds.c:827
+msgid "get list of applications installed in the operating system"
+msgstr "hämta en lista över program installerade i operativsystemet"
+
+#: fish/cmds.c:828
+msgid "inspect disk and return list of operating systems found"
+msgstr "inspektera disken och returnera en lista över hittade operativsystem"
+
+#: fish/cmds.c:829
+msgid "cause the daemon to exit (internal use only)"
+msgstr "få demonen att avslutas (endast intern användning)"
+
+#: fish/cmds.c:830
+msgid "test if block device"
+msgstr "testa om det är en blockenhet"
+
+#: fish/cmds.c:831
+msgid "test if character device"
+msgstr "testa om det är en teckenenhet"
+
+#: fish/cmds.c:832
+msgid "is in configuration state"
+msgstr "är i konfigurationstillstånd"
+
+#: fish/cmds.c:833
+msgid "test if a directory"
+msgstr "testa om det är en katalog"
+
+#: fish/cmds.c:834
+msgid "test if FIFO (named pipe)"
+msgstr "testa om det är en FIFO (namngiven rörledning)"
+
+#: fish/cmds.c:835
+msgid "test if a regular file"
+msgstr "testa om det är en vanlig fil"
+
+#: fish/cmds.c:836
+msgid "test if mountable is a logical volume"
+msgstr "testa om det monterbara objektet är en logisk volym"
+
+#: fish/cmds.c:837
+msgid "test if socket"
+msgstr "testa om det är ett uttag"
+
+#: fish/cmds.c:838
+msgid "test if symbolic link"
+msgstr "testa om det är en symbolisk länk"
+
+#: fish/cmds.c:839
+msgid "test if a device is a whole device"
+msgstr "testa om enheten är en hel enhet"
+
+#: fish/cmds.c:840
+msgid "test if a file contains all zero bytes"
+msgstr "testa om en fil enbart innehåller nollbyte"
+
+#: fish/cmds.c:841
+msgid "test if a device contains all zero bytes"
+msgstr "testa om en enhet enbart innehåller nollbyte"
+
+#: fish/cmds.c:842
+msgid "get ISO information from primary volume descriptor of ISO file"
+msgstr "hämta ISO-information från ISO-filens primära volymbeskrivare"
+
+#: fish/cmds.c:843
+msgid "get ISO information from primary volume descriptor of device"
+msgstr "hämta ISO-information från enhetens primära volymbeskrivare"
+
+#: fish/cmds.c:844
+msgid "close the systemd journal"
+msgstr "stäng systemd-journalen"
+
+#: fish/cmds.c:845
+msgid "read the current journal entry"
+msgstr "läs den aktuella journalposten"
+
+#: fish/cmds.c:846
+msgid "get the data threshold for reading journal entries"
+msgstr "hämta datagränsen för läsning av journalposter"
+
+#: fish/cmds.c:847
+msgid "get the timestamp of the current journal entry"
+msgstr "hämta tidsstämpeln för den aktuella journalposten"
+
+#: fish/cmds.c:848
+msgid "move to the next journal entry"
+msgstr "gå till nästa journalpost"
+
+#: fish/cmds.c:849
+msgid "open the systemd journal"
+msgstr "öppna systemd-journalen"
+
+#: fish/cmds.c:850
+msgid "set the data threshold for reading journal entries"
+msgstr "ange datagränsen för läsning av journalposter"
+
+#: fish/cmds.c:851
+msgid "skip forwards or backwards in the journal"
+msgstr "hoppa framåt eller bakåt i journalen"
+
+#: fish/cmds.c:852
+msgid "kill processes using the mounted filesystems"
+msgstr "avsluta processer som använder de monterade filsystemen"
+
+#: fish/cmds.c:853
+msgid "kill the hypervisor"
+msgstr "avsluta hypervisorn"
+
+#: fish/cmds.c:854
+msgid "launch the backend"
+msgstr "starta bakänden"
+
+#: fish/cmds.c:855
+msgid "change working directory"
+msgstr "ändra arbetskatalog"
+
+#: fish/cmds.c:857
+msgid "scan and create Windows dynamic disk volumes"
+msgstr "genomsök och skapa Windows-volymer för dynamiska diskar"
+
+#: fish/cmds.c:858
+msgid "return the disks in a Windows dynamic disk group"
+msgstr "returnera diskarna i en Windows-grupp för dynamiska diskar"
+
+#: fish/cmds.c:859
+msgid "return the name of a Windows dynamic disk group"
+msgstr "returnera namnet på en Windows-grupp för dynamiska diskar"
+
+#: fish/cmds.c:860
+msgid "return the volumes in a Windows dynamic disk group"
+msgstr "returnera volymerna i en Windows-grupp för dynamiska diskar"
+
+#: fish/cmds.c:861
+msgid "remove all Windows dynamic disk volumes"
+msgstr "ta bort alla Windows-volymer för dynamiska diskar"
+
+#: fish/cmds.c:862 fish/cmds.c:863
+msgid "scan for Windows dynamic disks"
+msgstr "genomsök efter dynamiska Windows-diskar"
+
+#: fish/cmds.c:864
+msgid "return the hint field of a Windows dynamic disk volume"
+msgstr "returnera hint-fältet för en Windows-volym på dynamisk disk"
+
+#: fish/cmds.c:865
+msgid "return the partitions in a Windows dynamic disk volume"
+msgstr "returnera partitionerna i en Windows-volym på dynamisk disk"
+
+#: fish/cmds.c:866
+msgid "return the type of a Windows dynamic disk volume"
+msgstr "returnera typen av en Windows-volym på dynamisk disk"
+
+#: fish/cmds.c:872
+msgid "list 9p filesystems"
+msgstr "lista 9p-filsystem"
+
+#: fish/cmds.c:873
+msgid "list the block devices"
+msgstr "lista blockenheterna"
+
+#: fish/cmds.c:874
+msgid "mapping of disk labels to devices"
+msgstr "mappning av disketiketter till enheter"
+
+#: fish/cmds.c:875
+msgid "list device mapper devices"
+msgstr "lista device mapper-enheter"
+
+#: fish/cmds.c:876
+msgid "list event handlers"
+msgstr "lista händelsehanterare"
+
+#: fish/cmds.c:877
+msgid "list filesystems"
+msgstr "lista filsystem"
+
+#: fish/cmds.c:878
+msgid "list all Windows dynamic disk partitions"
+msgstr "lista alla Windows-partitioner på dynamiska diskar"
+
+#: fish/cmds.c:879
+msgid "list all Windows dynamic disk volumes"
+msgstr "lista alla Windows-volymer på dynamiska diskar"
+
+#: fish/cmds.c:880
+msgid "list Linux md (RAID) devices"
+msgstr "lista Linux md-enheter (RAID)"
+
+#: fish/cmds.c:881
+msgid "list the partitions"
+msgstr "lista partitionerna"
+
+#: fish/cmds.c:882
+msgid "list the files in a directory (long format)"
+msgstr "lista filerna i en katalog (långt format)"
+
+#: fish/cmds.c:883
+msgid "list the files in a directory (long format with SELinux contexts)"
+msgstr "lista filerna i en katalog (långt format med SELinux-kontexter)"
+
+#: fish/cmds.c:884 fish/cmds.c:885
+msgid "create a hard link"
+msgstr "skapa en hård länk"
+
+#: fish/cmds.c:886 fish/cmds.c:887
+msgid "create a symbolic link"
+msgstr "skapa en symbolisk länk"
+
+#: fish/cmds.c:888 fish/cmds.c:1053
+msgid "remove extended attribute of a file or directory"
+msgstr "ta bort ett utökat attribut från en fil eller katalog"
+
+#: fish/cmds.c:889
+msgid "list the files in a directory"
+msgstr "lista filerna i en katalog"
+
+#: fish/cmds.c:890
+msgid "get list of files in a directory"
+msgstr "hämta en lista över filer i en katalog"
+
+#: fish/cmds.c:891 fish/cmds.c:1114
+msgid "set extended attribute of a file or directory"
+msgstr "ange ett utökat attribut för en fil eller katalog"
+
+#: fish/cmds.c:892 fish/cmds.c:894
+msgid "get file information for a symbolic link"
+msgstr "hämta filinformation för en symbolisk länk"
+
+#: fish/cmds.c:893 fish/cmds.c:895
+msgid "lstat on multiple files"
+msgstr "kör lstat på flera filer"
+
+#: fish/cmds.c:896
+msgid "add a key on a LUKS encrypted device"
+msgstr "lägg till en nyckel på en LUKS-krypterad enhet"
+
+#: fish/cmds.c:897
+msgid "close a LUKS device"
+msgstr "stäng en LUKS-enhet"
+
+#: fish/cmds.c:898 fish/cmds.c:899
+msgid "format a block device as a LUKS encrypted device"
+msgstr "formatera en blockenhet som en LUKS-krypterad enhet"
+
+#: fish/cmds.c:900
+msgid "remove a key from a LUKS encrypted device"
+msgstr "ta bort en nyckel från en LUKS-krypterad enhet"
+
+#: fish/cmds.c:901
+msgid "open a LUKS-encrypted block device"
+msgstr "öppna en LUKS-krypterad blockenhet"
+
+#: fish/cmds.c:902
+msgid "open a LUKS-encrypted block device read-only"
+msgstr "öppna en LUKS-krypterad blockenhet skrivskyddat"
+
+#: fish/cmds.c:903
+msgid "get the UUID of a LUKS device"
+msgstr "hämta UUID för en LUKS-enhet"
+
+#: fish/cmds.c:904
+msgid "create an LVM logical volume"
+msgstr "skapa en logisk LVM-volym"
+
+#: fish/cmds.c:905
+msgid "create an LVM logical volume in % remaining free space"
+msgstr "skapa en logisk LVM-volym i % av återstående ledigt utrymme"
+
+#: fish/cmds.c:906
+msgid "get canonical name of an LV"
+msgstr "hämta kanoniskt namn för en LV"
+
+#: fish/cmds.c:907
+msgid "clear LVM device filter"
+msgstr "rensa LVM-enhetsfiltret"
+
+#: fish/cmds.c:908
+msgid "remove all LVM LVs, VGs and PVs"
+msgstr "ta bort alla LVM-LV:er, VG:er och PV:er"
+
+#: fish/cmds.c:909
+msgid "scan for LVM physical volumes, volume groups and logical volumes"
+msgstr "genomsök efter fysiska LVM-volymer, volymgrupper och logiska volymer"
+
+#: fish/cmds.c:910
+msgid "set LVM device filter"
+msgstr "ange LVM-enhetsfilter"
+
+#: fish/cmds.c:911
+msgid "remove an LVM logical volume"
+msgstr "ta bort en logisk LVM-volym"
+
+#: fish/cmds.c:912
+msgid "rename an LVM logical volume"
+msgstr "byt namn på en logisk LVM-volym"
+
+#: fish/cmds.c:913
+msgid "resize an LVM logical volume"
+msgstr "ändra storlek på en logisk LVM-volym"
+
+#: fish/cmds.c:914
+msgid "expand an LV to fill free space"
+msgstr "utöka en LV så att den fyller det lediga utrymmet"
+
+#: fish/cmds.c:915 fish/cmds.c:916
+msgid "list the LVM logical volumes (LVs)"
+msgstr "lista de logiska LVM-volymerna (LV:er)"
+
+#: fish/cmds.c:917
+msgid "get the UUID of a logical volume"
+msgstr "hämta UUID för en logisk volym"
+
+#: fish/cmds.c:918
+msgid "lgetxattr on multiple files"
+msgstr "kör lgetxattr på flera filer"
+
+#: fish/cmds.c:919
+msgid "open the manual"
+msgstr "öppna manualen"
+
+#: fish/cmds.c:923
+msgid "maximum number of disks that may be added"
+msgstr "högsta antal diskar som får läggas till"
+
+#: fish/cmds.c:924
+msgid "create a Linux md (RAID) device"
+msgstr "skapa en Linux md-enhet (RAID)"
+
+#: fish/cmds.c:925
+msgid "obtain metadata for an MD device"
+msgstr "hämta metadata för en MD-enhet"
+
+#: fish/cmds.c:926
+msgid "get underlying devices from an MD device"
+msgstr "hämta de underliggande enheterna från en MD-enhet"
+
+#: fish/cmds.c:927
+msgid "stop a Linux md (RAID) device"
+msgstr "stoppa en Linux md-enhet (RAID)"
+
+#: fish/cmds.c:931
+msgid "create a directory"
+msgstr "skapa en katalog"
+
+#: fish/cmds.c:932
+msgid "create a directory with a particular mode"
+msgstr "skapa en katalog med ett visst läge"
+
+#: fish/cmds.c:933
+msgid "create a directory and parents"
+msgstr "skapa en katalog och dess överordnade kataloger"
+
+#: fish/cmds.c:934
+msgid "create a temporary directory"
+msgstr "skapa en tillfällig katalog"
+
+#: fish/cmds.c:935
+msgid "create an ext2/ext3/ext4 filesystem on device"
+msgstr "skapa ett ext2/ext3/ext4-filsystem på enheten"
+
+#: fish/cmds.c:936 fish/cmds.c:937 fish/cmds.c:938
+msgid "make ext2/3/4 filesystem with external journal"
+msgstr "skapa ett ext2/3/4-filsystem med extern journal"
+
+#: fish/cmds.c:939
+msgid "make ext2/3/4 external journal"
+msgstr "skapa en extern ext2/3/4-journal"
+
+#: fish/cmds.c:940
+msgid "make ext2/3/4 external journal with label"
+msgstr "skapa en extern ext2/3/4-journal med etikett"
+
+#: fish/cmds.c:941
+msgid "make ext2/3/4 external journal with UUID"
+msgstr "skapa en extern ext2/3/4-journal med UUID"
+
+#: fish/cmds.c:942
+msgid "make FIFO (named pipe)"
+msgstr "skapa en FIFO (namngiven rörledning)"
+
+#: fish/cmds.c:943
+msgid "make a filesystem"
+msgstr "skapa ett filsystem"
+
+#: fish/cmds.c:944
+msgid "make a filesystem with block size"
+msgstr "skapa ett filsystem med blockstorlek"
+
+#: fish/cmds.c:945
+msgid "create a btrfs filesystem"
+msgstr "skapa ett btrfs-filsystem"
+
+#: fish/cmds.c:946
+msgid "make lost+found directory on an ext2/3/4 filesystem"
+msgstr "skapa katalogen lost+found på ett ext2/3/4-filsystem"
+
+#: fish/cmds.c:947
+msgid "create a mountpoint"
+msgstr "skapa en monteringspunkt"
+
+#: fish/cmds.c:948
+msgid "make block, character or FIFO devices"
+msgstr "skapa block-, tecken- eller FIFO-enheter"
+
+#: fish/cmds.c:949
+msgid "make block device node"
+msgstr "skapa en blockenhetsnod"
+
+#: fish/cmds.c:950
+msgid "make char device node"
+msgstr "skapa en teckenenhetsnod"
+
+#: fish/cmds.c:951
+msgid "create a squashfs filesystem"
+msgstr "skapa ett squashfs-filsystem"
+
+#: fish/cmds.c:952
+msgid "create a swap partition"
+msgstr "skapa en växlingspartition"
+
+#: fish/cmds.c:953
+msgid "create a swap partition with a label"
+msgstr "skapa en växlingspartition med en etikett"
+
+#: fish/cmds.c:954
+msgid "create a swap partition with an explicit UUID"
+msgstr "skapa en växlingspartition med ett uttryckligt UUID"
+
+#: fish/cmds.c:955
+msgid "create a swap file"
+msgstr "skapa en växlingsfil"
+
+#: fish/cmds.c:956
+msgid "create a temporary file"
+msgstr "skapa en tillfällig fil"
+
+#: fish/cmds.c:957
+msgid "load a kernel module"
+msgstr "läs in en kärnmodul"
+
+#: fish/cmds.c:958
+msgid "view a file"
+msgstr "visa en fil"
+
+#: fish/cmds.c:959
+msgid "mount a guest disk at a position in the filesystem"
+msgstr "montera en gästdisk på en plats i filsystemet"
+
+#: fish/cmds.c:960
+msgid "mount 9p filesystem"
+msgstr "montera ett 9p-filsystem"
+
+#: fish/cmds.c:961
+msgid "mount on the local filesystem"
+msgstr "montera på det lokala filsystemet"
+
+#: fish/cmds.c:962
+msgid "run main loop of mount on the local filesystem"
+msgstr "kör huvudloopen för montering på det lokala filsystemet"
+
+#: fish/cmds.c:963
+msgid "mount a file using the loop device"
+msgstr "montera en fil med loop-enheten"
+
+#: fish/cmds.c:964
+msgid "mount a guest disk with mount options"
+msgstr "montera en gästdisk med monteringsalternativ"
+
+#: fish/cmds.c:965
+msgid "mount a guest disk, read-only"
+msgstr "montera en gästdisk skrivskyddat"
+
+#: fish/cmds.c:966
+msgid "mount a guest disk with mount options and vfstype"
+msgstr "montera en gästdisk med monteringsalternativ och vfstype"
+
+#: fish/cmds.c:967
+msgid "extract the device part of a mountable"
+msgstr "extrahera enhetsdelen av ett monterbart objekt"
+
+#: fish/cmds.c:968
+msgid "extract the subvolume part of a mountable"
+msgstr "extrahera undervolymdelen av ett monterbart objekt"
+
+#: fish/cmds.c:969
+msgid "show mountpoints"
+msgstr "visa monteringspunkter"
+
+#: fish/cmds.c:970
+msgid "show mounted filesystems"
+msgstr "visa monterade filsystem"
+
+#: fish/cmds.c:971
+msgid "move a file"
+msgstr "flytta en fil"
+
+#: fish/cmds.c:975
+msgid "negate a command"
+msgstr "negera ett kommando"
+
+#: fish/cmds.c:976
+msgid "return number of whole block devices (disks) added"
+msgstr "returnera antalet hela blockenheter (diskar) som lagts till"
+
+#: fish/cmds.c:977
+msgid "probe NTFS volume"
+msgstr "undersök NTFS-volym"
+
+#: fish/cmds.c:978
+msgid "change file permissions on NTFS filesystem"
+msgstr "ändra filbehörigheter på ett NTFS-filsystem"
+
+#: fish/cmds.c:980
+msgid "restore NTFS from backup file"
+msgstr "återställ NTFS från en säkerhetskopiefil"
+
+#: fish/cmds.c:981
+msgid "save NTFS to backup file"
+msgstr "spara NTFS i en säkerhetskopiefil"
+
+#: fish/cmds.c:982
+msgid "fix common errors and force Windows to check NTFS"
+msgstr "åtgärda vanliga fel och tvinga Windows att kontrollera NTFS"
+
+#: fish/cmds.c:983
+msgid "resize an NTFS filesystem"
+msgstr "ändra storlek på ett NTFS-filsystem"
+
+#: fish/cmds.c:984
+msgid "resize an NTFS filesystem (with size)"
+msgstr "ändra storlek på ett NTFS-filsystem (med angiven storlek)"
+
+#: fish/cmds.c:985 fish/cmds.c:986
+msgid "parse the environment and set handle flags accordingly"
+msgstr "tolka miljön och ange handtagsflaggor därefter"
+
+#: fish/cmds.c:987
+msgid "add a partition to the device"
+msgstr "lägg till en partition på enheten"
+
+#: fish/cmds.c:988
+msgid "delete a partition"
+msgstr "ta bort en partition"
+
+#: fish/cmds.c:989
+msgid "partition whole disk with a single primary partition"
+msgstr "partitionera hela disken med en enda primär partition"
+
+#: fish/cmds.c:990
+msgid "move backup GPT header to the end of the disk"
+msgstr "flytta GPT-säkerhetskopians huvud till diskens slut"
+
+#: fish/cmds.c:991
+msgid "return true if a partition is bootable"
+msgstr "returnera sant om en partition är startbar"
+
+#: fish/cmds.c:992
+msgid "get the GUID of a GPT-partitioned disk"
+msgstr "hämta GUID för en GPT-partitionerad disk"
+
+#: fish/cmds.c:993
+msgid "get the attribute flags of a GPT partition"
+msgstr "hämta attributflaggorna för en GPT-partition"
+
+#: fish/cmds.c:994
+msgid "get the GUID of a GPT partition"
+msgstr "hämta GUID för en GPT-partition"
+
+#: fish/cmds.c:995
+msgid "get the type GUID of a GPT partition"
+msgstr "hämta typens GUID för en GPT-partition"
+
+#: fish/cmds.c:996
+msgid "get the MBR type byte (ID byte) from a partition"
+msgstr "hämta MBR-typbyten (ID-byten) från en partition"
+
+#: fish/cmds.c:997
+msgid "get the MBR partition type"
+msgstr "hämta MBR-partitionstypen"
+
+#: fish/cmds.c:998
+msgid "get partition name"
+msgstr "hämta partitionsnamnet"
+
+#: fish/cmds.c:999
+msgid "get the partition table type"
+msgstr "hämta partitionstabellens typ"
+
+#: fish/cmds.c:1000
+msgid "create an empty partition table"
+msgstr "skapa en tom partitionstabell"
+
+#: fish/cmds.c:1001
+msgid "list partitions on a device"
+msgstr "lista partitioner på en enhet"
+
+#: fish/cmds.c:1002
+msgid "resize a partition"
+msgstr "ändra storlek på en partition"
+
+#: fish/cmds.c:1003
+msgid "make a partition bootable"
+msgstr "gör en partition startbar"
+
+#: fish/cmds.c:1004
+msgid "set the GUID of a GPT-partitioned disk"
+msgstr "ange GUID för en GPT-partitionerad disk"
+
+#: fish/cmds.c:1005
+msgid "set the GUID of a GPT-partitioned disk to random value"
+msgstr "ange ett slumpmässigt GUID för en GPT-partitionerad disk"
+
+#: fish/cmds.c:1006
+msgid "set the attribute flags of a GPT partition"
+msgstr "ange attributflaggorna för en GPT-partition"
+
+#: fish/cmds.c:1007
+msgid "set the GUID of a GPT partition"
+msgstr "ange GUID för en GPT-partition"
+
+#: fish/cmds.c:1008
+msgid "set the type GUID of a GPT partition"
+msgstr "ange typens GUID för en GPT-partition"
+
+#: fish/cmds.c:1009
+msgid "set the MBR type byte (ID byte) of a partition"
+msgstr "ange MBR-typbyten (ID-byten) för en partition"
+
+#: fish/cmds.c:1010
+msgid "set partition name"
+msgstr "ange partitionsnamnet"
+
+#: fish/cmds.c:1011
+msgid "convert partition name to device name"
+msgstr "omvandla partitionsnamn till enhetsnamn"
+
+#: fish/cmds.c:1012
+msgid "convert partition name to partition number"
+msgstr "omvandla partitionsnamn till partitionsnummer"
+
+#: fish/cmds.c:1022
+msgid "ping the guest daemon"
+msgstr "skicka ping till gästdemonen"
+
+#: fish/cmds.c:1023
+msgid "read part of a file"
+msgstr "läs en del av en fil"
+
+#: fish/cmds.c:1024
+msgid "read part of a device"
+msgstr "läs en del av en enhet"
+
+#: fish/cmds.c:1028
+msgid "generate a new random UUID for a physical volume"
+msgstr "generera ett nytt slumpmässigt UUID för en fysisk volym"
+
+#: fish/cmds.c:1029
+msgid "generate new random UUIDs for all physical volumes"
+msgstr "generera nya slumpmässiga UUID:n för alla fysiska volymer"
+
+#: fish/cmds.c:1030
+msgid "create an LVM physical volume"
+msgstr "skapa en fysisk LVM-volym"
+
+#: fish/cmds.c:1031
+msgid "remove an LVM physical volume"
+msgstr "ta bort en fysisk LVM-volym"
+
+#: fish/cmds.c:1032
+msgid "resize an LVM physical volume"
+msgstr "ändra storlek på en fysisk LVM-volym"
+
+#: fish/cmds.c:1033
+msgid "resize an LVM physical volume (with size)"
+msgstr "ändra storlek på en fysisk LVM-volym (med angiven storlek)"
+
+#: fish/cmds.c:1034 fish/cmds.c:1035
+msgid "list the LVM physical volumes (PVs)"
+msgstr "lista de fysiska LVM-volymerna (PV:er)"
+
+#: fish/cmds.c:1036
+msgid "get the UUID of a physical volume"
+msgstr "hämta UUID för en fysisk volym"
+
+#: fish/cmds.c:1037
+msgid "write to part of a file"
+msgstr "skriv till en del av en fil"
+
+#: fish/cmds.c:1038
+msgid "write to part of a device"
+msgstr "skriv till en del av en enhet"
+
+#: fish/cmds.c:1042
+msgid "read a file"
+msgstr "läs en fil"
+
+#: fish/cmds.c:1043
+msgid "read file as lines"
+msgstr "läs en fil som rader"
+
+#: fish/cmds.c:1044
+msgid "read directories entries"
+msgstr "läs katalogposter"
+
+#: fish/cmds.c:1045
+msgid "read the target of a symbolic link"
+msgstr "läs målet för en symbolisk länk"
+
+#: fish/cmds.c:1046
+msgid "readlink on multiple files"
+msgstr "kör readlink på flera filer"
+
+#: fish/cmds.c:1047
+msgid "canonicalized absolute pathname"
+msgstr "kanoniserad absolut sökväg"
+
+#: fish/cmds.c:1051
+msgid "remount a filesystem with different options"
+msgstr "montera om ett filsystem med andra alternativ"
+
+#: fish/cmds.c:1052
+msgid "remove a disk image"
+msgstr "ta bort en diskavbildning"
+
+#: fish/cmds.c:1054
+msgid "rename a file on the same filesystem"
+msgstr "byt namn på en fil i samma filsystem"
+
+#: fish/cmds.c:1055
+msgid "close and reopen libguestfs handle"
+msgstr "stäng och öppna libguestfs-handtaget igen"
+
+#: fish/cmds.c:1056
+msgid "resize an ext2, ext3 or ext4 filesystem"
+msgstr "ändra storlek på ett ext2-, ext3- eller ext4-filsystem"
+
+#: fish/cmds.c:1057
+msgid "resize an ext2, ext3 or ext4 filesystem to the minimum size"
+msgstr ""
+"ändra storlek på ett ext2-, ext3- eller ext4-filsystem till minsta möjliga "
+"storlek"
+
+#: fish/cmds.c:1058
+msgid "resize an ext2, ext3 or ext4 filesystem (with size)"
+msgstr ""
+"ändra storlek på ett ext2-, ext3- eller ext4-filsystem (med angiven storlek)"
+
+#: fish/cmds.c:1059
+msgid "remove a file"
+msgstr "ta bort en fil"
+
+#: fish/cmds.c:1060
+msgid "remove a file ignoring errors"
+msgstr "ta bort en fil och ignorera fel"
+
+#: fish/cmds.c:1061
+msgid "remove a file or directory recursively"
+msgstr "ta bort en fil eller katalog rekursivt"
+
+#: fish/cmds.c:1062
+msgid "remove a directory"
+msgstr "ta bort en katalog"
+
+#: fish/cmds.c:1063
+msgid "remove a mountpoint"
+msgstr "ta bort en monteringspunkt"
+
+#: fish/cmds.c:1064
+msgid "synchronize the contents of two directories"
+msgstr "synkronisera innehållet i två kataloger"
+
+#: fish/cmds.c:1065
+msgid "synchronize host or remote filesystem with filesystem"
+msgstr "synkronisera värdens eller fjärrsystemets filsystem med filsystemet"
+
+#: fish/cmds.c:1066
+msgid "synchronize filesystem with host or remote filesystem"
+msgstr "synkronisera filsystemet med värdens eller fjärrsystemets filsystem"
+
+#: fish/cmds.c:1073
+msgid "scrub (securely wipe) a device"
+msgstr "skrubb (radera säkert) en enhet"
+
+#: fish/cmds.c:1074
+msgid "scrub (securely wipe) a file"
+msgstr "skrubb (radera säkert) en fil"
+
+#: fish/cmds.c:1075
+msgid "scrub (securely wipe) free space"
+msgstr "skrubb (radera säkert) ledigt utrymme"
+
+#: fish/cmds.c:1079
+msgid "relabel parts of the filesystem"
+msgstr "märk om delar av filsystemet"
+
+#: fish/cmds.c:1080
+msgid "add options to kernel command line"
+msgstr "lägg till alternativ på kärnans kommandorad"
+
+#: fish/cmds.c:1081 fish/cmds.c:1083
+msgid "set the backend"
+msgstr "ange bakänden"
+
+#: fish/cmds.c:1082
+msgid "set autosync mode"
+msgstr "ange autosynkroniseringsläget"
+
+#: fish/cmds.c:1084
+msgid "set a single per-backend settings string"
+msgstr "ange en enskild inställningssträng per bakände"
+
+#: fish/cmds.c:1085
+msgid "replace per-backend settings strings"
+msgstr "ersätt inställningssträngar per bakände"
+
+#: fish/cmds.c:1086
+msgid "set the appliance cache directory"
+msgstr "ange apparatens cachekatalog"
+
+#: fish/cmds.c:1087
+msgid "enable or disable direct appliance mode"
+msgstr "aktivera eller inaktivera direkt apparatläge"
+
+#: fish/cmds.c:1088
+msgid "set ext2 file attributes of a file"
+msgstr "ange en fils ext2-filattribut"
+
+#: fish/cmds.c:1089
+msgid "set ext2 file generation of a file"
+msgstr "ange en fils ext2-generation"
+
+#: fish/cmds.c:1090
+msgid "set the ext2/3/4 filesystem label"
+msgstr "ange ext2/3/4-filsystemets etikett"
+
+#: fish/cmds.c:1091
+msgid "set the ext2/3/4 filesystem UUID"
+msgstr "ange ext2/3/4-filsystemets UUID"
+
+#: fish/cmds.c:1092
+msgid "set the hypervisor binary"
+msgstr "ange hypervisorns binärfil"
+
+#: fish/cmds.c:1093
+msgid "set the handle identifier"
+msgstr "ange handtagets identifierare"
+
+#: fish/cmds.c:1094
+msgid "set filesystem label"
+msgstr "ange filsystemets etikett"
+
+#: fish/cmds.c:1095
+msgid "pass requested credential back to libvirt"
+msgstr "skicka begärd autentiseringsuppgift tillbaka till libvirt"
+
+#: fish/cmds.c:1096
+msgid "set libvirt credentials supported by calling program"
+msgstr "ange libvirt-autentiseringsuppgifter som stöds av anropande program"
+
+#: fish/cmds.c:1097
+msgid "set memory allocated to the hypervisor"
+msgstr "ange minnet som tilldelas hypervisorn"
+
+#: fish/cmds.c:1098
+msgid "set enable network flag"
+msgstr "ange flaggan för aktiverat nätverk"
+
+#: fish/cmds.c:1099
+msgid "set the search path"
+msgstr "ange sökvägen"
+
+#: fish/cmds.c:1100
+msgid "set process group flag"
+msgstr "ange processgruppsflaggan"
+
+#: fish/cmds.c:1101
+msgid "set the program name"
+msgstr "ange programnamnet"
+
+#: fish/cmds.c:1102
+msgid "set the hypervisor binary (usually qemu)"
+msgstr "ange hypervisorns binärfil (vanligtvis qemu)"
+
+#: fish/cmds.c:1103
+msgid "enable or disable the recovery process"
+msgstr "aktivera eller inaktivera återställningsprocessen"
+
+#: fish/cmds.c:1104
+msgid "set SELinux enabled or disabled at appliance boot"
+msgstr "ange om SELinux ska vara aktiverat vid apparatens uppstart"
+
+#: fish/cmds.c:1105
+msgid "set number of virtual CPUs in appliance"
+msgstr "ange antalet virtuella processorer i apparaten"
+
+#: fish/cmds.c:1106
+msgid "set the temporary directory"
+msgstr "ange den tillfälliga katalogen"
+
+#: fish/cmds.c:1107
+msgid "enable or disable command traces"
+msgstr "aktivera eller inaktivera kommandospårning"
+
+#: fish/cmds.c:1108
+msgid "set the filesystem UUID"
+msgstr "ange filsystemets UUID"
+
+#: fish/cmds.c:1109
+msgid "set a random UUID for the filesystem"
+msgstr "ange ett slumpmässigt UUID för filsystemet"
+
+#: fish/cmds.c:1110
+msgid "set verbose mode"
+msgstr "aktivera utförligt läge"
+
+#: fish/cmds.c:1111
+msgid "set SELinux security context"
+msgstr "ange SELinux-säkerhetskontexten"
+
+#: fish/cmds.c:1112
+msgid "set an environment variable"
+msgstr "ange en miljövariabel"
+
+#: fish/cmds.c:1113
+msgid "low level relabel parts of the filesystem"
+msgstr "märk om delar av filsystemet på låg nivå"
+
+#: fish/cmds.c:1115 fish/cmds.c:1116
+msgid "create partitions on a block device"
+msgstr "skapa partitioner på en blockenhet"
+
+#: fish/cmds.c:1117
+msgid "modify a single partition on a block device"
+msgstr "ändra en enskild partition på en blockenhet"
+
+#: fish/cmds.c:1118
+msgid "display the disk geometry from the partition table"
+msgstr "visa diskgeometrin från partitionstabellen"
+
+#: fish/cmds.c:1119
+msgid "display the kernel geometry"
+msgstr "visa kärnans geometri"
+
+#: fish/cmds.c:1120
+msgid "display the partition table"
+msgstr "visa partitionstabellen"
+
+#: fish/cmds.c:1121 fish/cmds.c:1123
+msgid "run a command via the shell"
+msgstr "kör ett kommando via skalet"
+
+#: fish/cmds.c:1122
+msgid "run a command via the shell returning lines"
+msgstr "kör ett kommando via skalet och returnera rader"
+
+#: fish/cmds.c:1124
+msgid "shutdown the hypervisor"
+msgstr "stäng av hypervisorn"
+
+#: fish/cmds.c:1125
+msgid "sleep for some seconds"
+msgstr "vänta ett antal sekunder"
+
+#: fish/cmds.c:1129
+msgid "create a sparse disk image and add"
+msgstr "skapa och lägg till en gles diskavbildning"
+
+#: fish/cmds.c:1130 fish/cmds.c:1131
+msgid "get file information"
+msgstr "hämta filinformation"
+
+#: fish/cmds.c:1132
+msgid "get file system statistics"
+msgstr "hämta filsystemsstatistik"
+
+#: fish/cmds.c:1133 fish/cmds.c:1134
+msgid "print the printable strings in a file"
+msgstr "skriv ut de utskrivbara strängarna i en fil"
+
+#: fish/cmds.c:1135
+msgid "list supported groups of commands"
+msgstr "lista grupper med kommandon som stöds"
+
+#: fish/cmds.c:1136
+msgid "disable swap on device"
+msgstr "inaktivera växling på en enhet"
+
+#: fish/cmds.c:1137
+msgid "disable swap on file"
+msgstr "inaktivera växling på en fil"
+
+#: fish/cmds.c:1138
+msgid "disable swap on labeled swap partition"
+msgstr "inaktivera växling på en märkt växlingspartition"
+
+#: fish/cmds.c:1139
+msgid "disable swap on swap partition by UUID"
+msgstr "inaktivera växling på en växlingspartition utifrån UUID"
+
+#: fish/cmds.c:1140
+msgid "enable swap on device"
+msgstr "aktivera växling på en enhet"
+
+#: fish/cmds.c:1141
+msgid "enable swap on file"
+msgstr "aktivera växling på en fil"
+
+#: fish/cmds.c:1142
+msgid "enable swap on labeled swap partition"
+msgstr "aktivera växling på en märkt växlingspartition"
+
+#: fish/cmds.c:1143
+msgid "enable swap on swap partition by UUID"
+msgstr "aktivera växling på en växlingspartition utifrån UUID"
+
+#: fish/cmds.c:1144
+msgid "sync disks, writes are flushed through to the disk image"
+msgstr "synkronisera diskarna; skrivningar töms till diskavbildningen"
+
+#: fish/cmds.c:1145
+msgid "install the SYSLINUX bootloader"
+msgstr "installera starthanteraren SYSLINUX"
+
+#: fish/cmds.c:1146
+msgid "return last 10 lines of a file"
+msgstr "returnera de sista 10 raderna i en fil"
+
+#: fish/cmds.c:1147
+msgid "return last N lines of a file"
+msgstr "returnera de sista N raderna i en fil"
+
+#: fish/cmds.c:1148
+msgid "unpack tarfile to directory"
+msgstr "packa upp en tar-fil till en katalog"
+
+#: fish/cmds.c:1149
+msgid "pack directory into tarfile"
+msgstr "packa en katalog i en tar-fil"
+
+#: fish/cmds.c:1150 fish/cmds.c:1164
+msgid "unpack compressed tarball to directory"
+msgstr "packa upp ett komprimerat tar-arkiv till en katalog"
+
+#: fish/cmds.c:1151 fish/cmds.c:1165
+msgid "pack directory into compressed tarball"
+msgstr "packa en katalog i ett komprimerat tar-arkiv"
+
+#: fish/cmds.c:1152
+msgid "print elapsed time taken to run a command"
+msgstr "skriv ut förfluten tid för körningen av ett kommando"
+
+#: fish/cmds.c:1156
+msgid "update file timestamps or create a new file"
+msgstr "uppdatera filens tidsstämplar eller skapa en ny fil"
+
+#: fish/cmds.c:1160
+msgid "truncate a file to zero size"
+msgstr "kapa en fil till storleken noll"
+
+#: fish/cmds.c:1161
+msgid "truncate a file to a particular size"
+msgstr "kapa en fil till en viss storlek"
+
+#: fish/cmds.c:1162
+msgid "adjust ext2/ext3/ext4 filesystem parameters"
+msgstr "justera parametrar för ext2/ext3/ext4-filsystem"
+
+#: fish/cmds.c:1163
+msgid "get ext2/ext3/ext4 superblock details"
+msgstr "hämta information om ext2/ext3/ext4-superblocket"
+
+#: fish/cmds.c:1166
+msgid "set file mode creation mask (umask)"
+msgstr "ange filens skapandemask (umask)"
+
+#: fish/cmds.c:1167
+msgid "unmount a filesystem"
+msgstr "avmontera ett filsystem"
+
+#: fish/cmds.c:1168
+msgid "unmount all filesystems"
+msgstr "avmontera alla filsystem"
+
+#: fish/cmds.c:1169
+msgid "unmount a locally mounted filesystem"
+msgstr "avmontera ett lokalt monterat filsystem"
+
+#: fish/cmds.c:1176
+msgid "unset an environment variable"
+msgstr "ta bort en miljövariabel"
+
+#: fish/cmds.c:1177
+msgid "upload a file from the local machine"
+msgstr "ladda upp en fil från den lokala datorn"
+
+#: fish/cmds.c:1178
+msgid "upload a file from the local machine with offset"
+msgstr "ladda upp en fil från den lokala datorn med angiven position"
+
+#: fish/cmds.c:1179
+msgid "cancel the current upload or download operation"
+msgstr "avbryt den aktuella uppladdningen eller hämtningen"
+
+#: fish/cmds.c:1180
+msgid "set timestamp of a file with nanosecond precision"
+msgstr "ange en fils tidsstämpel med nanosekunders precision"
+
+#: fish/cmds.c:1181
+msgid "appliance kernel version"
+msgstr "apparatens kärnversion"
+
+#: fish/cmds.c:1185
+msgid "get the library version number"
+msgstr "hämta bibliotekets versionsnummer"
+
+#: fish/cmds.c:1186
+msgid "get the filesystem label"
+msgstr "hämta filsystemets etikett"
+
+#: fish/cmds.c:1187
+msgid "get minimum filesystem size"
+msgstr "hämta minsta filsystemstorlek"
+
+#: fish/cmds.c:1188
+msgid "get the Linux VFS type corresponding to a mounted device"
+msgstr "hämta Linux-VFS-typen som motsvarar en monterad enhet"
+
+#: fish/cmds.c:1189
+msgid "get the filesystem UUID"
+msgstr "hämta filsystemets UUID"
+
+#: fish/cmds.c:1190
+msgid "activate or deactivate some volume groups"
+msgstr "aktivera eller inaktivera vissa volymgrupper"
+
+#: fish/cmds.c:1191
+msgid "activate or deactivate all volume groups"
+msgstr "aktivera eller inaktivera alla volymgrupper"
+
+#: fish/cmds.c:1192
+msgid "generate a new random UUID for a volume group"
+msgstr "generera ett nytt slumpmässigt UUID för en volymgrupp"
+
+#: fish/cmds.c:1193
+msgid "generate new random UUIDs for all volume groups"
+msgstr "generera nya slumpmässiga UUID:n för alla volymgrupper"
+
+#: fish/cmds.c:1194
+msgid "create an LVM volume group"
+msgstr "skapa en LVM-volymgrupp"
+
+#: fish/cmds.c:1195
+msgid "get the LV UUIDs of all LVs in the volume group"
+msgstr "hämta LV-UUID:n för alla LV:er i volymgruppen"
+
+#: fish/cmds.c:1196
+msgid "get volume group metadata"
+msgstr "hämta volymgruppens metadata"
+
+#: fish/cmds.c:1197
+msgid "get the PV UUIDs containing the volume group"
+msgstr "hämta PV-UUID:na som innehåller volymgruppen"
+
+#: fish/cmds.c:1198
+msgid "remove an LVM volume group"
+msgstr "ta bort en LVM-volymgrupp"
+
+#: fish/cmds.c:1199
+msgid "rename an LVM volume group"
+msgstr "byt namn på en LVM-volymgrupp"
+
+#: fish/cmds.c:1200 fish/cmds.c:1201
+msgid "list the LVM volume groups (VGs)"
+msgstr "lista LVM-volymgrupperna (VG:er)"
+
+#: fish/cmds.c:1202
+msgid "rescan for LVM physical volumes, volume groups and logical volumes"
+msgstr ""
+"genomsök på nytt efter fysiska LVM-volymer, volymgrupper och logiska volymer"
+
+#: fish/cmds.c:1203
+msgid "get the UUID of a volume group"
+msgstr "hämta UUID för en volymgrupp"
+
+#: fish/cmds.c:1207
+msgid "count characters in a file"
+msgstr "räkna tecken i en fil"
+
+#: fish/cmds.c:1208
+msgid "count lines in a file"
+msgstr "räkna rader i en fil"
+
+#: fish/cmds.c:1209
+msgid "count words in a file"
+msgstr "räkna ord i en fil"
+
+#: fish/cmds.c:1210
+msgid "wipe a filesystem signature from a device"
+msgstr "radera en filsystemssignatur från en enhet"
+
+#: fish/cmds.c:1211
+msgid "create a new file"
+msgstr "skapa en ny fil"
+
+#: fish/cmds.c:1212
+msgid "append content to end of file"
+msgstr "lägg till innehåll i slutet av en fil"
+
+#: fish/cmds.c:1213
+msgid "create a file"
+msgstr "skapa en fil"
+
+#: fish/cmds.c:1214
+msgid "change parameters of an XFS filesystem"
+msgstr "ändra parametrar för ett XFS-filsystem"
+
+#: fish/cmds.c:1215
+msgid "expand an existing XFS filesystem"
+msgstr "utöka ett befintligt XFS-filsystem"
+
+#: fish/cmds.c:1216 fish/cmds.c:1217
+msgid "get information about the XFS filesystem"
+msgstr "hämta information om XFS-filsystemet"
+
+#: fish/cmds.c:1218
+msgid "repair an XFS filesystem"
+msgstr "reparera ett XFS-filsystem"
+
+#: fish/cmds.c:1219
+msgid "destroy previously loaded yara rules"
+msgstr "ta bort tidigare inlästa yara-regler"
+
+#: fish/cmds.c:1220
+msgid "load yara rules within libguestfs"
+msgstr "läs in yara-regler i libguestfs"
+
+#: fish/cmds.c:1221
+msgid "scan a file with the loaded yara rules"
+msgstr "genomsök en fil med de inlästa yara-reglerna"
+
+#: fish/cmds.c:1224
+msgid "write zeroes to the device"
+msgstr "skriv nollor till enheten"
+
+#: fish/cmds.c:1225
+msgid "write zeroes to an entire device"
+msgstr "skriv nollor till en hel enhet"
+
+#: fish/cmds.c:1226
+msgid "zero free space in a filesystem"
+msgstr "nollställ ledigt utrymme i ett filsystem"
+
+#: fish/cmds.c:1227
+msgid "zero unused inodes and disk blocks on ext2/3 filesystem"
+msgstr "nollställ oanvända inoder och diskblock i ett ext2/3-filsystem"
+
+#: fish/cmds.c:1230
+msgid "determine file type inside a compressed file"
+msgstr "fastställ filtypen inuti en komprimerad fil"
+
+#: fish/cmds.c:1233
+msgid "Use -h <cmd> / help <cmd> to show detailed help for a command."
+msgstr ""
+"Använd -h <cmd> / help <cmd> för att visa detaljerad hjälp för ett kommando."
+
+#: fish/copy.c:42
+#, c-format
+msgid ""
+"use 'copy-in <local> [<local>...] <remotedir>' to copy files into the image\n"
+msgstr ""
+"använd 'copy-in <local> [<local>...] <remotedir>' för att kopiera filer till "
+"avbildningen\n"
+
+#: fish/copy.c:70
+#, c-format
+msgid ""
+"use 'copy-out <remote> [<remote>...] <localdir>' to copy files out of the "
+"image\n"
+msgstr ""
+"använd 'copy-out <remote> [<remote>...] <localdir>' för att kopiera filer "
+"från avbildningen\n"
+
+#: fish/display.c:48
+#, c-format
+msgid "display filename\n"
+msgstr "visa filnamn\n"
+
+#: fish/edit.c:43
+#, c-format
+msgid "use '%s filename' to edit a file\n"
+msgstr "använd '%s filnamn' för att redigera en fil\n"
+
+#: fish/event-names.c:69
+#, c-format
+msgid "unknown event name: %s\n"
+msgstr "okänt händelsenamn: %s\n"
+
+#: fish/events.c:179
+#, c-format
+msgid "use 'event <name> <eventset> <script>' to register an event handler\n"
+msgstr ""
+"använd 'event <name> <eventset> <script>' för att registrera en "
+"händelsehanterare\n"
+
+#: fish/events.c:238
+#, c-format
+msgid "use 'delete-event <name>' to delete an event handler\n"
+msgstr "använd 'delete-event <name>' för att ta bort en händelsehanterare\n"
+
+#: fish/events.c:247
+#, c-format
+msgid "delete-event: %s: no such event handler\n"
+msgstr "delete-event: %s: det finns ingen sådan händelsehanterare\n"
+
+#: fish/events.c:297
+#, c-format
+msgid "use ‘list-events’ to list event handlers\n"
+msgstr "använd ”list-events” för att lista händelsehanterare\n"
+
+#: fish/fish.c:114 fuse/guestmount.c:103 fuse/guestunmount.c:58
+#: rescue/rescue.c:80
+#, c-format
+msgid "Try ‘%s --help’ for more information.\n"
+msgstr "Kör ”%s --help” för mer information.\n"
+
+#: fish/fish.c:117
+#, c-format
+msgid ""
+"%s: guest filesystem shell\n"
+"%s lets you edit virtual machine filesystems\n"
+"Copyright (C) 2009-2025 Red Hat Inc.\n"
+"Usage:\n"
+"  %s [--options] cmd [: cmd : cmd ...]\n"
+"Options:\n"
+"  -h|--cmd-help        List available commands\n"
+"  -h|--cmd-help cmd    Display detailed help on ‘cmd’\n"
+"  -a|--add image       Add image\n"
+"  --blocksize[=512|4096]\n"
+"                       Set sector size of the disk for -a option\n"
+"  -c|--connect uri     Specify libvirt URI for -d option\n"
+"  --csh                Make --listen csh-compatible\n"
+"  -d|--domain guest    Add disks from libvirt guest\n"
+"  --echo-keys          Don’t turn off echo for passphrases\n"
+"  -f|--file file       Read commands from file\n"
+"  --format[=raw|..]    Force disk format for -a option\n"
+"  --help               Display brief help\n"
+"  -i|--inspector       Automatically mount filesystems\n"
+"  --key selector       Specify a LUKS key\n"
+"  --keys-from-stdin    Read passphrases from stdin\n"
+"  --listen             Listen for remote commands\n"
+"  -m|--mount dev[:mnt[:opts[:fstype]]]\n"
+"                       Mount dev on mnt (if omitted, /)\n"
+"  --network            Enable network\n"
+"  -N|--new [filename=]type\n"
+"                       Create prepared disk (test<N>.img or filename)\n"
+"  -n|--no-sync         Don’t autosync\n"
+"  --no-dest-paths      Don’t tab-complete paths from guest fs\n"
+"  --pipe-error         Pipe commands can detect write errors\n"
+"  --progress-bars      Enable progress bars even when not interactive\n"
+"  --no-progress-bars   Disable progress bars\n"
+"  --remote[=pid]       Send commands to remote %s\n"
+"  -r|--ro              Mount read-only\n"
+"  --selinux            For backwards compat only, does nothing\n"
+"  -v|--verbose         Verbose messages\n"
+"  -V|--version         Display version and exit\n"
+"  -w|--rw              Mount read-write\n"
+"  -x                   Echo each command before executing it\n"
+"\n"
+"To examine a disk image, ISO, hard disk, filesystem etc:\n"
+"  %s [--ro|--rw] -i -a /path/to/disk.img\n"
+"or\n"
+"  %s [--ro|--rw] -i -d name-of-libvirt-domain\n"
+"\n"
+"‘--ro’ is recommended to avoid any writes to the disk image.\n"
+"\n"
+"If ‘-i’ option fails run again without ‘-i’ and use ‘run’ +\n"
+"‘list-filesystems’ + ‘mount’ cmds.\n"
+"\n"
+"For more information, see the manpage %s(1).\n"
+msgstr ""
+"%s: gästens filsystemsskal\n"
+"%s låter dig redigera virtuella maskiners filsystem\n"
+"Copyright (C) 2009–2025 Red Hat Inc.\n"
+"Användning:\n"
+"  %s [--options] cmd [: cmd : cmd ...]\n"
+"Alternativ:\n"
+"  -h|--cmd-help        Lista tillgängliga kommandon\n"
+"  -h|--cmd-help cmd    Visa detaljerad hjälp för ”cmd”\n"
+"  -a|--add image       Lägg till avbildning\n"
+"  --blocksize[=512|4096]\n"
+"                       Ange diskens sektorstorlek för alternativet -a\n"
+"  -c|--connect uri     Ange libvirt-URI för alternativet -d\n"
+"  --csh                Gör --listen kompatibelt med csh\n"
+"  -d|--domain guest    Lägg till diskar från libvirt-gäst\n"
+"  --echo-keys          Stäng inte av ekot för lösenfraser\n"
+"  -f|--file file       Läs kommandon från fil\n"
+"  --format[=raw|..]    Tvinga diskformat för alternativet -a\n"
+"  --help               Visa kort hjälp\n"
+"  -i|--inspector       Montera filsystem automatiskt\n"
+"  --key selector       Ange en LUKS-nyckel\n"
+"  --keys-from-stdin    Läs lösenfraser från standard in\n"
+"  --listen             Lyssna efter fjärrkommandon\n"
+"  -m|--mount dev[:mnt[:opts[:fstype]]]\n"
+"                       Montera dev på mnt (standard är /)\n"
+"  --network            Aktivera nätverk\n"
+"  -N|--new [filename=]type\n"
+"                       Skapa förberedd disk (test<N>.img eller filnamn)\n"
+"  -n|--no-sync         Inaktivera autosynkronisering\n"
+"  --no-dest-paths      Komplettera inte sökvägar från gästens filsystem\n"
+"  --pipe-error         Rörledningskommandon kan upptäcka skrivfel\n"
+"  --progress-bars      Visa förloppsindikatorer även utan interaktiv "
+"terminal\n"
+"  --no-progress-bars   Inaktivera förloppsindikatorer\n"
+"  --remote[=pid]       Skicka kommandon till fjärr-%s\n"
+"  -r|--ro              Montera skrivskyddat\n"
+"  --selinux            Endast för bakåtkompatibilitet, gör ingenting\n"
+"  -v|--verbose         Utförliga meddelanden\n"
+"  -V|--version         Visa version och avsluta\n"
+"  -w|--rw              Montera skrivbart\n"
+"  -x                   Ekoa varje kommando före körning\n"
+"\n"
+"Undersök en diskavbildning, ISO, hårddisk, filsystem osv.:\n"
+"  %s [--ro|--rw] -i -a /path/to/disk.img\n"
+"eller\n"
+"  %s [--ro|--rw] -i -d name-of-libvirt-domain\n"
+"\n"
+"”--ro” rekommenderas för att undvika skrivningar till diskavbildningen.\n"
+"\n"
+"Om alternativet ”-i” misslyckas, kör igen utan ”-i” och använd\n"
+"kommandona ”run” + ”list-filesystems” + ”mount”.\n"
+"\n"
+"Mer information finns i manualsidan %s(1).\n"
+
+#: fish/fish.c:264
+#, c-format
+msgid "--listen=PID: PID was not a number: %s"
+msgstr "--listen=PID: PID var inte ett tal: %s"
+
+#: fish/fish.c:269
+#, c-format
+msgid "remote: $GUESTFISH_PID must be set to the PID of the remote process"
+msgstr "remote: $GUESTFISH_PID måste vara inställd på PID för fjärrprocessen"
+
+#: fish/fish.c:290 fuse/guestmount.c:246 lib/libvirt-domain.c:94
+#: lib/libvirt-domain.c:137 lib/libvirt-domain.c:235
+#, c-format
+msgid "libguestfs live support was removed in libguestfs 1.48"
+msgstr "stöd för live-funktioner togs bort i libguestfs 1.48"
+
+#: fish/fish.c:302 fuse/guestmount.c:259 fuse/guestunmount.c:131
+#: rescue/rescue.c:225 test-tool/test-tool.c:123
+#, c-format
+msgid "unknown long option: %s (%d)"
+msgstr "okänt långt alternativ: %s (%d)"
+
+#: fish/fish.c:319
+#, c-format
+msgid "%s: warning: -D option is deprecated, use --no-dest-paths instead\n"
+msgstr ""
+"%s: varning: alternativet -D är föråldrat; använd --no-dest-paths i stället\n"
+
+#: fish/fish.c:326
+#, c-format
+msgid "only one -f parameter can be given"
+msgstr "endast en -f-parameter får anges"
+
+#: fish/fish.c:509
+#, c-format
+msgid "cannot use --listen and --remote options at the same time"
+msgstr "alternativen --listen och --remote kan inte användas samtidigt"
+
+#: fish/fish.c:514
+#, c-format
+msgid "extra parameters on the command line with --listen flag"
+msgstr "extra parametrar på kommandoraden med flaggan --listen"
+
+#: fish/fish.c:517
+#, c-format
+msgid "cannot use --listen and --file options at the same time"
+msgstr "alternativen --listen och --file kan inte användas samtidigt"
+
+#: fish/fish.c:694
+#, c-format
+msgid ""
+"\n"
+"Welcome to guestfish, the guest filesystem shell for\n"
+"editing virtual machine filesystems and disk images.\n"
+"\n"
+"Type: ‘help’ for help on commands\n"
+"      ‘man’ to read the manual\n"
+"      ‘quit’ to quit the shell\n"
+"\n"
+msgstr ""
+"\n"
+"Välkommen till guestfish, gästens filsystemsskal för\n"
+"redigering av virtuella maskiners filsystem och diskavbildningar.\n"
+"\n"
+"Skriv: ”help” för hjälp om kommandon\n"
+"       ”man” för att läsa manualen\n"
+"       ”quit” för att avsluta skalet\n"
+"\n"
+
+#: fish/fish.c:868 fish/fish.c:884
+#, c-format
+msgid "%s: command arguments not separated by whitespace\n"
+msgstr "%s: kommandoargumenten skiljs inte åt med blanksteg\n"
+
+#: fish/fish.c:878
+#, c-format
+msgid "%s: unterminated single quote\n"
+msgstr "%s: oavslutat enkelt citattecken\n"
+
+#: fish/fish.c:908
+#, c-format
+msgid "%s: internal error parsing string at ‘%s’\n"
+msgstr "%s: internt fel vid tolkning av strängen vid ”%s”\n"
+
+#: fish/fish.c:925
+#, c-format
+msgid "%s: too many arguments\n"
+msgstr "%s: för många argument\n"
+
+#: fish/fish.c:1001
+#, c-format
+msgid "%s: invalid escape sequence in string (starting at offset %d)\n"
+msgstr "%s: ogiltig escape-sekvens i strängen (börjar vid position %d)\n"
+
+#: fish/fish.c:1010
+#, c-format
+msgid "%s: unterminated double quote\n"
+msgstr "%s: oavslutat dubbelt citattecken\n"
+
+#: fish/fish.c:1075
+#, c-format
+msgid "empty command on command line"
+msgstr "tomt kommando på kommandoraden"
+
+#: fish/fish.c:1229
+msgid "display a list of commands or help on a command"
+msgstr "visa en lista över kommandon eller hjälp om ett kommando"
+
+#: fish/fish.c:1231
+msgid "quit guestfish"
+msgstr "avsluta guestfish"
+
+#: fish/fish.c:1242
+#, c-format
+msgid ""
+"help - display a list of commands or help on a command\n"
+"     help --list\n"
+"     help cmd\n"
+"     help\n"
+msgstr ""
+"help – visa en lista över kommandon eller hjälp om ett kommando\n"
+"     help --list\n"
+"     help cmd\n"
+"     help\n"
+
+#: fish/fish.c:1251
+#, c-format
+msgid ""
+"quit - quit guestfish\n"
+"     quit\n"
+msgstr ""
+"quit – avsluta guestfish\n"
+"     quit\n"
+
+#: fish/fish.c:1256
+#, c-format
+msgid "%s: command not known: "
+msgstr "%s: okänt kommando: "
+
+#: fish/fish.c:1258
+#, c-format
+msgid "use 'help --list' to list all commands\n"
+msgstr "använd 'help --list' för att lista alla kommandon\n"
+
+#: fish/fish.c:1260
+#, c-format
+msgid "use -h to list all commands\n"
+msgstr "använd -h för att lista alla kommandon\n"
+
+#: fish/fish.c:1280
+#, c-format
+msgid ""
+"Did you mean to open a disk image?  guestfish -a disk.img\n"
+"For a list of commands:             guestfish -h\n"
+"For complete documentation:         man guestfish\n"
+msgstr ""
+"Menade du att öppna en diskavbildning?  guestfish -a disk.img\n"
+"En lista över kommandon:             guestfish -h\n"
+"Fullständig dokumentation:           man guestfish\n"
+
+#: fish/fish.c:1291
+#, c-format
+msgid "%s:%d: libguestfs: error: %s\n"
+msgstr "%s:%d: libguestfs: fel: %s\n"
+
+#: fish/fish.c:1418
+#, c-format
+msgid "Runaway quote in string \"%s\"\n"
+msgstr "Oavslutat citattecken i strängen ”%s”\n"
+
+#: fish/fish.c:1750
+#, c-format
+msgid ""
+"%s: to use Windows drive letters, you must inspect the guest (\"-i\" option "
+"or run \"inspect-os\" command)\n"
+msgstr ""
+"%s: för att använda Windows-enhetsbokstäver måste du inspektera gästen "
+"(alternativet ”-i” eller kommandot ”inspect-os”)\n"
+
+#: fish/fish.c:1756
+#, c-format
+msgid "%s: to use Windows drive letters, this must be a Windows guest\n"
+msgstr ""
+"%s: för att använda Windows-enhetsbokstäver måste detta vara en Windows-"
+"gäst\n"
+
+#: fish/fish.c:1770
+#, c-format
+msgid ""
+"%s: drive '%c:' not found.  To list available drives do:\n"
+"  inspect-get-drive-mappings %s\n"
+msgstr ""
+"%s: enheten '%c:' hittades inte. Lista tillgängliga enheter med:\n"
+"  inspect-get-drive-mappings %s\n"
+
+#: fish/fish.c:1789
+#, c-format
+msgid ""
+"%s: to access '%c:', mount %s first.  One way to do this is:\n"
+"  umount-all\n"
+"  mount %s /\n"
+msgstr ""
+"%s: för att komma åt '%c:' måste du först montera %s. Ett sätt är:\n"
+"  umount-all\n"
+"  mount %s /\n"
+
+#: fish/glob.c:74
+#, c-format
+msgid "use 'glob command [args...]'\n"
+msgstr "använd 'glob command [args...]'\n"
+
+#: fish/glob.c:142
+#, c-format
+msgid "glob: guestfs_glob_expand call failed: %s\n"
+msgstr "glob: anropet guestfs_glob_expand misslyckades: %s\n"
+
+#: fish/help.c:47
+#, c-format
+msgid ""
+"Add disk images to examine using the ‘-a’ or ‘-d’ options, or the ‘add’\n"
+"command.\n"
+"Or create a new disk image using ‘-N’, or the ‘alloc’ or ‘sparse’ commands.\n"
+"Once you have done this, use the ‘run’ command.\n"
+msgstr ""
+"Lägg till diskavbildningar att undersöka med alternativen ”-a” eller ”-d”, "
+"eller kommandot ”add”\n"
+"kommandot.\n"
+"Skapa annars en ny diskavbildning med ”-N” eller kommandona ”alloc” eller ”"
+"sparse”.\n"
+"När du gjort det använder du kommandot ”run”.\n"
+
+#: fish/help.c:54
+#, c-format
+msgid ""
+"Find out what filesystems are available using ‘list-filesystems’ and then\n"
+"mount them to examine or modify the contents using ‘mount-ro’ or\n"
+"‘mount’.\n"
+msgstr ""
+"Ta reda på vilka filsystem som är tillgängliga med ”list-filesystems” och\n"
+"montera dem sedan för att undersöka eller ändra innehållet med ”mount-ro” "
+"eller\n"
+"”mount”.\n"
+
+#: fish/help.c:62
+#, c-format
+msgid ""
+"For more information about a command, use ‘help cmd’.\n"
+"\n"
+"To read the manual, type ‘man’.\n"
+msgstr ""
+"Använd ”help cmd” för mer information om ett kommando.\n"
+"\n"
+"Skriv ”man” för att läsa manualen.\n"
+
+#: fish/help.c:81
+#, c-format
+msgid "use 'help', 'help <cmd>' or 'help -l|--list' to list all commands\n"
+msgstr ""
+"använd 'help', 'help <cmd>' eller 'help -l|--list' för att lista alla "
+"kommandon\n"
+
+#: fish/hexedit.c:46
+#, c-format
+msgid "hexedit (device|filename) [max | start max]\n"
+msgstr "hexedit (enhet|filnamn) [max | start max]\n"
+
+#: fish/hexedit.c:57
+#, c-format
+msgid "hexedit: %s is a zero length file or device\n"
+msgstr "hexedit: %s är en fil eller enhet med storleken noll\n"
+
+#: fish/hexedit.c:68
+#, c-format
+msgid ""
+"hexedit: %s is larger than %s. You must supply a limit using\n"
+"  'hexedit %s <max>' (eg. 'hexedit %s 1M') or a range using\n"
+"  'hexedit %s <start> <max>'.\n"
+msgstr ""
+"hexedit: %s är större än %s. Du måste ange en gräns med\n"
+"  'hexedit %s <max>' (t.ex. 'hexedit %s 1M') eller ett intervall med\n"
+"  'hexedit %s <start> <max>'.\n"
+
+#: fish/hexedit.c:97
+#, c-format
+msgid "hexedit: invalid range\n"
+msgstr "hexedit: ogiltigt intervall\n"
+
+#: fish/lcd.c:36
+#, c-format
+msgid "use 'lcd directory' to change local directory\n"
+msgstr "använd 'lcd directory' för att ändra lokal katalog\n"
+
+#: fish/man.c:37
+#, c-format
+msgid "use ‘man’ without parameters to open the manual\n"
+msgstr "använd ”man” utan parametrar för att öppna manualen\n"
+
+#: fish/more.c:46
+#, c-format
+msgid "use '%s filename' to page a file\n"
+msgstr "använd '%s filnamn' för att visa en fil sida för sida\n"
+
+#: fish/not.c:41
+#, c-format
+msgid "use 'not command [args...]'\n"
+msgstr "använd 'not command [args...]'\n"
+
+#: fish/prep-boot.c:37 fish/prep-boot.c:87 fish/prep-disk.c:35
+#: fish/prep-fs.c:37 fish/prep-lv.c:68 fish/prep-lv.c:109 fish/prep-part.c:35
+msgid "failed to allocate disk"
+msgstr "det gick inte att allokera disken"
+
+#: fish/prep-boot.c:45 fish/prep-boot.c:95
+msgid "could not parse boot size"
+msgstr "kunde inte tolka startstorleken"
+
+#: fish/prep-boot.c:49 fish/prep-boot.c:99
+#, c-format
+msgid "failed to get sector size of disk: %s"
+msgstr "det gick inte att hämta diskens sektorstorlek: %s"
+
+#: fish/prep-boot.c:53 fish/prep-boot.c:103 fish/prep-fs.c:44 fish/prep-lv.c:75
+#: fish/prep-lv.c:116 fish/prep-part.c:42
+#, c-format
+msgid "failed to partition disk: %s"
+msgstr "det gick inte att partitionera disken: %s"
+
+#: fish/prep-boot.c:58 fish/prep-boot.c:108
+#, c-format
+msgid "failed to add boot partition: %s"
+msgstr "det gick inte att lägga till startpartitionen: %s"
+
+#: fish/prep-boot.c:62 fish/prep-boot.c:112
+#, c-format
+msgid "failed to add root partition: %s"
+msgstr "det gick inte att lägga till rotpartitionen: %s"
+
+#: fish/prep-boot.c:69 fish/prep-boot.c:124
+#, c-format
+msgid "failed to create boot filesystem: %s"
+msgstr "det gick inte att skapa startfilsystemet: %s"
+
+#: fish/prep-boot.c:76 fish/prep-boot.c:145
+#, c-format
+msgid "failed to create root filesystem: %s"
+msgstr "det gick inte att skapa rotfilsystemet: %s"
+
+#: fish/prep-boot.c:84 fish/prep-boot.c:118 fish/prep-lv.c:65 fish/prep-lv.c:81
+#: fish/prep-lv.c:106 fish/prep-lv.c:122
+msgid "incorrect format for LV name, use '/dev/VG/LV'"
+msgstr "felaktigt format på LV-namnet; använd '/dev/VG/LV'"
+
+#: fish/prep-boot.c:131 fish/prep-lv.c:88 fish/prep-lv.c:129
+#, c-format
+msgid "failed to create PV: %s: %s"
+msgstr "det gick inte att skapa PV: %s: %s"
+
+#: fish/prep-boot.c:136 fish/prep-lv.c:93 fish/prep-lv.c:134
+#, c-format
+msgid "failed to create VG: %s: %s"
+msgstr "det gick inte att skapa VG: %s: %s"
+
+#: fish/prep-boot.c:141 fish/prep-lv.c:98 fish/prep-lv.c:139
+#, c-format
+msgid "failed to create LV: /dev/%s/%s: %s"
+msgstr "det gick inte att skapa LV: /dev/%s/%s: %s"
+
+#: fish/prep-fs.c:52 fish/prep-lv.c:144
+#, c-format
+msgid "failed to create filesystem (%s): %s"
+msgstr "det gick inte att skapa filsystemet (%s): %s"
+
+#: fish/prep.c:45
+#, c-format
+msgid ""
+"List of available prepared disk images:\n"
+"\n"
+msgstr ""
+"Lista över tillgängliga förberedda diskavbildningar:\n"
+"\n"
+
+#: fish/prep.c:48
+#, c-format
+msgid ""
+"guestfish -N %-8s - %s\n"
+"\n"
+"%s\n"
+msgstr ""
+"guestfish -N %-8s – %s\n"
+"\n"
+"%s\n"
+
+#: fish/prep.c:56
+#, c-format
+msgid "  Optional parameters:\n"
+msgstr "  Valfria parametrar:\n"
+
+#: fish/prep.c:63
+#, c-format
+msgid "<%s> %s (default: %s)\n"
+msgstr "<%s> %s (standard: %s)\n"
+
+#: fish/prep.c:73
+#, c-format
+msgid ""
+"Prepared disk images are written to file \"test1.img\" in the local\n"
+"directory.  (\"test2.img\" etc if -N option is given multiple times).\n"
+"You can override the name by providing a filename before the type, eg:\n"
+"\n"
+"  guestfish -N blank.img=fs\n"
+"\n"
+"For more information see the guestfish(1) manual.\n"
+msgstr ""
+"Förberedda diskavbildningar skrivs till filen ”test1.img” i den lokala\n"
+"katalogen (”test2.img” osv. om alternativet -N anges flera gånger).\n"
+"Du kan ändra namnet genom att ange ett filnamn före typen, till exempel:\n"
+"\n"
+"  guestfish -N blank.img=fs\n"
+"\n"
+"Mer information finns i manualsidan guestfish(1).\n"
+
+#: fish/prep.c:109
+#, c-format
+msgid ""
+"-N parameter ‘%s’: no such prepared disk image known.\n"
+"Use 'guestfish -N help' to list possible values for the -N parameter."
+msgstr ""
+"-N-parametern ”%s”: ingen sådan förberedd diskavbildning är känd.\n"
+"Använd 'guestfish -N help' för att lista möjliga värden för parametern -N."
+
+#: fish/prep.c:162
+#, c-format
+msgid "guestfish: error creating prepared disk image ‘%s’ on ‘%s’: "
+msgstr ""
+"guestfish: fel när förberedd diskavbildning ”%s” skulle skapas på ”%s”: "
+
+#: fish/rc.c:71
+#, c-format
+msgid "‘%s’ is not a directory or has insecure owner or permissions"
+msgstr "”%s” är inte en katalog eller har osäker ägare eller behörighet"
+
+#: fish/rc.c:288
+#, c-format
+msgid "guestfish: protocol error: could not read ‘hello’ message\n"
+msgstr "guestfish: protokollfel: kunde inte läsa meddelandet ”hello”\n"
+
+#: fish/rc.c:293
+#, c-format
+msgid ""
+"guestfish: protocol error: version mismatch, server version ‘%s’ does not "
+"match client version ‘%s’.  The two versions must match exactly.\n"
+msgstr ""
+"guestfish: protokollfel: versionsskillnad; serverversionen ”%s” motsvarar "
+"inte klientversionen ”%s”. Versionerna måste vara exakt lika.\n"
+
+#: fish/rc.c:378 fish/rc.c:392
+#, c-format
+msgid "guestfish: remote: looks like the server is not running\n"
+msgstr "guestfish: fjärranslutning: det verkar som att servern inte körs\n"
+
+#: fish/rc.c:409 fish/rc.c:423
+#, c-format
+msgid "guestfish: protocol error: could not send initial greeting to server\n"
+msgstr ""
+"guestfish: protokollfel: kunde inte skicka den inledande hälsningen till "
+"servern\n"
+
+#: fish/rc.c:434
+#, c-format
+msgid "guestfish: protocol error: could not decode reply from server\n"
+msgstr "guestfish: protokollfel: kunde inte avkoda svaret från servern\n"
+
+#: fish/reopen.c:43
+#, c-format
+msgid "‘reopen’ command takes no parameters\n"
+msgstr "kommandot ”reopen” tar inga parametrar\n"
+
+#: fish/reopen.c:56
+#, c-format
+msgid "reopen: guestfs_create: failed to create handle\n"
+msgstr "reopen: guestfs_create: det gick inte att skapa handtaget\n"
+
+#: fish/run-0.c:143 fish/run-0.c:161 fish/run-0.c:174 fish/run-0.c:202
+#: fish/run-0.c:350 fish/run-0.c:803 fish/run-0.c:816 fish/run-0.c:829
+#: fish/run-0.c:2092 fish/run-0.c:2165 fish/run-0.c:2536 fish/run-0.c:2627
+#: fish/run-0.c:2736 fish/run-0.c:2805 fish/run-1.c:301 fish/run-1.c:528
+#: fish/run-1.c:541 fish/run-1.c:554 fish/run-1.c:567 fish/run-1.c:679
+#: fish/run-1.c:692 fish/run-1.c:1162 fish/run-1.c:1175 fish/run-1.c:1188
+#: fish/run-1.c:1201 fish/run-1.c:1478 fish/run-1.c:1491 fish/run-1.c:2344
+#: fish/run-1.c:2388 fish/run-1.c:2401 fish/run-1.c:2414 fish/run-1.c:2427
+#: fish/run-1.c:2440 fish/run-1.c:2694 fish/run-1.c:2742 fish/run-1.c:2816
+#: fish/run-1.c:3000 fish/run-1.c:3013 fish/run-1.c:3062 fish/run-1.c:3143
+#: fish/run-1.c:3156 fish/run-1.c:3169 fish/run-1.c:3182 fish/run-1.c:3195
+#: fish/run-2.c:138 fish/run-2.c:202 fish/run-2.c:561 fish/run-2.c:801
+#: fish/run-2.c:814 fish/run-2.c:1117 fish/run-2.c:1369 fish/run-2.c:1450
+#: fish/run-2.c:1683 fish/run-2.c:1994 fish/run-2.c:2317 fish/run-2.c:2330
+#: fish/run-2.c:2492 fish/run-3.c:417 fish/run-3.c:987 fish/run-3.c:1353
+#: fish/run-3.c:1366 fish/run-3.c:1379 fish/run-3.c:1392 fish/run-3.c:1635
+#: fish/run-3.c:1694 fish/run-3.c:2464 fish/run-3.c:2477 fish/run-3.c:2490
+#: fish/run-3.c:2503 fish/run-3.c:2516 fish/run-3.c:2529 fish/run-3.c:2542
+#: fish/run-3.c:2555 fish/run-3.c:2568 fish/run-3.c:2581 fish/run-3.c:2594
+#: fish/run-3.c:2607 fish/run-3.c:2620 fish/run-3.c:2633 fish/run-3.c:2646
+#: fish/run-3.c:2659 fish/run-3.c:2672 fish/run-3.c:2948 fish/run-3.c:2989
+#: fish/run-3.c:3257 fish/run-3.c:3270 fish/run-3.c:3387 fish/run-3.c:3573
+#: fish/run-3.c:3586 fish/run-3.c:3599 fish/run-3.c:3612 fish/run-3.c:3695
+#: fish/run-4.c:181 fish/run-4.c:491 fish/run-4.c:1662 fish/run-4.c:2111
+#: fish/run-4.c:2194 fish/run-5.c:394 fish/run-5.c:469 fish/run-5.c:607
+#: fish/run-5.c:620 fish/run-5.c:732 fish/run-5.c:745 fish/run-5.c:1283
+#: fish/run-5.c:1361 fish/run-5.c:2334 fish/run-5.c:2426 fish/run-5.c:3003
+#: fish/run-5.c:3016 fish/run-5.c:3029 fish/run-5.c:3204 fish/run-5.c:3217
+#: fish/run-5.c:3230 fish/run-5.c:3243 fish/run-6.c:259 fish/run-6.c:367
+#: fish/run-6.c:1777 fish/run-6.c:1923 fish/run-6.c:1936 fish/run-6.c:2219
+#: fish/run-6.c:2238 fish/run-6.c:2251 fish/run-6.c:2264
+#, c-format
+msgid "%s: '%s': invalid boolean value, use 'true' or 'false'\n"
+msgstr "%s: '%s': ogiltigt booleskt värde; använd 'true' eller 'false'\n"
+
+#: fish/run-0.c:212 fish/run-0.c:360 fish/run-0.c:547 fish/run-0.c:620
+#: fish/run-0.c:839 fish/run-0.c:1853 fish/run-0.c:1973 fish/run-0.c:2102
+#: fish/run-0.c:2175 fish/run-0.c:2746 fish/run-1.c:311 fish/run-1.c:577
+#: fish/run-1.c:702 fish/run-1.c:1211 fish/run-1.c:1501 fish/run-1.c:2085
+#: fish/run-1.c:2450 fish/run-1.c:2704 fish/run-1.c:2881 fish/run-1.c:3023
+#: fish/run-1.c:3215 fish/run-2.c:235 fish/run-2.c:325 fish/run-2.c:824
+#: fish/run-2.c:1127 fish/run-2.c:1379 fish/run-2.c:1460 fish/run-2.c:1803
+#: fish/run-2.c:2340 fish/run-3.c:432 fish/run-3.c:494 fish/run-3.c:589
+#: fish/run-3.c:890 fish/run-3.c:997 fish/run-3.c:1402 fish/run-3.c:1645
+#: fish/run-3.c:1704 fish/run-3.c:2682 fish/run-3.c:2999 fish/run-3.c:3280
+#: fish/run-3.c:3622 fish/run-3.c:3858 fish/run-4.c:401 fish/run-4.c:506
+#: fish/run-4.c:887 fish/run-4.c:1672 fish/run-4.c:2121 fish/run-4.c:2210
+#: fish/run-5.c:404 fish/run-5.c:630 fish/run-5.c:755 fish/run-5.c:809
+#: fish/run-5.c:1293 fish/run-5.c:1371 fish/run-5.c:1902 fish/run-5.c:3130
+#: fish/run-5.c:3331 fish/run-6.c:387 fish/run-6.c:1372 fish/run-6.c:1443
+#: fish/run-6.c:1787 fish/run-6.c:1946 fish/run-6.c:2274
+#, c-format
+msgid "%s: unknown optional argument \"%s\"\n"
+msgstr "%s: okänt valfritt argument ”%s”\n"
+
+#: fish/run-0.c:218 fish/run-0.c:366 fish/run-0.c:553 fish/run-0.c:626
+#: fish/run-0.c:845 fish/run-0.c:1859 fish/run-0.c:1979 fish/run-0.c:2108
+#: fish/run-0.c:2181 fish/run-0.c:2752 fish/run-1.c:317 fish/run-1.c:583
+#: fish/run-1.c:708 fish/run-1.c:1217 fish/run-1.c:1507 fish/run-1.c:2091
+#: fish/run-1.c:2456 fish/run-1.c:2710 fish/run-1.c:2887 fish/run-1.c:3029
+#: fish/run-1.c:3221 fish/run-2.c:241 fish/run-2.c:331 fish/run-2.c:830
+#: fish/run-2.c:1133 fish/run-2.c:1385 fish/run-2.c:1466 fish/run-2.c:1809
+#: fish/run-2.c:2346 fish/run-3.c:438 fish/run-3.c:500 fish/run-3.c:595
+#: fish/run-3.c:896 fish/run-3.c:1003 fish/run-3.c:1408 fish/run-3.c:1651
+#: fish/run-3.c:1710 fish/run-3.c:2688 fish/run-3.c:3005 fish/run-3.c:3286
+#: fish/run-3.c:3628 fish/run-3.c:3864 fish/run-4.c:407 fish/run-4.c:512
+#: fish/run-4.c:893 fish/run-4.c:1678 fish/run-4.c:2127 fish/run-4.c:2216
+#: fish/run-5.c:410 fish/run-5.c:636 fish/run-5.c:761 fish/run-5.c:815
+#: fish/run-5.c:1299 fish/run-5.c:1377 fish/run-5.c:1908 fish/run-5.c:3136
+#: fish/run-5.c:3337 fish/run-6.c:393 fish/run-6.c:1378 fish/run-6.c:1449
+#: fish/run-6.c:1793 fish/run-6.c:1952 fish/run-6.c:2280
+#, c-format
+msgid "%s: optional argument \"%s\" given more than once\n"
+msgstr "%s: det valfria argumentet ”%s” angavs mer än en gång\n"
+
+#: fish/run-0.c:531 fish/run-0.c:604 fish/run-0.c:714 fish/run-0.c:967
+#: fish/run-0.c:1106 fish/run-0.c:1146 fish/run-0.c:1160 fish/run-0.c:1198
+#: fish/run-0.c:1234 fish/run-0.c:1742 fish/run-0.c:1759 fish/run-0.c:1781
+#: fish/run-0.c:1814 fish/run-0.c:1837 fish/run-0.c:2070 fish/run-0.c:2152
+#: fish/run-0.c:2331 fish/run-0.c:2570 fish/run-0.c:2666 fish/run-1.c:288
+#: fish/run-1.c:632 fish/run-1.c:649 fish/run-1.c:666 fish/run-1.c:816
+#: fish/run-1.c:926 fish/run-1.c:1010 fish/run-1.c:1255 fish/run-1.c:1309
+#: fish/run-1.c:1346 fish/run-1.c:1432 fish/run-1.c:1667 fish/run-1.c:1686
+#: fish/run-1.c:1955 fish/run-1.c:2007 fish/run-1.c:2024 fish/run-1.c:2047
+#: fish/run-1.c:2070 fish/run-1.c:2156 fish/run-1.c:2175 fish/run-1.c:2194
+#: fish/run-1.c:2495 fish/run-1.c:2514 fish/run-1.c:2598 fish/run-1.c:2617
+#: fish/run-2.c:219 fish/run-2.c:280 fish/run-2.c:309 fish/run-2.c:503
+#: fish/run-2.c:623 fish/run-2.c:642 fish/run-2.c:754 fish/run-2.c:771
+#: fish/run-2.c:788 fish/run-2.c:923 fish/run-2.c:1198 fish/run-2.c:1235
+#: fish/run-2.c:1594 fish/run-2.c:1645 fish/run-2.c:1742 fish/run-2.c:1874
+#: fish/run-2.c:1979 fish/run-2.c:2032 fish/run-2.c:2051 fish/run-2.c:2089
+#: fish/run-2.c:2201 fish/run-2.c:2407 fish/run-2.c:2672 fish/run-3.c:484
+#: fish/run-3.c:573 fish/run-3.c:785 fish/run-3.c:835 fish/run-3.c:874
+#: fish/run-3.c:957 fish/run-3.c:970 fish/run-3.c:1444 fish/run-3.c:1483
+#: fish/run-3.c:1526 fish/run-3.c:1810 fish/run-3.c:2108 fish/run-3.c:2183
+#: fish/run-3.c:2200 fish/run-3.c:2217 fish/run-3.c:2234 fish/run-3.c:2251
+#: fish/run-3.c:2268 fish/run-3.c:2285 fish/run-3.c:2302 fish/run-3.c:2319
+#: fish/run-3.c:2336 fish/run-3.c:2353 fish/run-3.c:2370 fish/run-3.c:2387
+#: fish/run-3.c:2410 fish/run-3.c:2726 fish/run-3.c:2772 fish/run-3.c:2815
+#: fish/run-3.c:2859 fish/run-3.c:2878 fish/run-3.c:2897 fish/run-3.c:2970
+#: fish/run-3.c:3041 fish/run-3.c:3077 fish/run-3.c:3119 fish/run-3.c:3712
+#: fish/run-3.c:3735 fish/run-3.c:3763 fish/run-3.c:3780 fish/run-3.c:3803
+#: fish/run-3.c:3831 fish/run-3.c:3848 fish/run-3.c:3933 fish/run-3.c:3946
+#: fish/run-3.c:3959 fish/run-3.c:3972 fish/run-3.c:4101 fish/run-4.c:139
+#: fish/run-4.c:303 fish/run-4.c:444 fish/run-4.c:605 fish/run-4.c:648
+#: fish/run-4.c:697 fish/run-4.c:710 fish/run-4.c:751 fish/run-4.c:843
+#: fish/run-4.c:860 fish/run-4.c:877 fish/run-4.c:971 fish/run-4.c:1105
+#: fish/run-4.c:1302 fish/run-4.c:1392 fish/run-4.c:1459 fish/run-4.c:1503
+#: fish/run-4.c:1548 fish/run-4.c:1567 fish/run-4.c:1586 fish/run-4.c:1717
+#: fish/run-4.c:1730 fish/run-4.c:1767 fish/run-4.c:1811 fish/run-4.c:1854
+#: fish/run-4.c:1898 fish/run-4.c:2375 fish/run-5.c:560 fish/run-5.c:577
+#: fish/run-5.c:594 fish/run-5.c:685 fish/run-5.c:702 fish/run-5.c:719
+#: fish/run-5.c:930 fish/run-5.c:1059 fish/run-5.c:1127 fish/run-5.c:1456
+#: fish/run-5.c:1620 fish/run-5.c:1668 fish/run-5.c:1712 fish/run-5.c:1830
+#: fish/run-5.c:1858 fish/run-5.c:1881 fish/run-5.c:1945 fish/run-5.c:2100
+#: fish/run-5.c:2143 fish/run-5.c:2187 fish/run-5.c:2231 fish/run-5.c:2368
+#: fish/run-5.c:2486 fish/run-5.c:2505 fish/run-5.c:2524 fish/run-5.c:2602
+#: fish/run-5.c:2621 fish/run-5.c:2640 fish/run-5.c:2659 fish/run-5.c:2824
+#: fish/run-5.c:3046 fish/run-5.c:3063 fish/run-5.c:3080 fish/run-5.c:3097
+#: fish/run-5.c:3114 fish/run-5.c:3260 fish/run-5.c:3277 fish/run-5.c:3294
+#: fish/run-5.c:3311 fish/run-6.c:192 fish/run-6.c:503 fish/run-6.c:548
+#: fish/run-6.c:687 fish/run-6.c:706 fish/run-6.c:862 fish/run-6.c:898
+#: fish/run-6.c:1193 fish/run-6.c:1318 fish/run-6.c:1546 fish/run-6.c:1565
+#: fish/run-6.c:1610 fish/run-6.c:1629 fish/run-6.c:1711 fish/run-6.c:1857
+#: fish/run-6.c:1991 fish/run-6.c:2073 fish/run-6.c:2160
+#, c-format
+msgid "%s: %s: invalid integer parameter (%s returned %u)\n"
+msgstr "%s: %s: ogiltig heltalsparameter (%s returnerade %u)\n"
+
+#: fish/run-0.c:537 fish/run-0.c:610 fish/run-0.c:720 fish/run-0.c:973
+#: fish/run-0.c:1787 fish/run-0.c:1820 fish/run-0.c:1843 fish/run-0.c:2076
+#: fish/run-0.c:2576 fish/run-0.c:2672 fish/run-1.c:932 fish/run-1.c:1016
+#: fish/run-1.c:1438 fish/run-1.c:1673 fish/run-1.c:1692 fish/run-1.c:1961
+#: fish/run-1.c:2030 fish/run-1.c:2053 fish/run-1.c:2162 fish/run-1.c:2181
+#: fish/run-1.c:2200 fish/run-1.c:2501 fish/run-1.c:2604 fish/run-2.c:225
+#: fish/run-2.c:315 fish/run-2.c:629 fish/run-2.c:648 fish/run-2.c:929
+#: fish/run-2.c:1600 fish/run-2.c:1651 fish/run-2.c:1748 fish/run-2.c:1985
+#: fish/run-2.c:2038 fish/run-2.c:2095 fish/run-2.c:2413 fish/run-3.c:579
+#: fish/run-3.c:791 fish/run-3.c:880 fish/run-3.c:1489 fish/run-3.c:1532
+#: fish/run-3.c:2114 fish/run-3.c:2393 fish/run-3.c:2416 fish/run-3.c:2732
+#: fish/run-3.c:2778 fish/run-3.c:2821 fish/run-3.c:2865 fish/run-3.c:2884
+#: fish/run-3.c:2903 fish/run-3.c:2976 fish/run-3.c:3083 fish/run-3.c:3125
+#: fish/run-3.c:3718 fish/run-3.c:3741 fish/run-3.c:3786 fish/run-3.c:3809
+#: fish/run-3.c:4107 fish/run-4.c:145 fish/run-4.c:309 fish/run-4.c:654
+#: fish/run-4.c:977 fish/run-4.c:1308 fish/run-4.c:1398 fish/run-4.c:1465
+#: fish/run-4.c:1509 fish/run-4.c:1554 fish/run-4.c:1573 fish/run-4.c:1592
+#: fish/run-4.c:1773 fish/run-4.c:1817 fish/run-4.c:1860 fish/run-4.c:1904
+#: fish/run-4.c:2381 fish/run-5.c:936 fish/run-5.c:1065 fish/run-5.c:1626
+#: fish/run-5.c:1674 fish/run-5.c:1718 fish/run-5.c:1836 fish/run-5.c:1864
+#: fish/run-5.c:1887 fish/run-5.c:1951 fish/run-5.c:2106 fish/run-5.c:2149
+#: fish/run-5.c:2193 fish/run-5.c:2237 fish/run-5.c:2374 fish/run-5.c:2492
+#: fish/run-5.c:2511 fish/run-5.c:2530 fish/run-5.c:2608 fish/run-5.c:2627
+#: fish/run-5.c:2646 fish/run-5.c:2665 fish/run-5.c:3120 fish/run-6.c:198
+#: fish/run-6.c:509 fish/run-6.c:693 fish/run-6.c:712 fish/run-6.c:1199
+#: fish/run-6.c:1324 fish/run-6.c:1552 fish/run-6.c:1571 fish/run-6.c:1616
+#: fish/run-6.c:2079 fish/run-6.c:2166
+#, c-format
+msgid "%s: %s: integer out of range\n"
+msgstr "%s: %s: heltal utanför intervallet\n"
+
+#: fish/setenv.c:40
+#, c-format
+msgid "use '%s VAR value' to set an environment variable\n"
+msgstr "använd '%s VAR value' för att ange en miljövariabel\n"
+
+#: fish/setenv.c:62
+#, c-format
+msgid "use '%s VAR' to unset an environment variable\n"
+msgstr "använd '%s VAR' för att ta bort en miljövariabel\n"
+
+#: fish/supported.c:58
+msgid "yes"
+msgstr "ja"
+
+#: fish/supported.c:58
+msgid "no"
+msgstr "nej"
+
+#: fish/time.c:41
+#, c-format
+msgid "use 'time command [args...]'\n"
+msgstr "använd 'time command [args...]'\n"
+
+#: fuse/guestmount.c:106
+#, c-format
+msgid ""
+"%s: FUSE module for libguestfs\n"
+"%s lets you mount a virtual machine filesystem\n"
+"Copyright (C) 2009-2025 Red Hat Inc.\n"
+"Usage:\n"
+"  %s [--options] mountpoint\n"
+"Options:\n"
+"  -a|--add image       Add image\n"
+"  --blocksize[=512|4096]\n"
+"                       Set sector size of the disk for -a option\n"
+"  -c|--connect uri     Specify libvirt URI for -d option\n"
+"  --dir-cache-timeout  Set readdir cache timeout (default 5 sec)\n"
+"  -d|--domain guest    Add disks from libvirt guest\n"
+"  --echo-keys          Don't turn off echo for passphrases\n"
+"  --fd=FD              Write to pipe FD when mountpoint is ready\n"
+"  --format[=raw|..]    Force disk format for -a option\n"
+"  --fuse-help          Display extra FUSE options\n"
+"  -i|--inspector       Automatically mount filesystems\n"
+"  --help               Display help message and exit\n"
+"  --key selector       Specify a LUKS key\n"
+"  --keys-from-stdin    Read passphrases from stdin\n"
+"  -m|--mount dev[:mnt[:opts[:fstype]] Mount dev on mnt (if omitted, /)\n"
+"  --no-fork            Don't daemonize\n"
+"  -n|--no-sync         Don't autosync\n"
+"  -o|--option opt      Pass extra option to FUSE\n"
+"  --pid-file filename  Write PID to filename\n"
+"  -r|--ro              Mount read-only\n"
+"  --selinux            For backwards compat only, does nothing\n"
+"  -v|--verbose         Verbose messages\n"
+"  -V|--version         Display version and exit\n"
+"  -w|--rw              Mount read-write\n"
+"  -x|--trace           Trace guestfs API calls\n"
+msgstr ""
+"%s: FUSE-modul för libguestfs\n"
+"%s låter dig montera ett virtuellt maskinfilsystem\n"
+"Copyright (C) 2009–2025 Red Hat Inc.\n"
+"Användning:\n"
+"  %s [--options] monteringspunkt\n"
+"Alternativ:\n"
+"  -a|--add image       Lägg till avbildning\n"
+"  --blocksize[=512|4096]\n"
+"                       Ange diskens sektorstorlek för alternativet -a\n"
+"  -c|--connect uri     Ange libvirt-URI för alternativet -d\n"
+"  --dir-cache-timeout  Ange timeout för readdir-cache (standard 5 sek)\n"
+"  -d|--domain guest    Lägg till diskar från libvirt-gäst\n"
+"  --echo-keys          Stäng inte av ekot för lösenfraser\n"
+"  --fd=FD              Skriv till rör-FD när monteringspunkten är klar\n"
+"  --format[=raw|..]    Tvinga diskformat för alternativet -a\n"
+"  --fuse-help          Visa extra FUSE-alternativ\n"
+"  -i|--inspector       Montera filsystem automatiskt\n"
+"  --help               Visa hjälp och avsluta\n"
+"  --key selector       Ange en LUKS-nyckel\n"
+"  --keys-from-stdin    Läs lösenfraser från standard in\n"
+"  -m|--mount dev[:mnt[:opts[:fstype]] Montera dev på mnt (standard är /)\n"
+"  --no-fork            Kör inte som demon\n"
+"  -n|--no-sync         Inaktivera autosynkronisering\n"
+"  -o|--option opt      Skicka extra alternativ till FUSE\n"
+"  --pid-file filename  Skriv PID till filnamnet\n"
+"  -r|--ro              Montera skrivskyddat\n"
+"  --selinux            Endast för bakåtkompatibilitet, gör ingenting\n"
+"  -v|--verbose         Utförliga meddelanden\n"
+"  -V|--version         Visa version och avsluta\n"
+"  -w|--rw              Montera skrivbart\n"
+"  -x|--trace           Spåra anrop till guestfs-API:t\n"
+
+#: fuse/guestmount.c:254
+#, c-format
+msgid "unable to parse --fd option value: %s"
+msgstr "kan inte tolka värdet för --fd-alternativet: %s"
+
+#: fuse/guestmount.c:326 rescue/rescue.c:348
+#, c-format
+msgid "%s: error: you must specify at least one -a or -d option.\n"
+msgstr "%s: fel: du måste ange minst ett av alternativen -a eller -d.\n"
+
+#: fuse/guestmount.c:331
+#, c-format
+msgid "%s: error: you must specify either -i at least one -m option.\n"
+msgstr "%s: fel: du måste ange antingen -i eller minst ett -m-alternativ.\n"
+
+#: fuse/guestmount.c:339
+#, c-format
+msgid "you must specify a mountpoint in the host filesystem"
+msgstr "du måste ange en monteringspunkt i värdens filsystem"
+
+#: fuse/guestunmount.c:61
+#, c-format
+msgid ""
+"%s: clean up a mounted filesystem\n"
+"Copyright (C) 2013 Red Hat Inc.\n"
+"Usage:\n"
+"  %s [--fd=FD] mountpoint\n"
+"Options:\n"
+"  --fd=FD              Pipe file descriptor to monitor\n"
+"  --help               Display help message and exit\n"
+"  -q|--quiet           Don't print fusermount errors\n"
+"  --no-retry           Don't retry fusermount\n"
+"  --retry=N            Retry fusermount N times (default: 5)\n"
+"  -v|--verbose         Verbose messages\n"
+"  -V|--version         Display version and exit\n"
+msgstr ""
+"%s: rensa upp ett monterat filsystem\n"
+"Copyright (C) 2013 Red Hat Inc.\n"
+"Användning:\n"
+"  %s [--fd=FD] monteringspunkt\n"
+"Alternativ:\n"
+"  --fd=FD              Rörfilbeskrivare att övervaka\n"
+"  --help               Visa hjälp och avsluta\n"
+"  -q|--quiet           Skriv inte ut fel från fusermount\n"
+"  --no-retry           Försök inte fusermount igen\n"
+"  --retry=N            Försök fusermount N gånger (standard: 5)\n"
+"  -v|--verbose         Utförliga meddelanden\n"
+"  -V|--version         Visa version och avsluta\n"
+
+#: fuse/guestunmount.c:121
+#, c-format
+msgid "cannot parse fd option ‘%s’"
+msgstr "kan inte tolka fd-alternativet ”%s”"
+
+#: fuse/guestunmount.c:127
+#, c-format
+msgid "cannot parse retries option or value is too large ‘%s’"
+msgstr "kan inte tolka retries-alternativet eller så är värdet för stort: ”%s”"
+
+#: fuse/guestunmount.c:158
+#, c-format
+msgid "you must specify a mountpoint in the host filesystem\n"
+msgstr "du måste ange en monteringspunkt i värdens filsystem\n"
+
+#: fuse/guestunmount.c:205
+#, c-format
+msgid "%s: failed to unmount %s: %s\n"
+msgstr "%s: det gick inte att avmontera %s: %s\n"
+
+#: fuse/guestunmount.c:216
+#, c-format
+msgid "%s: %s is not mounted: %s\n"
+msgstr "%s: %s är inte monterad: %s\n"
+
+#: gnulib/lib/error.c:146
+msgid "Unknown system error"
+msgstr "Okänt systemfel"
+
+#: lib/appliance-kcmdline.c:74
+#, c-format
+msgid "open: %s"
+msgstr "open: %s"
+
+#: lib/appliance-kcmdline.c:83
+#, c-format
+msgid "%s: cannot read extfs magic in superblock"
+msgstr "%s: kan inte läsa extfs-maginnehållet i superblocket"
+
+#: lib/appliance-kcmdline.c:90
+#, c-format
+msgid "%s: appliance is not an extfs filesystem"
+msgstr "%s: apparaten är inte ett extfs-filsystem"
+
+#: lib/appliance-kcmdline.c:96
+#, c-format
+msgid "%s: cannot read UUID in superblock"
+msgstr "%s: kan inte läsa UUID i superblocket"
+
+#: lib/appliance.c:226
+#, c-format
+msgid ""
+"cannot find any suitable libguestfs supermin, fixed or old-style appliance "
+"on LIBGUESTFS_PATH (search path: %s)"
+msgstr ""
+"kan inte hitta någon lämplig libguestfs-supermin-, fast eller äldre apparat "
+"i LIBGUESTFS_PATH (söksökväg: %s)"
+
+#: lib/available.c:72 lib/available.c:96
+#, c-format
+msgid "%s: unknown group"
+msgstr "%s: okänd grupp"
+
+#: lib/available.c:75
+#, c-format
+msgid "%s: group not available"
+msgstr "%s: gruppen är inte tillgänglig"
+
+#: lib/conn-socket.c:70
+msgid "accept_connection called twice"
+msgstr "accept_connection anropades två gånger"
+
+#: lib/conn-socket.c:149
+msgid "read_data: socket not connected"
+msgstr "read_data: uttaget är inte anslutet"
+
+#: lib/conn-socket.c:224
+msgid "can_read_data: socket not connected"
+msgstr "can_read_data: uttaget är inte anslutet"
+
+#: lib/conn-socket.c:253
+msgid "write_data: socket not connected"
+msgstr "write_data: uttaget är inte anslutet"
+
+#: lib/conn-socket.c:363
+msgid "error reading console messages from the appliance"
+msgstr "fel vid läsning av konsolmeddelanden från apparaten"
+
+#: lib/conn-socket.c:406
+msgid "console socket not connected"
+msgstr "konsoluttaget är inte anslutet"
+
+#: lib/copy-in-out.c:51
+#, c-format
+msgid "source ‘%s’ does not exist (or cannot be read)"
+msgstr "källan ”%s” finns inte (eller kan inte läsas)"
+
+#: lib/copy-in-out.c:60 lib/copy-in-out.c:142
+#, c-format
+msgid "target ‘%s’ is not a directory"
+msgstr "målet ”%s” är inte en katalog"
+
+#: lib/copy-in-out.c:179
+#, c-format
+msgid "‘%s’ is not a file or directory"
+msgstr "”%s” är inte en fil eller katalog"
+
+#: lib/copy-in-out.c:245
+msgid "error: argument is zero length or longer than maximum permitted"
+msgstr "fel: argumentet har längden noll eller överskrider tillåten maxlängd"
+
+#: lib/create.c:66
+msgid "if using a backing file, size must be passed as -1"
+msgstr "om en bakomliggande fil används måste size anges som -1"
+
+#: lib/create.c:74
+#, c-format
+msgid "invalid size: %<PRIi64>"
+msgstr "ogiltig storlek: %<PRIi64>"
+
+#: lib/create.c:82
+msgid "backingfile cannot be used for raw format disks"
+msgstr "backingfile kan inte användas för diskar i raw-format"
+
+#: lib/create.c:97
+#, c-format
+msgid "unsupported format ‘%s’"
+msgstr "formatet ”%s” stöds inte"
+
+#: lib/create.c:109
+#, c-format
+msgid "cannot open block device: %s"
+msgstr "kan inte öppna blockenheten: %s"
+
+#: lib/create.c:127 lib/create.c:226
+#, c-format
+msgid "%s: close"
+msgstr "%s: stäng"
+
+#: lib/create.c:145
+msgid "backingformat parameter cannot be used with raw format"
+msgstr "parametern backingformat kan inte användas med raw-format"
+
+#: lib/create.c:155 lib/create.c:299
+#, c-format
+msgid "invalid value for preallocation parameter ‘%s’"
+msgstr "ogiltigt värde för parametern preallocation ”%s”"
+
+#: lib/create.c:161
+msgid "compat parameter cannot be used with raw format"
+msgstr "parametern compat kan inte användas med raw-format"
+
+#: lib/create.c:165
+msgid "clustersize parameter cannot be used with raw format"
+msgstr "parametern clustersize kan inte användas med raw-format"
+
+#: lib/create.c:172
+#, c-format
+msgid "refusing to overwrite char device ‘%s’"
+msgstr "vägrar att skriva över teckenenheten ”%s”"
+
+#: lib/create.c:182
+#, c-format
+msgid "cannot create raw file: %s"
+msgstr "kan inte skapa raw-filen: %s"
+
+#: lib/create.c:188
+#, c-format
+msgid "%s: truncate"
+msgstr "%s: kapa"
+
+#: lib/create.c:200
+#, c-format
+msgid "%s: fallocate"
+msgstr "%s: förallokera"
+
+#: lib/create.c:215
+#, c-format
+msgid "%s: write"
+msgstr "%s: skriv"
+
+#: lib/create.c:276
+#, c-format
+msgid "invalid value for backingformat parameter ‘%s’"
+msgstr "ogiltigt värde för parametern backingformat ”%s”"
+
+#: lib/create.c:307
+#, c-format
+msgid "invalid value for compat parameter ‘%s’"
+msgstr "ogiltigt värde för parametern compat ”%s”"
+
+#: lib/create.c:315
+#, c-format
+msgid "invalid value for clustersize parameter ‘%d’"
+msgstr "ogiltigt värde för parametern clustersize ”%d”"
+
+#: lib/drives.c:83
+msgid "this backend does not support adding read-only drives"
+msgstr "den här bakänden stöder inte tillägg av skrivskyddade enheter"
+
+#: lib/drives.c:174
+msgid "curl: you must specify exactly one server"
+msgstr "curl: du måste ange exakt en server"
+
+#: lib/drives.c:180
+msgid "curl: only tcp transport is supported"
+msgstr "curl: endast transport över tcp stöds"
+
+#: lib/drives.c:185
+msgid "curl: pathname should not be an empty string"
+msgstr "curl: sökvägen får inte vara tom"
+
+#: lib/drives.c:190
+msgid "curl: pathname must begin with a '/'"
+msgstr "curl: sökvägen måste börja med '/'"
+
+#: lib/drives.c:214
+msgid "nbd: you cannot specify a username with this protocol"
+msgstr "nbd: du kan inte ange ett användarnamn med det här protokollet"
+
+#: lib/drives.c:218
+msgid "nbd: you cannot specify a secret with this protocol"
+msgstr "nbd: du kan inte ange en hemlighet med det här protokollet"
+
+#: lib/drives.c:223
+msgid "nbd: you must specify exactly one server"
+msgstr "nbd: du måste ange exakt en server"
+
+#: lib/drives.c:242
+msgid "rbd: only tcp transport is supported"
+msgstr "rbd: endast transport över tcp stöds"
+
+#: lib/drives.c:246
+msgid "rbd: port number must be specified"
+msgstr "rbd: portnumret måste anges"
+
+#: lib/drives.c:252
+msgid "rbd: image name parameter should not be an empty string"
+msgstr "rbd: parametern för avbildningsnamn får inte vara tom"
+
+#: lib/drives.c:257
+msgid "rbd: image name must not begin with a '/'"
+msgstr "rbd: avbildningsnamnet får inte börja med '/'"
+
+#: lib/drives.c:269
+msgid "ssh: you must specify exactly one server"
+msgstr "ssh: du måste ange exakt en server"
+
+#: lib/drives.c:275
+msgid "ssh: only tcp transport is supported"
+msgstr "ssh: endast transport över tcp stöds"
+
+#: lib/drives.c:280
+msgid "ssh: pathname should not be an empty string"
+msgstr "ssh: sökvägen får inte vara tom"
+
+#: lib/drives.c:285
+msgid "ssh: pathname must begin with a '/'"
+msgstr "ssh: sökvägen måste börja med '/'"
+
+#: lib/drives.c:290
+msgid "ssh: username should not be an empty string"
+msgstr "ssh: användarnamnet får inte vara tomt"
+
+#: lib/drives.c:302
+msgid "iscsi: you must specify exactly one server"
+msgstr "iscsi: du måste ange exakt en server"
+
+#: lib/drives.c:308
+msgid "iscsi: only tcp transport is supported"
+msgstr "iscsi: endast transport över tcp stöds"
+
+#: lib/drives.c:313
+msgid "iscsi: target name should not be an empty string"
+msgstr "iscsi: målnamnet får inte vara tomt"
+
+#: lib/drives.c:318
+msgid "iscsi: target string must not begin with a '/'"
+msgstr "iscsi: målsträngen får inte börja med '/'"
+
+#: lib/drives.c:345
+msgid "for device ‘/dev/null’, format must be ‘raw’"
+msgstr "formatet för enheten ”/dev/null” måste vara ”raw”"
+
+#: lib/drives.c:590
+msgid "missing Unix domain socket path"
+msgstr "sökväg till Unix-domänuttag saknas"
+
+#: lib/drives.c:602
+#, c-format
+msgid "invalid port number ‘%s’"
+msgstr "ogiltigt portnummer ”%s”"
+
+#: lib/drives.c:609
+#, c-format
+msgid "invalid hostname ‘%s’"
+msgstr "ogiltigt värdnamn ”%s”"
+
+#: lib/drives.c:620
+#, c-format
+msgid "invalid hostname or server string ‘%s’"
+msgstr "ogiltigt värdnamn eller serversträng ”%s”"
+
+#: lib/drives.c:698
+msgid "discard parameter must be ‘disable’, ‘enable’ or ‘besteffort’"
+msgstr "parametern discard måste vara ”disable”, ”enable” eller ”besteffort”"
+
+#: lib/drives.c:715
+msgid "discard support cannot be enabled on read-only drives"
+msgstr "stöd för discard kan inte aktiveras på skrivskyddade enheter"
+
+#: lib/drives.c:721
+#, c-format
+msgid "%s parameter is empty or contains disallowed characters"
+msgstr "parametern %s är tom eller innehåller otillåtna tecken"
+
+#: lib/drives.c:727
+msgid "label parameter is empty, too long, or contains disallowed characters"
+msgstr "parametern label är tom, för lång eller innehåller otillåtna tecken"
+
+#: lib/drives.c:733
+msgid "cachemode parameter must be ‘writeback’ (default) or ‘unsafe’"
+msgstr "parametern cachemode måste vara ”writeback” (standard) eller ”unsafe”"
+
+#: lib/drives.c:738
+#, c-format
+msgid "%s parameter is invalid"
+msgstr "parametern %s är ogiltig"
+
+#: lib/drives.c:745
+msgid "you cannot specify a server with file-backed disks"
+msgstr "du kan inte ange en server med filbaserade diskar"
+
+#: lib/drives.c:750
+msgid "you cannot specify a username with file-backed disks"
+msgstr "du kan inte ange ett användarnamn med filbaserade diskar"
+
+#: lib/drives.c:754
+msgid "you cannot specify a secret with file-backed disks"
+msgstr "du kan inte ange en hemlighet med filbaserade diskar"
+
+#: lib/drives.c:805
+#, c-format
+msgid "unknown protocol ‘%s’"
+msgstr "okänt protokoll ”%s”"
+
+#: lib/drives.c:822 lib/drives.c:909
+msgid "hotplugging support was removed in libguestfs 1.48"
+msgstr "stöd för hotplug togs bort i libguestfs 1.48"
+
+#: lib/drives.c:980
+#, c-format
+msgid "%s: device not found"
+msgstr "%s: enheten hittades inte"
+
+#: lib/drives.c:990
+msgid "drive index out of range"
+msgstr "enhetsindex utanför intervallet"
+
+#: lib/errors.c:426
+#, c-format
+msgid "libguestfs: error: %s\n"
+msgstr "libguestfs: fel: %s\n"
+
+#: lib/errors.c:454
+#, c-format
+msgid "<truncated, original size %zu bytes>"
+msgstr "<avkortat, ursprunglig storlek %zu byte>"
+
+#: lib/errors.c:485
+msgid "guestfs_launch failed, see earlier error messages"
+msgstr "guestfs_launch misslyckades; se tidigare felmeddelanden"
+
+#: lib/errors.c:488
+msgid ""
+"guestfs_launch failed.\n"
+"This usually means the libguestfs appliance failed to start or crashed.\n"
+msgstr ""
+"guestfs_launch misslyckades.\n"
+"Det betyder vanligtvis att libguestfs-apparaten inte kunde starta eller "
+"kraschade.\n"
+
+#: lib/errors.c:501
+msgid ""
+"appliance closed the connection unexpectedly, see earlier error messages"
+msgstr "apparaten stängde anslutningen oväntat; se tidigare felmeddelanden"
+
+#: lib/errors.c:505
+msgid ""
+"appliance closed the connection unexpectedly.\n"
+"This usually means the libguestfs appliance crashed.\n"
+msgstr ""
+"apparaten stängde anslutningen oväntat.\n"
+"Det betyder vanligtvis att libguestfs-apparaten kraschade.\n"
+
+#: lib/errors.c:518
+msgid "appliance launch timed out, see earlier error messages"
+msgstr "tidsgränsen för apparatens start överskreds; se tidigare felmeddelanden"
+
+#: lib/errors.c:521
+msgid ""
+"appliance launch timed out.\n"
+"This usually means the kernel or appliance hung during launch.\n"
+msgstr ""
+"tidsgränsen för apparatens start överskreds.\n"
+"Det betyder vanligtvis att kärnan eller apparaten låste sig under starten.\n"
+
+#: lib/errors.c:551
+#, c-format
+msgid "%s, see debug messages above"
+msgstr "%s; se felsökningsmeddelanden ovan"
+
+#: lib/errors.c:553
+#, c-format
+msgid "%s: %s: %s, see debug messages above"
+msgstr "%s: %s: %s; se felsökningsmeddelanden ovan"
+
+#: lib/errors.c:558
+#, c-format
+msgid ""
+"%s.\n"
+"To see full error messages you may need to enable debugging.\n"
+msgstr ""
+"%s.\n"
+"Aktivera eventuellt felsökning för att se fullständiga felmeddelanden.\n"
+
+#: lib/errors.c:563
+#, c-format
+msgid ""
+"%s: %s: %s.\n"
+"To see full error messages you may need to enable debugging.\n"
+msgstr ""
+"%s: %s: %s.\n"
+"Aktivera eventuellt felsökning för att se fullständiga felmeddelanden.\n"
+
+#: lib/fuse.c:978
+msgid "filesystem is already mounted in another thread"
+msgstr "filsystemet är redan monterat i en annan tråd"
+
+#: lib/fuse.c:1002
+#, c-format
+msgid "fuse_opt_add_arg: %s"
+msgstr "fel i anropet fuse_opt_add_arg: %s"
+
+#: lib/fuse.c:1019
+#, c-format
+msgid "fuse_mount failed: %s, see error messages above"
+msgstr "fuse_mount misslyckades: %s; se felmeddelandena ovan"
+
+#: lib/fuse.c:1038
+#, c-format
+msgid "fuse_new: %s"
+msgstr "fel i anropet fuse_new: %s"
+
+#: lib/fuse.c:1067
+msgid "you must call guestfs_mount_local first"
+msgstr "du måste först anropa guestfs_mount_local"
+
+#: lib/fuse.c:1078
+#, c-format
+msgid ""
+"you must call ‘guestfs_mount’ first to mount a filesystem on '/'.\n"
+"Note: ‘%s’ is still mounted.  Use ‘guestunmount %s’ to clean up."
+msgstr ""
+"du måste först anropa ”guestfs_mount” för att montera ett filsystem på '/'.\n"
+"Obs! ”%s” är fortfarande monterad. Använd ”guestunmount %s” för att rensa "
+"upp."
+
+#: lib/fuse.c:1088
+#, c-format
+msgid "fuse_loop: %s"
+msgstr "fel i anropet fuse_loop: %s"
+
+#: lib/fuse.c:1139
+msgid "no filesystem is mounted"
+msgstr "inget filsystem är monterat"
+
+#: lib/fuse.c:1258
+msgid "could not initialize dir cache hashtables"
+msgstr "kunde inte initiera hashtabeller för katalogcachen"
+
+#: lib/fuse.c:1517
+msgid ""
+"FUSE is not supported in this build of libguestfs because libfuse was not "
+"found when libguestfs was compiled"
+msgstr ""
+"FUSE stöds inte i den här versionen av libguestfs eftersom libfuse inte "
+"hittades när libguestfs kompilerades"
+
+#: lib/handle.c:133
+msgid ""
+"libguestfs was built with an invalid default backend, using ‘direct’ instead"
+msgstr ""
+"libguestfs byggdes med en ogiltig standardbakände; använder ”direct” i "
+"stället"
+
+#: lib/handle.c:135
+msgid "‘direct’ backend does not work"
+msgstr "bakänden ”direct” fungerar inte"
+
+#: lib/handle.c:193 lib/handle.c:203
+#, c-format
+msgid "%s=%s: non-boolean value"
+msgstr "%s=%s: värdet är inte booleskt"
+
+#: lib/handle.c:245
+msgid "non-numeric value for LIBGUESTFS_MEMSIZE"
+msgstr "icke-numeriskt värde för LIBGUESTFS_MEMSIZE"
+
+#: lib/handle.c:326
+#, c-format
+msgid "guestfs_close: called twice on the same handle\n"
+msgstr "guestfs_close: anropades två gånger på samma handtag\n"
+
+#: lib/handle.c:564
+msgid "get_hv: cannot get default hypervisor before ‘launch’ is called"
+msgstr "get_hv: kan inte hämta standardhypervisorn innan ”launch” har anropats"
+
+#: lib/handle.c:571
+#, c-format
+msgid ""
+"get_hv: cannot get default hypervisor: the ‘%s’ backend returned no value"
+msgstr ""
+"get_hv: kan inte hämta standardhypervisorn: bakänden ”%s” returnerade inget "
+"värde"
+
+#: lib/handle.c:601
+#, c-format
+msgid "too small value for memsize (must be at least %d)"
+msgstr "för litet värde för memsize (måste vara minst %d)"
+
+#: lib/handle.c:718
+msgid ""
+"identifier must contain only alphanumeric characters, underscore or minus "
+"sign"
+msgstr ""
+"identifieraren får endast innehålla alfanumeriska tecken, understreck eller "
+"minustecken"
+
+#: lib/handle.c:824
+msgid "setting not found"
+msgstr "inställningen hittades inte"
+
+#: lib/info.c:81
+msgid "qemu-img info: JSON output did not contain ‘format’ key"
+msgstr "qemu-img info: JSON-utdata innehöll ingen nyckel ”format”"
+
+#: lib/info.c:104
+msgid "qemu-img info: JSON output did not contain ‘virtual-size’ key"
+msgstr "qemu-img info: JSON-utdata innehöll ingen nyckel ”virtual-size”"
+
+#: lib/info.c:126
+msgid "qemu-img info: JSON output was not an object"
+msgstr "qemu-img info: JSON-utdata var inte ett objekt"
+
+#: lib/info.c:172
+msgid ""
+"qemu-img info command produced no output, but didn't return an error status "
+"code"
+msgstr ""
+"kommandot qemu-img info gav ingen utdata men returnerade ingen felstatuskod"
+
+#: lib/info.c:207
+#, c-format
+msgid "qemu-img info: JSON parse error: %s"
+msgstr "qemu-img info: JSON-tolkningsfel: %s"
+
+#: lib/inspect-icon.c:730
+#, c-format
+msgid "size of %s is unreasonably large (%<PRIi64> bytes)"
+msgstr "storleken på %s är orimligt stor (%<PRIi64> byte)"
+
+#: lib/launch-direct.c:155
+#, c-format
+msgid ""
+"current user is not a member of the KVM group (group ID %d). This user "
+"cannot access /dev/kvm, so libguestfs may run very slowly. It is recommended "
+"that you 'chmod 0666 /dev/kvm' or add the current user to the KVM group (you "
+"might need to log out and log in again)."
+msgstr ""
+"den aktuella användaren tillhör inte KVM-gruppen (grupp-ID %d). Användaren "
+"kan inte komma åt /dev/kvm, så libguestfs kan köras mycket långsamt. Vi "
+"rekommenderar att du kör 'chmod 0666 /dev/kvm' eller lägger till användaren "
+"i KVM-gruppen (du kan behöva logga ut och in igen)."
+
+#: lib/launch-direct.c:391
+#, c-format
+msgid "passt was killed with signal %d"
+msgstr "passt avslutades av signal %d"
+
+#: lib/launch-direct.c:396
+#, c-format
+msgid "internal error: unexpected exit status from passt (%d)"
+msgstr "internt fel: oväntad slutstatus från passt (%d)"
+
+#: lib/launch-direct.c:403
+#, c-format
+msgid "passt exited with status %d"
+msgstr "passt avslutades med status %d"
+
+#: lib/launch-direct.c:424
+#, c-format
+msgid "failed to parse passt PID from '%s'"
+msgstr "kunde inte tolka passt-PID från '%s'"
+
+#: lib/launch-direct.c:494
+msgid "you must call guestfs_add_drive before guestfs_launch"
+msgstr "du måste anropa guestfs_add_drive före guestfs_launch"
+
+#: lib/launch-direct.c:1032 lib/launch-libvirt.c:672
+msgid "qemu launched and contacted daemon, but state != READY"
+msgstr "qemu startade och kontaktade demonen, men tillståndet är inte READY"
+
+#: lib/launch-libvirt.c:61
+#, c-format
+msgid "%s:%d: error constructing libvirt XML near call to \"%s\""
+msgstr "%s:%d: fel när libvirt-XML byggdes nära anropet till ”%s”"
+
+#: lib/launch-libvirt.c:210
+msgid ""
+"could not auto-detect the format.\n"
+"If the format is known, pass the format to libguestfs, eg. using the\n"
+"‘--format’ option, or via the optional ‘format’ argument to ‘add-drive’."
+msgstr ""
+"kunde inte identifiera formatet automatiskt.\n"
+"Om formatet är känt anger du det till libguestfs, till exempel med\n"
+"alternativet ”--format” eller det valfria argumentet ”format” till ”add-drive"
+"”."
+
+#: lib/launch-libvirt.c:221
+msgid ""
+"could not auto-detect the format when using a non-file protocol.\n"
+"If the format is known, pass the format to libguestfs, eg. using the\n"
+"‘--format’ option, or via the optional ‘format’ argument to ‘add-drive’."
+msgstr ""
+"kunde inte identifiera formatet automatiskt vid användning av ett icke-"
+"filprotokoll.\n"
+"Om formatet är känt anger du det till libguestfs, till exempel med\n"
+"alternativet ”--format” eller det valfria argumentet ”format” till ”add-drive"
+"”."
+
+#: lib/launch-libvirt.c:343
+msgid "direct mode flag is not supported yet for libvirt backend"
+msgstr "flaggan för direktläge stöds ännu inte för libvirt-bakänden"
+
+#: lib/launch-libvirt.c:377
+#, c-format
+msgid "could not connect to libvirt (URI = %s)"
+msgstr "kunde inte ansluta till libvirt (URI = %s)"
+
+#: lib/launch-libvirt.c:398
+msgid "could not get libvirt capabilities"
+msgstr "kunde inte hämta libvirt-funktioner"
+
+#: lib/launch-libvirt.c:419
+msgid "could not get libvirt domain capabilities"
+msgstr "kunde inte hämta libvirt-domänfunktioner"
+
+#: lib/launch-libvirt.c:605
+msgid "could not create appliance through libvirt. Original error from libvirt"
+msgstr "kunde inte skapa apparaten via libvirt. Ursprungligt fel från libvirt"
+
+#: lib/launch-libvirt.c:737
+msgid "unable to parse capabilities XML returned by libvirt"
+msgstr "kunde inte tolka XML med funktioner som returnerades av libvirt"
+
+#: lib/launch-libvirt.c:743 lib/launch-libvirt.c:845 lib/libvirt-domain.c:397
+#: lib/libvirt-domain.c:481
+msgid "unable to create new XPath context"
+msgstr "kunde inte skapa en ny XPath-kontext"
+
+#: lib/launch-libvirt.c:753 lib/launch-libvirt.c:853 lib/launch-libvirt.c:869
+#, c-format
+msgid "unable to evaluate XPath expression: %s"
+msgstr "kunde inte utvärdera XPath-uttrycket: %s"
+
+#: lib/launch-libvirt.c:792
+#, c-format
+msgid ""
+"libvirt hypervisor doesn’t support qemu or KVM,\n"
+"so we cannot create the libguestfs appliance.\n"
+"The current backend is ‘%s’.\n"
+"Check that the PATH environment variable is set and contains\n"
+"the path to the qemu (‘qemu-system-*’) or KVM (‘qemu-kvm’, ‘kvm’ etc).\n"
+"Or: try setting:\n"
+"  export LIBGUESTFS_BACKEND=libvirt:qemu:///session\n"
+"Or: if you want to have libguestfs run qemu directly, try:\n"
+"  export LIBGUESTFS_BACKEND=direct\n"
+"For further help, read the guestfs(3) man page and libguestfs FAQ."
+msgstr ""
+"libvirt-hypervisorn stöder inte qemu eller KVM,\n"
+"så vi kan inte skapa libguestfs-apparaten.\n"
+"Den aktuella bakänden är ”%s”.\n"
+"Kontrollera att miljövariabeln PATH är inställd och innehåller\n"
+"sökvägen till qemu (”qemu-system-*”) eller KVM (”qemu-kvm”, ”kvm” osv.).\n"
+"Prova annars att ange:\n"
+"  export LIBGUESTFS_BACKEND=libvirt:qemu:///session\n"
+"Om du vill att libguestfs ska köra qemu direkt kan du ange:\n"
+"  export LIBGUESTFS_BACKEND=direct\n"
+"Läs manualsidan guestfs(3) och libguestfs FAQ för mer hjälp."
+
+#: lib/launch-libvirt.c:839
+msgid "unable to parse domain capabilities XML returned by libvirt"
+msgstr "kunde inte tolka XML med domänfunktioner som returnerades av libvirt"
+
+#: lib/launch-libvirt.c:1452 lib/launch-libvirt.c:1700 lib/qemu.c:297
+#, c-format
+msgid "realpath: could not convert ‘%s’ to absolute path"
+msgstr "realpath: kunde inte omvandla ”%s” till en absolut sökväg"
+
+#: lib/launch-libvirt.c:1530
+msgid ""
+"libvirt does not support the qemu curl driver protocols (ftp, http, etc.); "
+"try setting LIBGUESTFS_BACKEND=direct"
+msgstr ""
+"libvirt stöder inte qemu curl-drivrutinsprotokoll (ftp, http osv.); prova "
+"att ange LIBGUESTFS_BACKEND=direct"
+
+#: lib/launch-libvirt.c:1890
+msgid "could not define libvirt secret"
+msgstr "kunde inte definiera libvirt-hemligheten"
+
+#: lib/launch-libvirt.c:1901
+msgid "rbd protocol secret must be base64 encoded"
+msgstr "hemligheten för rbd-protokollet måste vara Base64-kodad"
+
+#: lib/launch-libvirt.c:1905
+#, c-format
+msgid "base64_decode_alloc: %m"
+msgstr "fel i anropet base64_decode_alloc: %m"
+
+#: lib/launch-libvirt.c:1923
+msgid "could not set libvirt secret value"
+msgstr "kunde inte ange värdet för libvirt-hemligheten"
+
+#: lib/launch-libvirt.c:1936
+msgid "could not get UUID from libvirt secret"
+msgstr "kunde inte hämta UUID från libvirt-hemligheten"
+
+#: lib/launch-libvirt.c:2112
+msgid "could not destroy libvirt domain"
+msgstr "kunde inte ta bort libvirt-domänen"
+
+#: lib/launch-libvirt.c:2133 lib/launch-libvirt.c:2166
+#, c-format
+msgid "%s: internal error forming error message"
+msgstr "%s: internt fel vid utformning av felmeddelande"
+
+#: lib/launch.c:66
+msgid "the libguestfs handle has already been launched"
+msgstr "libguestfs-handtaget har redan startats"
+
+#: lib/launch.c:79
+#, c-format
+msgid ""
+"too many drives have been added, the current backend only supports %d drives"
+msgstr ""
+"för många enheter har lagts till; den aktuella bakänden stöder endast %d "
+"enheter"
+
+#: lib/launch.c:208
+msgid "get-pid can only be called after launch"
+msgstr "get-pid kan endast anropas efter launch"
+
+#: lib/launch.c:214
+msgid "the current backend does not support ‘get-pid’"
+msgstr "den aktuella bakänden stöder inte ”get-pid”"
+
+#: lib/launch.c:228
+msgid "the current backend does not allow max disks to be queried"
+msgstr "den aktuella bakänden tillåter inte att maxantalet diskar efterfrågas"
+
+#: lib/launch.c:242
+msgid "qemu has not been launched yet"
+msgstr "qemu har inte startats än"
+
+#: lib/launch.c:305
+#, c-format
+msgid "parameter ‘%s’ isn't allowed"
+msgstr "parametern ”%s” är inte tillåten"
+
+#: lib/libvirt-auth.c:96
+#, c-format
+msgid "unknown credential type ‘%s’"
+msgstr "okänd typ av autentiseringsuppgift ”%s”"
+
+#: lib/libvirt-auth.c:101
+msgid "list of supported credentials is too long"
+msgstr "listan över autentiseringsuppgifter som stöds är för lång"
+
+#: lib/libvirt-auth.c:166
+#, c-format
+msgid ""
+"libvirt needs authentication to connect to libvirt URI %s\n"
+"(see also: http://libvirt.org/auth.html http://libvirt.org/uri.html)\n"
+msgstr ""
+"libvirt behöver autentisering för att ansluta till libvirt-URI:n %s\n"
+"(se även: http://libvirt.org/auth.html http://libvirt.org/uri.html)\n"
+
+#: lib/libvirt-auth.c:242
+#, c-format
+msgid ""
+"%s should only be called from within the GUESTFS_EVENT_LIBVIRT_AUTH event "
+"handler"
+msgstr ""
+"%s ska endast anropas inifrån händelsehanteraren GUESTFS_EVENT_LIBVIRT_AUTH"
+
+#: lib/libvirt-auth.c:274 lib/libvirt-auth.c:294 lib/libvirt-auth.c:314
+#: lib/libvirt-auth.c:335
+msgid "credential index out of range"
+msgstr "index för autentiseringsuppgift utanför intervallet"
+
+#: lib/libvirt-auth.c:355
+msgid ""
+"libvirt authentication APIs not available since this version of libguestfs "
+"was compiled without libvirt"
+msgstr ""
+"libvirt-autentiserings-API:er är inte tillgängliga eftersom den här "
+"versionen av libguestfs kompilerades utan libvirt"
+
+#: lib/libvirt-domain.c:127
+#, c-format
+msgid "no libvirt domain called ‘%s’: %s"
+msgstr "ingen libvirt-domän med namnet ”%s”: %s"
+
+#: lib/libvirt-domain.c:217
+msgid "unknown readonlydisk parameter"
+msgstr "okänd readonlydisk-parameter"
+
+#: lib/libvirt-domain.c:246
+#, c-format
+msgid "error getting domain info: %s"
+msgstr "fel vid hämtning av domäninformation: %s"
+
+#: lib/libvirt-domain.c:252
+msgid ""
+"error: domain is a live virtual machine.\n"
+"Writing to the disks of a running virtual machine can cause disk "
+"corruption.\n"
+"Use read-only access.  In most libguestfs tools use --ro."
+msgstr ""
+"fel: domänen är en virtuell maskin som körs.\n"
+"Skrivning till diskarna i en virtuell maskin som körs kan skada diskarna.\n"
+"Använd skrivskyddad åtkomst. I de flesta libguestfs-verktyg använder du --ro."
+
+#: lib/libvirt-domain.c:339
+#, c-format
+msgid ""
+"%s: disk is marked <readonly/> in libvirt XML, and readonlydisk was set to "
+"\"error\""
+msgstr ""
+"%s: disken är markerad som <readonly/> i libvirt-XML och readonlydisk är "
+"inställt på ”error”"
+
+#: lib/libvirt-domain.c:415 lib/libvirt-domain.c:488
+msgid "unable to evaluate XPath expression"
+msgstr "kunde inte utvärdera XPath-uttrycket"
+
+#: lib/libvirt-domain.c:434
+msgid "expected <seclabel/> to be an XML element"
+msgstr "förväntade att <seclabel/> skulle vara ett XML-element"
+
+#: lib/libvirt-domain.c:598
+#, c-format
+msgid "no secret with UUID ‘%s’: %s"
+msgstr "ingen hemlighet med UUID ”%s”: %s"
+
+#: lib/libvirt-domain.c:606
+#, c-format
+msgid "cannot get the value of the secret with UUID ‘%s’: %s"
+msgstr "kan inte hämta värdet för hemligheten med UUID ”%s”: %s"
+
+#: lib/libvirt-domain.c:634
+#, c-format
+msgid "no secret for usage ‘%s’: %s"
+msgstr "ingen hemlighet för användningen ”%s”: %s"
+
+#: lib/libvirt-domain.c:642
+#, c-format
+msgid "cannot get the value of the secret with usage ‘%s’: %s"
+msgstr "kan inte hämta värdet för hemligheten med användningen ”%s”: %s"
+
+#: lib/libvirt-domain.c:784
+msgid "libvirt domain has no disks"
+msgstr "libvirt-domänen har inga diskar"
+
+#: lib/libvirt-domain.c:801
+#, c-format
+msgid "error reading libvirt XML information: %s"
+msgstr "fel vid läsning av libvirt-XML-information: %s"
+
+#: lib/libvirt-domain.c:811
+msgid "unable to parse XML information returned by libvirt"
+msgstr "kunde inte tolka XML-informationen som returnerades av libvirt"
+
+#: lib/libvirt-domain.c:832
+#, c-format
+msgid "no libvirt pool called ‘%s’: %s"
+msgstr "ingen libvirt-pool med namnet ”%s”: %s"
+
+#: lib/libvirt-domain.c:840
+#, c-format
+msgid "no volume called ‘%s’ in the libvirt pool ‘%s’: %s"
+msgstr "ingen volym med namnet ”%s” i libvirt-poolen ”%s”: %s"
+
+#: lib/libvirt-domain.c:848
+#, c-format
+msgid "cannot get information of the libvirt volume ‘%s’: %s"
+msgstr "kan inte hämta information om libvirt-volymen ”%s”: %s"
+
+#: lib/libvirt-domain.c:862
+#, c-format
+msgid "cannot get the filename of the libvirt volume ‘%s’: %s"
+msgstr "kan inte hämta filnamnet för libvirt-volymen ”%s”: %s"
+
+#: lib/libvirt-domain.c:931
+msgid ""
+"add-domain API not available since this version of libguestfs was compiled "
+"without libvirt"
+msgstr ""
+"API:t add-domain är inte tillgängligt eftersom den här versionen av "
+"libguestfs kompilerades utan libvirt"
+
+#: lib/proto.c:240
+#, c-format
+msgid ""
+"check_daemon_socket: read 0x%x from daemon, expected 0x%x.  Lost protocol "
+"synchronization (bad!)\n"
+msgstr ""
+"check_daemon_socket: läste 0x%x från demonen, förväntade 0x%x. "
+"Protokollsynkroniseringen har gått förlorad (illa!)\n"
+
+#: lib/proto.c:286
+msgid "xdr_guestfs_message_header failed"
+msgstr "xdr_guestfs_message_header misslyckades"
+
+#: lib/proto.c:295
+msgid "dispatch failed to marshal args"
+msgstr "dispatch misslyckades med att serialisera argument"
+
+#: lib/proto.c:389 lib/proto.c:895
+msgid "operation cancelled by user"
+msgstr "åtgärden avbröts av användaren"
+
+#: lib/proto.c:464
+#, c-format
+msgid "xdr_guestfs_chunk failed (buf = %p, buflen = %zu)"
+msgstr "xdr_guestfs_chunk misslyckades (buf = %p, buflen = %zu)"
+
+#: lib/proto.c:562
+#, c-format
+msgid "received magic signature from guestfsd, but in state %d"
+msgstr "tog emot magisk signatur från guestfsd, men i tillstånd %d"
+
+#: lib/proto.c:581
+#, c-format
+msgid "message length (%u) > maximum possible size (%d)"
+msgstr "meddelandelängden (%u) > högsta möjliga storlek (%d)"
+
+#: lib/proto.c:851
+msgid "write to daemon socket"
+msgstr "skriv till demonuttaget"
+
+#: lib/proto.c:880
+msgid "receive_file_data: unexpected flag received when reading file chunks"
+msgstr "receive_file_data: oväntad flagga vid läsning av filblock"
+
+#: lib/proto.c:888
+msgid "failed to parse file chunk"
+msgstr "kunde inte tolka filblock"
+
+#: lib/proto.c:897
+msgid "file receive cancelled by daemon"
+msgstr "filöverföringen avbröts av demonen"
+
+#: lib/qemu.c:434
+msgid ""
+"discard cannot be enabled on this drive: the drive has a read-only overlay"
+msgstr ""
+"discard kan inte aktiveras här: enheten har ett skrivskyddat "
+"överlagringslager"
+
+#: lib/qemu.c:441
+msgid ""
+"discard cannot be enabled on this drive: you have to specify the format of "
+"the file"
+msgstr ""
+"discard kan inte aktiveras på den här enheten: du måste ange filens format"
+
+#: lib/qemu.c:451
+#, c-format
+msgid ""
+"discard cannot be enabled on this drive: qemu does not support discard for "
+"‘%s’ format files"
+msgstr ""
+"discard kan inte aktiveras på den här enheten: qemu stöder inte discard för "
+"filer i formatet ”%s”"
+
+#: lib/qemu.c:471
+#, c-format
+msgid ""
+"discard cannot be enabled on this drive: protocol ‘%s’ does not support "
+"discard"
+msgstr ""
+"discard kan inte aktiveras på den här enheten: protokollet ”%s” stöder inte "
+"discard"
+
+#: lib/rescue.c:38
+msgid "no console socket, the handle must be launched"
+msgstr "inget konsoluttag; handtaget måste startas"
+
+#: lib/rescue.c:44
+msgid "connection class does not support getting the console socket"
+msgstr "anslutningsklassen stöder inte hämtning av konsoluttaget"
+
+#: lib/tmpdirs.c:66
+#, c-format
+msgid "converting path to absolute path: %s: %s: realpath"
+msgstr "omvandlar sökväg till absolut sökväg: %s: %s: realpath"
+
+#: lib/tmpdirs.c:73 lib/tmpdirs.c:80
+#, c-format
+msgid "setting temporary directory"
+msgstr "ställer in tillfällig katalog"
+
+#: lib/tmpdirs.c:79
+#, c-format
+msgid "%s: %s: ‘%s’ is not a directory"
+msgstr "%s: %s: ”%s” är inte en katalog"
+
+#: lib/tmpdirs.c:197
+#, c-format
+msgid "%s: cannot create temporary directory"
+msgstr "%s: kan inte skapa tillfällig katalog"
+
+#: lib/tmpdirs.c:199
+#, c-format
+msgid ""
+"%s: cannot create temporary directory.  It may be that $XDG_RUNTIME_DIR is "
+"pointing to a directory which we cannot write to, for example if you used "
+"‘su [user]’ to change to this user account (see https://bugzilla.redhat.com/"
+"967509).  You can correct this by adjusting XDG_RUNTIME_DIR and possibly "
+"creating /run/user/%d with the right ownership."
+msgstr ""
+"%s: kan inte skapa tillfällig katalog. $XDG_RUNTIME_DIR kan peka på en "
+"katalog som vi inte kan skriva till, till exempel om du använde ”su [user]” "
+"för att byta till detta användarkonto (se https://bugzilla.redhat.com/967509)"
+". Du kan rätta till detta genom att justera XDG_RUNTIME_DIR och eventuellt "
+"skapa /run/user/%d med rätt ägare."
+
+#: lib/tmpdirs.c:273
+#, c-format
+msgid "socket path too long: %s/%s"
+msgstr "uttagssökvägen är för lång: %s/%s"
+
+#: lib/tmpdirs.c:277
+#, c-format
+msgid "%s"
+msgstr "%s"
+
+#: lib/tmpdirs.c:325
+#, c-format
+msgid "stat: %s"
+msgstr "stat: %s"
+
+#: lib/tmpdirs.c:330
+#, c-format
+msgid "security: cached appliance %s is not owned by UID %ju"
+msgstr "säkerhet: den cachade apparaten %s ägs inte av UID %ju"
+
+#: lib/tmpdirs.c:336
+#, c-format
+msgid "security: cached appliance %s is not a directory (mode %o)"
+msgstr "säkerhet: den cachade apparaten %s är inte en katalog (läge %o)"
+
+#: lib/tmpdirs.c:342
+#, c-format
+msgid "security: cached appliance %s is writable by group or other (mode %o)"
+msgstr ""
+"säkerhet: gruppen eller andra kan skriva till den cachade apparaten %s (läge "
+"%o)"
+
+#: lib/version.c:158
+#, c-format
+msgid "could not parse integer in version number: %s"
+msgstr "kunde inte tolka heltalet i versionsnumret: %s"
+
+#: lib/whole-file.c:84
+#, c-format
+msgid "read: %s: unexpected end of file"
+msgstr "read: %s: oväntat filslut"
+
+#: rescue/escape.c:141
+#, c-format
+msgid "attempting to sync filesystems ..."
+msgstr "försöker synkronisera filsystem ..."
+
+#: rescue/escape.c:148
+#, c-format
+msgid "unmounting filesystems ..."
+msgstr "avmonterar filsystem ..."
+
+#: rescue/escape.c:186
+#, c-format
+msgid "virt-rescue escape sequences:"
+msgstr "escape-sekvenser för virt-rescue:"
+
+#: rescue/escape.c:191
+#, c-format
+msgid " ? - print this message"
+msgstr " ? – skriv ut det här meddelandet"
+
+#: rescue/escape.c:196
+#, c-format
+msgid " h - print this message"
+msgstr " h – skriv ut det här meddelandet"
+
+#: rescue/escape.c:202
+#, c-format
+msgid " i - print inspection data"
+msgstr " i – skriv ut inspektionsdata"
+
+#: rescue/escape.c:208
+#, c-format
+msgid " q - quit virt-rescue"
+msgstr " q – avsluta virt-rescue"
+
+#: rescue/escape.c:213
+#, c-format
+msgid " s - sync the filesystems"
+msgstr " s – synkronisera filsystemen"
+
+#: rescue/escape.c:218
+#, c-format
+msgid " u - unmount filesystems"
+msgstr " u – avmontera filsystemen"
+
+#: rescue/escape.c:223
+#, c-format
+msgid " x - quit virt-rescue"
+msgstr " x – avsluta virt-rescue"
+
+#: rescue/escape.c:228
+#, c-format
+msgid " z - suspend virt-rescue"
+msgstr " z – pausa virt-rescue"
+
+#: rescue/escape.c:231
+#, c-format
+msgid "to pass the escape key through to the rescue shell, type it twice"
+msgstr ""
+"tryck två gånger på escape-tangenten för att skicka den vidare till "
+"räddningsskalet"
+
+#: rescue/escape.c:250
+#, c-format
+msgid "root device: %s"
+msgstr "rotenhet: %s"
+
+#: rescue/escape.c:255
+#, c-format
+msgid "  product name: %s"
+msgstr "  produktnamn: %s"
+
+#: rescue/escape.c:262
+#, c-format
+msgid "  type: %s"
+msgstr "  typ: %s"
+
+#: rescue/escape.c:269
+#, c-format
+msgid "  distro: %s"
+msgstr "  distribution: %s"
+
+#: rescue/rescue.c:83
+#, c-format
+msgid ""
+"%s: Run a rescue shell on a virtual machine\n"
+"Copyright (C) 2009-2025 Red Hat Inc.\n"
+"Usage:\n"
+"  %s [--options] -d domname\n"
+"  %s [--options] -a disk.img [-a disk.img ...]\n"
+"Options:\n"
+"  -a|--add image       Add image\n"
+"  --append kernelopts  Append kernel options\n"
+"  --blocksize[=512|4096]\n"
+"                       Set sector size of the disk for -a option\n"
+"  -c|--connect uri     Specify libvirt URI for -d option\n"
+"  -d|--domain guest    Add disks from libvirt guest\n"
+"  -e ^x|none           Set or disable escape key (default ^])\n"
+"  --format[=raw|..]    Force disk format for -a option\n"
+"  --help               Display brief help\n"
+"  -i|--inspector       Automatically mount filesystems\n"
+"  -m|--mount dev[:mnt[:opts[:fstype]] Mount dev on mnt (if omitted, /)\n"
+"  --memsize MB         Set memory size in megabytes\n"
+"  --network            Enable network\n"
+"  -r|--ro              Access read-only\n"
+"  --scratch[=N]        Add scratch disk(s)\n"
+"  --selinux            For backwards compat only, does nothing\n"
+"  --smp N              Enable SMP with N >= 2 virtual CPUs\n"
+"  -v|--verbose         Verbose messages\n"
+"  -V|--version         Display version and exit\n"
+"  -w|--rw              Mount read-write\n"
+"  -x                   Trace libguestfs API calls\n"
+"For more information, see the manpage %s(1).\n"
+msgstr ""
+"%s: kör ett räddningsskal på en virtuell maskin\n"
+"Copyright (C) 2009–2025 Red Hat Inc.\n"
+"Användning:\n"
+"  %s [--options] -d domnamn\n"
+"  %s [--options] -a disk.img [-a disk.img ...]\n"
+"Alternativ:\n"
+"  -a|--add image       Lägg till avbildning\n"
+"  --append kernelopts  Lägg till kärnalternativ\n"
+"  --blocksize[=512|4096]\n"
+"                       Ange diskens sektorstorlek för alternativet -a\n"
+"  -c|--connect uri     Ange libvirt-URI för -d\n"
+"  -d|--domain guest    Lägg till diskar från libvirt-gäst\n"
+"  -e ^x|none           Ange eller inaktivera escape-tangent (standard ^])\n"
+"  --format[=raw|..]    Tvinga diskformat för alternativet -a\n"
+"  --help               Visa kort hjälp\n"
+"  -i|--inspector       Montera filsystem automatiskt\n"
+"  -m|--mount dev[:mnt[:opts[:fstype]] Montera dev på mnt (standard är /)\n"
+"  --memsize MB         Ange minnesstorlek i megabyte\n"
+"  --network            Aktivera nätverk\n"
+"  -r|--ro              Åtkomst skrivskyddad\n"
+"  --scratch[=N]        Lägg till arbetsdisk(ar)\n"
+"  --selinux            Endast för bakåtkompatibilitet, gör ingenting\n"
+"  --smp N              Aktivera SMP med N >= 2 virtuella processorer\n"
+"  -v|--verbose         Utförliga meddelanden\n"
+"  -V|--version         Visa version och avsluta\n"
+"  -w|--rw              Montera skrivbart\n"
+"  -x                   Spåra anrop till libguestfs-API:t\n"
+"Mer information finns i manualsidan %s(1).\n"
+
+#: rescue/rescue.c:200
+#, c-format
+msgid "could not parse --smp parameter ‘%s’"
+msgstr "kunde inte tolka parametern --smp ”%s”"
+
+#: rescue/rescue.c:203
+#, c-format
+msgid "--smp parameter ‘%s’ should be >= 1"
+msgstr "parametern --smp ”%s” måste vara >= 1"
+
+#: rescue/rescue.c:213
+#, c-format
+msgid "could not parse --scratch parameter ‘%s’"
+msgstr "--scratch: kunde inte tolka parametern ”%s”"
+
+#: rescue/rescue.c:216
+#, c-format
+msgid "--scratch parameter ‘%s’ should be >= 1"
+msgstr "parametern --scratch ”%s” måste vara >= 1"
+
+#: rescue/rescue.c:222
+#, c-format
+msgid "could not parse memory size ‘%s’"
+msgstr "kunde inte tolka minnesstorleken ”%s”"
+
+#: rescue/rescue.c:244
+#, c-format
+msgid "unrecognized escape key: %s"
+msgstr "okänd escape-tangent: %s"
+
+#: rescue/rescue.c:336
+#, c-format
+msgid ""
+"%s: error: extra argument ‘%s’ on command line.\n"
+"Make sure to specify the argument for --format or --scratch like '--"
+"format=%s'.\n"
+msgstr ""
+"%s: fel: extra argument ”%s” på kommandoraden.\n"
+"Ange argumentet för --format eller --scratch, till exempel '--format=%s'.\n"
+
+#: rescue/suggest.c:62
+#, c-format
+msgid ""
+"Inspecting the virtual machine or disk image ...\n"
+"\n"
+msgstr ""
+"Inspekterar den virtuella maskinen eller diskavbildningen ...\n"
+"\n"
+
+#: rescue/suggest.c:81
+#, c-format
+msgid ""
+"This disk contains one or more operating systems.  You can use these mount\n"
+"commands in virt-rescue (at the ><rescue> prompt) to mount the filesystems.\n"
+"\n"
+msgstr ""
+"Den här disken innehåller ett eller flera operativsystem. Du kan använda "
+"följande\n"
+"monteringskommandon i virt-rescue (vid prompten ><rescue>) för att montera "
+"filsystemen.\n"
+"\n"
+
+#: rescue/suggest.c:96
+#, c-format
+msgid ""
+"# %s is the root of a %s operating system\n"
+"# type: %s, distro: %s, version: %d.%d\n"
+"# %s\n"
+"\n"
+msgstr ""
+"# %s är roten för ett %s-operativsystem\n"
+"# typ: %s, distribution: %s, version: %d.%d\n"
+"# %s\n"
+"\n"
+
+#: rescue/suggest.c:155
+#, c-format
+msgid ""
+"This disk contains no mountable filesystems that we recognize.\n"
+"\n"
+"However you can still use virt-rescue on the disk image, to try to mount\n"
+"filesystems that are not recognized by libguestfs, or to create partitions,\n"
+"logical volumes and filesystems on a blank disk.\n"
+msgstr ""
+"Den här disken innehåller inga monterbara filsystem som vi känner igen.\n"
+"\n"
+"Du kan ändå använda virt-rescue på diskavbildningen för att försöka montera\n"
+"filsystem som libguestfs inte känner igen, eller för att skapa partitioner,\n"
+"logiska volymer och filsystem på en tom disk.\n"
+
+#: rescue/suggest.c:162
+#, c-format
+msgid ""
+"This disk contains one or more filesystems, but we don’t recognize any\n"
+"operating system.  You can use these mount commands in virt-rescue (at the\n"
+"><rescue> prompt) to mount these filesystems.\n"
+"\n"
+msgstr ""
+"Den här disken innehåller ett eller flera filsystem, men vi känner inte igen "
+"något\n"
+"operativsystem. Du kan använda följande monteringskommandon i virt-rescue "
+"(vid\n"
+"prompten ><rescue>) för att montera filsystemen.\n"
+"\n"
+
+#: rescue/suggest.c:167
+#, c-format
+msgid "# %s has type ‘%s’\n"
+msgstr "# %s har typen ”%s”\n"
+
+#: test-tool/test-tool.c:57
+#, c-format
+msgid ""
+"libguestfs-test-tool: interactive test tool\n"
+"Copyright (C) 2009-2025 Red Hat Inc.\n"
+"Usage:\n"
+"  libguestfs-test-tool [--options]\n"
+"Options:\n"
+"  --help         Display usage\n"
+"  --qemudir dir  Specify QEMU source directory\n"
+"  --qemu qemu    Specify QEMU binary\n"
+"  --timeout n\n"
+"  -t n           Set launch timeout (default: %d seconds)\n"
+"  --version\n"
+"  -V             Display libguestfs version and exit\n"
+msgstr ""
+"libguestfs-test-tool: interaktivt testverktyg\n"
+"Copyright (C) 2009–2025 Red Hat Inc.\n"
+"Användning:\n"
+"  libguestfs-test-tool [--options]\n"
+"Alternativ:\n"
+"  --help         Visa användning\n"
+"  --qemudir dir  Ange QEMU-källkatalog\n"
+"  --qemu qemu    Ange QEMU-binärfil\n"
+"  --timeout n    Ange timeout\n"
+"  -t n           Ange starttimeout (standard: %d sekunder)\n"
+"  --version      Visa version\n"
+"  -V             Visa libguestfs-version och avsluta\n"
+
+#: test-tool/test-tool.c:129
+#, c-format
+msgid "invalid timeout: %s"
+msgstr "ogiltig timeout: %s"
+
+#: test-tool/test-tool.c:151
+#, c-format
+msgid "unexpected command line option %d"
+msgstr "oväntat kommandoradsalternativ %d"
+
+#: test-tool/test-tool.c:156
+#, c-format
+msgid "extra arguments on the command line"
+msgstr "extra argument på kommandoraden"
+
+#: test-tool/test-tool.c:175
+#, c-format
+msgid ""
+"failed parsing environment variables.\n"
+"Check earlier messages, and the output of the ‘printenv’ command."
+msgstr ""
+"det gick inte att tolka miljövariablerna.\n"
+"Kontrollera tidigare meddelanden och utdata från kommandot ”printenv”."
+
+#: test-tool/test-tool.c:319
+#, c-format
+msgid ""
+"LIBGUESTFS_HV/LIBGUESTFS_QEMU environment variable is already set, so\n"
+"--qemu/--qemudir options cannot be used."
+msgstr ""
+"LIBGUESTFS_HV/LIBGUESTFS_QEMU-miljövariabeln är redan inställd, så\n"
+"alternativen --qemu/--qemudir kan inte användas."
+
+#: test-tool/test-tool.c:325
+#, c-format
+msgid "binary ‘%s’ does not exist or is not executable"
+msgstr "binärfilen ”%s” finns inte eller är inte körbar"
+
+#: test-tool/test-tool.c:337
+#, c-format
+msgid "path does not look like a qemu source directory: %s"
+msgstr "sökvägen verkar inte vara en qemu-källkatalog: %s"
