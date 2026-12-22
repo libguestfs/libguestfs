@@ -330,6 +330,28 @@ foreign hypervisor like VMware (which involves many other operations)
 you should use the L<virt-v2v(1)> tool instead of this.|};
   };
 
+  { op_name = "inject-virtio-win-gt";
+    op_type = String "METHOD";
+    op_discrim = "`InjectVirtioWinGT";
+    op_exclude_v2v = true;
+    op_shortdesc = "Inject virtio-win guest tools MSI into a Windows guest";
+    op_pod_longdesc = {|Inject the official virtio-win guest tools MSI into a Windows
+guest (eg. F<virtio-win-gt-x64.msi>).  This operation also injects
+a firstboot script so that the MSI is installed when the guest
+boots.
+
+The MSI installs virtio-win drivers and the balloon service.  It
+does B<not> install the QEMU Guest Agent (use I<--inject-qemu-ga>
+for that).  The guest tools MSI supports Windows 10 / Windows
+Server 2016 and later only.
+
+The parameter is the same as used by the I<--inject-virtio-win> operation.
+
+Note that to do a full conversion of a Windows guest from a
+foreign hypervisor like VMware (which involves many other operations)
+you should use the L<virt-v2v(1)> tool instead of this.|};
+  };
+
   { op_name = "install";
     op_type = StringList "PKG,PKG..";
     op_discrim = "`InstallPackages";
