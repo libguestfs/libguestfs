@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libguestfs 1.61.6\n"
 "Report-Msgid-Bugs-To: guestfs@lists.libguestfs.org\n"
 "POT-Creation-Date: 2026-12-01 12:21+0000\n"
-"PO-Revision-Date: 2026-12-15 09:47+0000\n"
+"PO-Revision-Date: 2026-12-23 12:20+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/libguestfs-docs-master/lv/>\n"
@@ -2194,8 +2194,8 @@ msgid ""
 "Inject an ssh key so the given C<USER> will be able to log in over ssh "
 "without supplying a password.  The C<USER> must exist already in the guest."
 msgstr ""
-"Ievietot ssh atslēgu, lai norādītais C<USER> varētu pieteikties caur ssh bez "
-"paroles.  C<USER> viesī jau jāeksistē."
+"Ievietot ssh atslēgu, lai norādītais C<USER> varētu pierakstīties caur ssh "
+"bez paroles.  C<USER> viesī jau jāeksistē."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:493
@@ -6537,7 +6537,7 @@ msgid ""
 "without actually downloading them.)"
 msgstr ""
 "Jums ir diska tēls citā sistēmā, kam piekļuvei vajadzīga bibliotēka / HTTP / "
-"REST / patentēta API, vai kas ir kaut kā saspiests vai arhivēts.  (Viens "
+"REST / īpašnieka API, vai kas ir kaut kā saspiests vai arhivēts.  (Viens "
 "piemērs būtu attāla piekļuve OpenStack glance tēliem, tos faktiski "
 "nelejupielādējot.)"
 
@@ -6570,7 +6570,7 @@ msgid ""
 "you can easily write plugins against the API which will continue to work in "
 "future."
 msgstr ""
-"nbdkit ir licencēts liberāli, tāpēc to var saistīt ar patentētām bibliotēkām "
+"nbdkit ir licencēts liberāli, tāpēc to var saistīt ar īpašnieka bibliotēkām "
 "un kodu vai iekļaut tajos.  Tam ir arī vienkārša, stabila spraudņu API, "
 "tāpēc var viegli rakstīt spraudņus šai API, kas turpinās darboties arī "
 "nākotnē."
@@ -6630,8 +6630,8 @@ msgid ""
 "Use VMware’s proprietary vdiskmanager tool to convert the image to raw "
 "format."
 msgstr ""
-"Izmantojiet VMware patentēto rīku vdiskmanager, lai pārveidotu tēlu raw "
-"formātā."
+"Izmantojiet VMware rīku vdiskmanager (īpašnieka programmatūra), lai "
+"pārveidotu tēlu raw formātā."
 
 #. type: textblock
 #: docs/guestfs-faq.pod:737
@@ -6639,7 +6639,7 @@ msgid ""
 "Use nbdkit with the proprietary VDDK plugin to live export the disk image as "
 "an NBD source.  This should allow you to read and write the VMDK file."
 msgstr ""
-"Izmantojiet nbdkit ar patentēto VDDK spraudni, lai tiešsaistē eksportētu "
+"Izmantojiet nbdkit ar īpašnieka VDDK spraudni, lai tiešsaistē eksportētu "
 "diska tēlu kā NBD avotu.  Tam vajadzētu ļaut lasīt un rakstīt VMDK datni."
 
 #. type: =head2
@@ -7021,8 +7021,8 @@ msgstr ""
 msgid ""
 "Can I use libguestfs in my proprietary / closed source / commercial program?"
 msgstr ""
-"Vai varu izmantot libguestfs savā patentētajā / slēgtā pirmkoda / "
-"komerciālajā programmā?"
+"Vai varu izmantot libguestfs savā īpašnieka / slēgtā pirmkoda / komerciālajā "
+"programmā?"
 
 #. type: textblock
 #: docs/guestfs-faq.pod:896
@@ -12933,7 +12933,7 @@ msgid ""
 "to change the architecture back to 32 or 64 bit."
 msgstr ""
 "Šajā brīdī var izmantot standarta gdb paņēmienus, piem., nospiest C<^C>, lai "
-"pārtrauktu sāknēšanu, un C<bt>, lai iegūtu steka trasējumu, iestatīt "
+"pārtrauktu sāknēšanu, un C<bt>, lai iegūtu steka izsekojumu, iestatīt "
 "pārtraukumpunktus u. c.  Ņemiet vērā, ka, pārejot no BIOS uz Linux kodolu, "
 "arhitektūru vajadzēs mainīt atpakaļ uz 32 vai 64 bitiem."
 
@@ -14199,7 +14199,7 @@ msgstr "kādi bija sāknēšanas ziņojumi pēdējā sāknēšanas reizē"
 #. type: textblock
 #: docs/guestfs-recipes.pod:442
 msgid "listing who was logged in recently"
-msgstr "kas nesen bija pieteicies"
+msgstr "kas nesen bija pierakstījies"
 
 #. type: textblock
 #: docs/guestfs-recipes.pod:446
@@ -14764,7 +14764,7 @@ msgid ""
 "prompt the next time you log in which you can use to bypass any security:"
 msgstr ""
 "Tālāk dotajā saitē ir viens paņēmiens Administrator paroles noņemšanai no "
-"Windows VM vai, precīzāk, tas nākamajā pieteikšanās reizē dod komandu "
+"Windows VM vai, precīzāk, tas nākamajā pierakstīšanās reizē dod komandu "
 "uzvedni, ar kuru var apiet jebkādu drošību:"
 
 #. type: textblock
@@ -30474,8 +30474,8 @@ msgid ""
 "Certain OCaml features in OCaml E<ge> 4.01 are used throughout the code, "
 "including replacing ‘{ field = field }’ with ‘{ field }’."
 msgstr ""
-"Visā kodā tiek izmantoti noteikti OCaml E<ge> 4.01 līdzekļi, tostarp "
-"‘{ field = field }’ aizstāšana ar ‘{ field }’."
+"Visā kodā tiek izmantoti noteikti OCaml E<ge> 4.01 līdzekļi, tostarp „{ "
+"field = field }” aizstāšana ar „{ field }”."
 
 #. type: textblock
 #: docs/guestfs-release-notes-1.38.pod:330
@@ -39431,8 +39431,8 @@ msgid ""
 "need a password to log in to the remote machine.  Then a command similar to "
 "this should work:"
 msgstr ""
-"SSH gadījumā jāpārliecinās, ka ssh-agent ir iestatīts tā, lai pieteikšanās "
-"attālajā datorā nebūtu vajadzīga parole.  Tad vajadzētu darboties šādai "
+"SSH gadījumā jāpārliecinās, ka ssh-agent ir iestatīts tā, lai, pierakstoties "
+"attālajā datorā, nebūtu vajadzīga parole.  Tad vajadzētu darboties šādai "
 "komandai:"
 
 #. type: verbatim
@@ -39877,7 +39877,7 @@ msgstr ""
 #. type: textblock
 #: docs/guestfs-testing.pod:282
 msgid "List all regular files with filenames ending in ‘.png’:"
-msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar ‘.png’:"
+msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar „.png”:"
 
 #. type: verbatim
 #: docs/guestfs-testing.pod:284
@@ -39970,7 +39970,7 @@ msgid ""
 "see the files.  This test is particularly useful if you try it with a "
 "Windows guest."
 msgstr ""
-"Pievienojiet ‘output.img’ kā raw disku esošam viesim.  Pārbaudiet, vai "
+"Pievienojiet „output.img” kā raw disku esošam viesim.  Pārbaudiet, vai "
 "viesis redz datnes.  Šis tests ir īpaši noderīgs, ja to izmēģināt ar Windows "
 "viesi."
 
@@ -53204,7 +53204,7 @@ msgid ""
 "For the C<rbd> protocol only, this specifies the ‘secret’ to use when "
 "connecting to the remote device.  It must be base64 encoded."
 msgstr ""
-"Tikai protokolam C<rbd> tas norāda ‘noslēpumu’, ko izmantot, savienojoties "
+"Tikai protokolam C<rbd> tas norāda „noslēpumu”, ko izmantot, savienojoties "
 "ar attālo ierīci.  Tam jābūt kodētam ar base64."
 
 #. type: textblock
@@ -58153,7 +58153,7 @@ msgid ""
 "Assume an answer of ‘yes’ to all questions; allows e2fsck to be used non-"
 "interactively."
 msgstr ""
-"Pieņemt atbildi ‘jā’ uz visiem jautājumiem; ļauj izmantot e2fsck "
+"Pieņemt atbildi „jā” uz visiem jautājumiem; ļauj izmantot e2fsck "
 "neinteraktīvi."
 
 #. type: textblock
@@ -58175,7 +58175,7 @@ msgid ""
 "Open the filesystem readonly and assume an answer of ‘no’ to all questions; "
 "allows e2fsck to be used non-interactively."
 msgstr ""
-"Atvērt datņu sistēmu tikai lasīšanai un pieņemt atbildi ‘nē’ uz visiem "
+"Atvērt datņu sistēmu tikai lasīšanai un pieņemt atbildi „nē” uz visiem "
 "jautājumiem; ļauj izmantot e2fsck neinteraktīvi."
 
 #. type: textblock
@@ -65906,8 +65906,8 @@ msgid ""
 "The key is not necessarily a block device. It may also be an opaque "
 "‘mountable’ string which can be passed to L</mount>."
 msgstr ""
-"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga ‘montējamā "
-"objekta’ virkne, ko var nodot L</mount>."
+"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga „montējamā "
+"objekta” virkne, ko var nodot L</mount>."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:5722 lib/guestfs-actions.pod:9185
@@ -68757,7 +68757,7 @@ msgstr ""
 "dev/sda>, F</dev/sdb> un tā tālāk, secībā, kādā tās tika pievienotas "
 "viesim.  Ja šajās bloku ierīcēs ir nodalījumi, tiem būs parastie nosaukumi "
 "(piem., F</dev/sda1>).  Var izmantot arī LVM F</dev/VG/LV> stila nosaukumus "
-"vai ‘montējamo objektu’ virknes, ko atgriež L</list-filesystems> vai L</"
+"vai „montējamo objektu” virknes, ko atgriež L</list-filesystems> vai L</"
 "inspect-get-mountpoints>."
 
 #. type: textblock
@@ -69637,7 +69637,7 @@ msgid ""
 "handle."
 msgstr ""
 "Parsēt programmas vidi un atbilstoši iestatīt karogus rokturī.  Piemēram, ja "
-"C<LIBGUESTFS_DEBUG=1>, rokturī tiek iestatīts karogs ‘verbose’."
+"C<LIBGUESTFS_DEBUG=1>, rokturī tiek iestatīts karogs „verbose”."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:7342
@@ -69683,7 +69683,7 @@ msgid ""
 msgstr ""
 "Parsēt virkņu sarakstu argumentā C<environment> un atbilstoši iestatīt "
 "karogus rokturī.  Piemēram, ja sarakstā ir virkne C<LIBGUESTFS_DEBUG=1>, "
-"rokturī tiek iestatīts karogs ‘verbose’."
+"rokturī tiek iestatīts karogs „verbose”."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:7359
@@ -73575,9 +73575,9 @@ msgid ""
 "tell it."
 msgstr ""
 "C<cyls>, C<heads> un C<sectors> ir cilindru, galviņu un sektoru skaits "
-"ierīcē, kas tiek nodoti tieši L<sfdisk(8)> kā parametri I<-C>, I<-H> un I<-"
-"S>.  Ja kādam no tiem nododat C<0>, atbilstošais parametrs tiek izlaists.  "
-"Parasti ‘lieliem’ diskiem tiem var vienkārši nodot C<0>, bet maziem "
+"ierīcē, kas tiek nodoti tieši L<sfdisk(8)> kā parametri I<-C>, I<-H> un I<-S>"
+".  Ja kādam no tiem nododat C<0>, atbilstošais parametrs tiek izlaists.  "
+"Parasti „lieliem” diskiem tiem var vienkārši nodot C<0>, bet maziem "
 "(disketes izmēra) diskiem L<sfdisk(8)> (precīzāk, kodols) nevar noteikt "
 "pareizo ģeometriju, un tā būs jānorāda."
 
@@ -97039,8 +97039,8 @@ msgid ""
 "The key is not necessarily a block device. It may also be an opaque "
 "‘mountable’ string which can be passed to C<guestfs_mount>."
 msgstr ""
-"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga ‘montējamā "
-"objekta’ virkne, ko var nodot C<guestfs_mount>."
+"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga „montējamā "
+"objekta” virkne, ko var nodot C<guestfs_mount>."
 
 #. type: textblock
 #: lib/guestfs-actions.pod:9189
@@ -99901,7 +99901,7 @@ msgstr ""
 "dev/sda>, F</dev/sdb> un tā tālāk, secībā, kādā tās tika pievienotas "
 "viesim.  Ja šajās bloku ierīcēs ir nodalījumi, tiem būs parastie nosaukumi "
 "(piem., F</dev/sda1>).  Var izmantot arī LVM F</dev/VG/LV> stila nosaukumus "
-"vai ‘montējamo objektu’ virknes, ko atgriež C<guestfs_list_filesystems> vai "
+"vai „montējamo objektu” virknes, ko atgriež C<guestfs_list_filesystems> vai "
 "C<guestfs_inspect_get_mountpoints>."
 
 #. type: textblock
