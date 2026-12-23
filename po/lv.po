@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
 "enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-11-07 10:51+0000\n"
-"PO-Revision-Date: 2026-12-15 09:47+0000\n"
+"PO-Revision-Date: 2026-12-23 12:22+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/libguestfs-master/lv/>\n"
@@ -4173,7 +4173,7 @@ msgstr ""
 "pašreizējais lietotājs nav KVM grupas (grupas ID %d) dalībnieks. Šis "
 "lietotājs nevar piekļūt /dev/kvm, tāpēc libguestfs var darboties ļoti lēni. "
 "Ieteicams izpildīt „chmod 0666 /dev/kvm” vai pievienot pašreizējo lietotāju "
-"KVM grupai (iespējams, būs jāizrakstās un jāpiesakās vēlreiz)."
+"KVM grupai (iespējams, būs jāizrakstās un jāpierakstās vēlreiz)."
 
 #: lib/launch-direct.c:391
 #, c-format
